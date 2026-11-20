@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project": "Javara - Event Management & AI-Powered Promotional Content",
+  "team_id": "A26-CS286",
+  "wbs_id": "1.1.4",
+  "version": "1.0.0",
+  "effective_date": "2026-11-21",
+  "data_type": "synthetic",
+  "entities": {
+    "events": {
+      "table_name": "events",
+      "primary_key": "event_id",
+      "columns": [
+        {"name": "event_id", "type": "string", "format": "EVT-YYYYMMDD-XXX", "nullable": false},
+        {"name": "title", "type": "string", "max_length": 150, "nullable": false},
+        {"name": "theme", "type": "enum", "values": ["Shop", "Eat", "Learn", "Artisan Collab", "Workshop & Tasting"], "nullable": false},
+        {"name": "schedule", "type": "timestamp", "format": "ISO 8601", "nullable": false},
+        {"name": "location_type", "type": "enum", "values": ["Javara Store Kemang", "Lokasi Mitra"], "nullable": false},
+        {"name": "location_detail", "type": "string", "max_length": 255, "nullable": false},
+        {"name": "collaborator", "type": "string", "max_length": 100, "nullable": true},
+        {"name": "target_participants", "type": "integer", "min": 15, "max": 100, "nullable": false},
+        {"name": "status", "type": "enum", "values": ["Draft", "Published", "Completed", "Cancelled"], "nullable": false},
+        {"name": "created_at", "type": "timestamp", "format": "ISO 8601", "nullable": false}
+      ]
+    },
+    "registrations": {
+      "table_name": "registrations",
+      "primary_key": "registration_id",
+      "foreign_keys": [
+        {"column": "event_id", "references": "events.event_id"}
+      ],
+      "columns": [
+        {"name": "registration_id", "type": "string", "format": "REG-YYYYMMDD-XXXX", "nullable": false},
+        {"name": "event_id", "type": "string", "nullable": false},
+        {"name": "user_name", "type": "string", "max_length": 100, "nullable": false},
+        {"name": "user_contact", "type": "string", "format": "email_or_phone", "nullable": false},
+        {"name": "telegram_chat_id", "type": "string", "nullable": true},
+        {"name": "registered_at", "type": "timestamp", "format": "ISO 8601", "nullable": false}
+      ],
+      "unique_constraints": [
+        ["event_id", "user_contact"]
+      ]
+    },
+    "attendances": {
+      "table_name": "attendances",
+      "primary_key": "attendance_id",
+      "foreign_keys": [
+        {"column": "registration_id", "references": "registrations.registration_id"},
+        {"column": "event_id", "references": "events.event_id"}
+      ],
+      "columns": [
+        {"name": "attendance_id", "type": "string", "format": "ATT-YYYYMMDD-XXXX", "nullable": false},
+        {"name": "registration_id", "type": "string", "nullable": false},
+        {"name": "event_id", "type": "string", "nullable": false},
+        {"name": "is_attended", "type": "boolean", "nullable": false},
+        {"name": "attended_at", "type": "timestamp", "format": "ISO 8601", "nullable": true}
+      ]
+    },
+    "feedbacks": {
+      "table_name": "feedbacks",
+      "primary_key": "feedback_id",
+      "foreign_keys": [
+        {"column": "registration_id", "references": "registrations.registration_id"},
+        {"column": "event_id", "references": "events.event_id"}
+      ],
+      "columns": [
+        {"name": "feedback_id", "type": "string", "format": "FDB-YYYYMMDD-XXXX", "nullable": false},
+        {"name": "registration_id", "type": "string", "nullable": false},
+        {"name": "event_id", "type": "string", "nullable": false},
+        {"name": "feedback_text", "type": "string", "nullable": false},
+        {"name": "sentiment_label", "type": "enum", "values": ["positif", "negatif"], "nullable": true},
+        {"name": "submitted_at", "type": "timestamp", "format": "ISO 8601", "nullable": false}
+      ]
+    }
+  },
+  "metrics_definitions": {
+    "fill_rate": "(total_registrations / target_participants) * 100",
+    "attendance_rate": "(total_attended / total_registrations) * 100",
+    "achievement_rate": "(total_attended / target_participants) * 100",
+    "no_show_rate": "100 - attendance_rate",
+    "positive_feedback_rate": "(total_positive_feedback / total_feedbacks) * 100"
+  }
+}
