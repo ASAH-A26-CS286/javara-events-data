@@ -1,0 +1,127 @@
+id,text,intent,style,cluster_id
+INT-0001,Kapan jadwal event tasting terdekat di Javara?,info_event,formal,info_event_0
+INT-0036,"Halo admin, kapan jadwal event tasting terdekat di Javara? Permisi.",info_event,variation,info_event_0
+INT-0071,"Selamat siang kak, mau tanya kapan jadwal event tasting terdekat di Javara??",info_event,variation,info_event_0
+INT-0106,"Pagi min, kapan jadwal event tasting terdekat di Javara? ya",info_event,variation,info_event_0
+INT-0002,Jadwal acara workshop pangan lokal bulan ini tanggal berapa saja ya?,info_event,formal,info_event_1
+INT-0037,"Halo admin, jadwal acara workshop pangan lokal bulan ini tanggal berapa saja ya? Permisi.",info_event,variation,info_event_1
+INT-0072,"Selamat siang kak, mau tanya jadwal acara workshop pangan lokal bulan ini tanggal berapa saja ya??",info_event,variation,info_event_1
+INT-0107,"Pagi min, jadwal acara workshop pangan lokal bulan ini tanggal berapa saja ya? ya",info_event,variation,info_event_1
+INT-0011,jdwl event mggu dpan ada ap aja min?,info_event,typo_slang,info_event_10
+INT-0046,"Halo admin, jdwl event mggu dpan ada ap aja min? Permisi.",info_event,variation,info_event_10
+INT-0081,"Selamat siang kak, mau tanya jdwl event mggu dpan ada ap aja min??",info_event,variation,info_event_10
+INT-0012,kpan ad workshop bkin roti sourdough kak?,info_event,typo_slang,info_event_11
+INT-0047,"Halo admin, kpan ad workshop bkin roti sourdough kak? Permisi.",info_event,variation,info_event_11
+INT-0082,"Selamat siang kak, mau tanya kpan ad workshop bkin roti sourdough kak??",info_event,variation,info_event_11
+INT-0013,Di mana lokasi pelaksanaan workshop peracikan teh artisan?,info_event,formal,info_event_12
+INT-0048,"Halo admin, di mana lokasi pelaksanaan workshop peracikan teh artisan? Permisi.",info_event,variation,info_event_12
+INT-0083,"Selamat siang kak, mau tanya di mana lokasi pelaksanaan workshop peracikan teh artisan??",info_event,variation,info_event_12
+INT-0014,Apakah event selalu diadakan di Javara Flagship Store Kemang?,info_event,formal,info_event_13
+INT-0049,"Halo admin, apakah event selalu diadakan di Javara Flagship Store Kemang? Permisi.",info_event,variation,info_event_13
+INT-0084,"Selamat siang kak, mau tanya apakah event selalu diadakan di Javara Flagship Store Kemang??",info_event,variation,info_event_13
+INT-0015,Mohon informasi alamat lengkap lokasi mitra yang bekerja sama untuk event akhir pekan.,info_event,formal,info_event_14
+INT-0050,"Halo admin, mohon informasi alamat lengkap lokasi mitra yang bekerja sama untuk event akhir pekan. Permisi.",info_event,variation,info_event_14
+INT-0085,"Selamat siang kak, mau tanya mohon informasi alamat lengkap lokasi mitra yang bekerja sama untuk event akhir pekan.?",info_event,variation,info_event_14
+INT-0116,Bagaimana prosedur pendaftaran untuk mengikuti event Javara?,cara_daftar,formal,cara_daftar_0
+INT-0145,"Halo admin, bagaimana prosedur pendaftaran untuk mengikuti event Javara? Permisi.",cara_daftar,variation,cara_daftar_0
+INT-0174,"Selamat siang kak, mau tanya bagaimana prosedur pendaftaran untuk mengikuti event Javara??",cara_daftar,variation,cara_daftar_0
+INT-0203,"Pagi min, bagaimana prosedur pendaftaran untuk mengikuti event Javara? ya",cara_daftar,variation,cara_daftar_0
+INT-0117,Di mana saya dapat mengakses formulir pendaftaran kegiatan?,cara_daftar,formal,cara_daftar_1
+INT-0146,"Halo admin, di mana saya dapat mengakses formulir pendaftaran kegiatan? Permisi.",cara_daftar,variation,cara_daftar_1
+INT-0175,"Selamat siang kak, mau tanya di mana saya dapat mengakses formulir pendaftaran kegiatan??",cara_daftar,variation,cara_daftar_1
+INT-0204,"Pagi min, di mana saya dapat mengakses formulir pendaftaran kegiatan? ya",cara_daftar,variation,cara_daftar_1
+INT-0126,Apakah kuota peserta untuk kelas membuat sourdough masih tersedia?,cara_daftar,formal,cara_daftar_10
+INT-0155,"Halo admin, apakah kuota peserta untuk kelas membuat sourdough masih tersedia? Permisi.",cara_daftar,variation,cara_daftar_10
+INT-0184,"Selamat siang kak, mau tanya apakah kuota peserta untuk kelas membuat sourdough masih tersedia??",cara_daftar,variation,cara_daftar_10
+INT-0213,"Pagi min, apakah kuota peserta untuk kelas membuat sourdough masih tersedia? ya",cara_daftar,variation,cara_daftar_10
+INT-0127,Berapa batas maksimal peserta untuk event di Javara Store Kemang?,cara_daftar,formal,cara_daftar_11
+INT-0156,"Halo admin, berapa batas maksimal peserta untuk event di Javara Store Kemang? Permisi.",cara_daftar,variation,cara_daftar_11
+INT-0185,"Selamat siang kak, mau tanya berapa batas maksimal peserta untuk event di Javara Store Kemang??",cara_daftar,variation,cara_daftar_11
+INT-0214,"Pagi min, berapa batas maksimal peserta untuk event di Javara Store Kemang? ya",cara_daftar,variation,cara_daftar_11
+INT-0128,slot pesertanya masih ada ga kak buat besok?,cara_daftar,informal,cara_daftar_12
+INT-0157,"Halo admin, slot pesertanya masih ada ga kak buat besok? Permisi.",cara_daftar,variation,cara_daftar_12
+INT-0186,"Selamat siang kak, mau tanya slot pesertanya masih ada ga kak buat besok??",cara_daftar,variation,cara_daftar_12
+INT-0215,"Pagi min, slot pesertanya masih ada ga kak buat besok? ya",cara_daftar,variation,cara_daftar_12
+INT-0129,kuota workshopnya udah penuh belum min?,cara_daftar,informal,cara_daftar_13
+INT-0158,"Halo admin, kuota workshopnya udah penuh belum min? Permisi.",cara_daftar,variation,cara_daftar_13
+INT-0187,"Selamat siang kak, mau tanya kuota workshopnya udah penuh belum min??",cara_daftar,variation,cara_daftar_13
+INT-0216,"Pagi min, kuota workshopnya udah penuh belum min? ya",cara_daftar,variation,cara_daftar_13
+INT-0231,Apa itu Javara Culture dan apa visi utamanya?,info_javara,formal,info_javara_0
+INT-0258,"Halo admin, apa itu Javara Culture dan apa visi utamanya? Permisi.",info_javara,variation,info_javara_0
+INT-0285,"Selamat siang kak, mau tanya apa itu Javara Culture dan apa visi utamanya??",info_javara,variation,info_javara_0
+INT-0312,"Pagi min, apa itu Javara Culture dan apa visi utamanya? ya",info_javara,variation,info_javara_0
+INT-0339,"Tanya dong, apa itu Javara Culture dan apa visi utamanya?",info_javara,variation,info_javara_0
+INT-0232,Produk apa saja yang dihasilkan dan dipasarkan oleh Javara?,info_javara,formal,info_javara_1
+INT-0259,"Halo admin, produk apa saja yang dihasilkan dan dipasarkan oleh Javara? Permisi.",info_javara,variation,info_javara_1
+INT-0286,"Selamat siang kak, mau tanya produk apa saja yang dihasilkan dan dipasarkan oleh Javara??",info_javara,variation,info_javara_1
+INT-0313,"Pagi min, produk apa saja yang dihasilkan dan dipasarkan oleh Javara? ya",info_javara,variation,info_javara_1
+INT-0340,"Tanya dong, produk apa saja yang dihasilkan dan dipasarkan oleh Javara?",info_javara,variation,info_javara_1
+INT-0241,ap bedanya javara sm toko bahan biasa min?,info_javara,typo_slang,info_javara_10
+INT-0268,"Halo admin, ap bedanya javara sm toko bahan biasa min? Permisi.",info_javara,variation,info_javara_10
+INT-0295,"Selamat siang kak, mau tanya ap bedanya javara sm toko bahan biasa min??",info_javara,variation,info_javara_10
+INT-0322,"Pagi min, ap bedanya javara sm toko bahan biasa min? ya",info_javara,variation,info_javara_10
+INT-0242,Di mana lokasi Javara Flagship Store dan jam berapa operasionalnya?,info_javara,formal,info_javara_11
+INT-0269,"Halo admin, di mana lokasi Javara Flagship Store dan jam berapa operasionalnya? Permisi.",info_javara,variation,info_javara_11
+INT-0296,"Selamat siang kak, mau tanya di mana lokasi Javara Flagship Store dan jam berapa operasionalnya??",info_javara,variation,info_javara_11
+INT-0323,"Pagi min, di mana lokasi Javara Flagship Store dan jam berapa operasionalnya? ya",info_javara,variation,info_javara_11
+INT-0243,Fasilitas apa saja yang tersedia di Javara Flagship Store Kemang?,info_javara,formal,info_javara_12
+INT-0270,"Halo admin, fasilitas apa saja yang tersedia di Javara Flagship Store Kemang? Permisi.",info_javara,variation,info_javara_12
+INT-0297,"Selamat siang kak, mau tanya fasilitas apa saja yang tersedia di Javara Flagship Store Kemang??",info_javara,variation,info_javara_12
+INT-0324,"Pagi min, fasilitas apa saja yang tersedia di Javara Flagship Store Kemang? ya",info_javara,variation,info_javara_12
+INT-0244,Apakah di toko Kemang kita bisa mencicipi menu makanan atau hanya belanja?,info_javara,formal,info_javara_13
+INT-0271,"Halo admin, apakah di toko Kemang kita bisa mencicipi menu makanan atau hanya belanja? Permisi.",info_javara,variation,info_javara_13
+INT-0298,"Selamat siang kak, mau tanya apakah di toko Kemang kita bisa mencicipi menu makanan atau hanya belanja??",info_javara,variation,info_javara_13
+INT-0325,"Pagi min, apakah di toko Kemang kita bisa mencicipi menu makanan atau hanya belanja? ya",info_javara,variation,info_javara_13
+INT-0346,Bagaimana cara menghubungi penanggung jawab event Javara secara langsung?,hubungi_admin,formal,hubungi_admin_0
+INT-0367,"Halo admin, bagaimana cara menghubungi penanggung jawab event Javara secara langsung? Permisi.",hubungi_admin,variation,hubungi_admin_0
+INT-0388,"Selamat siang kak, mau tanya bagaimana cara menghubungi penanggung jawab event Javara secara langsung??",hubungi_admin,variation,hubungi_admin_0
+INT-0409,"Pagi min, bagaimana cara menghubungi penanggung jawab event Javara secara langsung? ya",hubungi_admin,variation,hubungi_admin_0
+INT-0430,"Tanya dong, bagaimana cara menghubungi penanggung jawab event Javara secara langsung?",hubungi_admin,variation,hubungi_admin_0
+INT-0451,Info pls: bagaimana cara menghubungi penanggung jawab event Javara secara langsung? makasih,hubungi_admin,variation,hubungi_admin_0
+INT-0347,Mohon informasi nomor WhatsApp customer service resmi Javara.,hubungi_admin,formal,hubungi_admin_1
+INT-0368,"Halo admin, mohon informasi nomor WhatsApp customer service resmi Javara. Permisi.",hubungi_admin,variation,hubungi_admin_1
+INT-0389,"Selamat siang kak, mau tanya mohon informasi nomor WhatsApp customer service resmi Javara.?",hubungi_admin,variation,hubungi_admin_1
+INT-0410,"Pagi min, mohon informasi nomor WhatsApp customer service resmi Javara. ya",hubungi_admin,variation,hubungi_admin_1
+INT-0431,"Tanya dong, mohon informasi nomor WhatsApp customer service resmi Javara.",hubungi_admin,variation,hubungi_admin_1
+INT-0452,Info pls: mohon informasi nomor WhatsApp customer service resmi Javara. makasih,hubungi_admin,variation,hubungi_admin_1
+INT-0356,hubungin admin lwt mn min?,hubungi_admin,typo_slang,hubungi_admin_10
+INT-0377,"Halo admin, hubungin admin lwt mn min? Permisi.",hubungi_admin,variation,hubungi_admin_10
+INT-0398,"Selamat siang kak, mau tanya hubungin admin lwt mn min??",hubungi_admin,variation,hubungi_admin_10
+INT-0419,"Pagi min, hubungin admin lwt mn min? ya",hubungi_admin,variation,hubungi_admin_10
+INT-0440,"Tanya dong, hubungin admin lwt mn min?",hubungi_admin,variation,hubungi_admin_10
+INT-0357,ad no telp kantor ga kak?,hubungi_admin,typo_slang,hubungi_admin_11
+INT-0378,"Halo admin, ad no telp kantor ga kak? Permisi.",hubungi_admin,variation,hubungi_admin_11
+INT-0399,"Selamat siang kak, mau tanya ad no telp kantor ga kak??",hubungi_admin,variation,hubungi_admin_11
+INT-0420,"Pagi min, ad no telp kantor ga kak? ya",hubungi_admin,variation,hubungi_admin_11
+INT-0441,"Tanya dong, ad no telp kantor ga kak?",hubungi_admin,variation,hubungi_admin_11
+INT-0359,"Tiket saya belum terbit padahal sudah mendaftar, mohon dicek oleh admin.",hubungi_admin,formal,hubungi_admin_13
+INT-0380,"Halo admin, tiket saya belum terbit padahal sudah mendaftar, mohon dicek oleh admin. Permisi.",hubungi_admin,variation,hubungi_admin_13
+INT-0401,"Selamat siang kak, mau tanya tiket saya belum terbit padahal sudah mendaftar, mohon dicek oleh admin.?",hubungi_admin,variation,hubungi_admin_13
+INT-0422,"Pagi min, tiket saya belum terbit padahal sudah mendaftar, mohon dicek oleh admin. ya",hubungi_admin,variation,hubungi_admin_13
+INT-0443,"Tanya dong, tiket saya belum terbit padahal sudah mendaftar, mohon dicek oleh admin.",hubungi_admin,variation,hubungi_admin_13
+INT-0461,Berapa skor pertandingan sepak bola Liga Champions semalam?,out_of_context,formal,out_of_context_0
+INT-0479,"Halo admin, berapa skor pertandingan sepak bola Liga Champions semalam? Permisi.",out_of_context,variation,out_of_context_0
+INT-0497,"Selamat siang kak, mau tanya berapa skor pertandingan sepak bola Liga Champions semalam??",out_of_context,variation,out_of_context_0
+INT-0515,"Pagi min, berapa skor pertandingan sepak bola Liga Champions semalam? ya",out_of_context,variation,out_of_context_0
+INT-0533,"Tanya dong, berapa skor pertandingan sepak bola Liga Champions semalam?",out_of_context,variation,out_of_context_0
+INT-0551,Info pls: berapa skor pertandingan sepak bola Liga Champions semalam? makasih,out_of_context,variation,out_of_context_0
+INT-0569,Hai Javara! berapa skor pertandingan sepak bola Liga Champions semalam? thanks,out_of_context,variation,out_of_context_0
+INT-0462,Tolong rekomendasikan saham teknologi yang bagus untuk dibeli hari ini.,out_of_context,formal,out_of_context_1
+INT-0480,"Halo admin, tolong rekomendasikan saham teknologi yang bagus untuk dibeli hari ini. Permisi.",out_of_context,variation,out_of_context_1
+INT-0498,"Selamat siang kak, mau tanya tolong rekomendasikan saham teknologi yang bagus untuk dibeli hari ini.?",out_of_context,variation,out_of_context_1
+INT-0516,"Pagi min, tolong rekomendasikan saham teknologi yang bagus untuk dibeli hari ini. ya",out_of_context,variation,out_of_context_1
+INT-0534,"Tanya dong, tolong rekomendasikan saham teknologi yang bagus untuk dibeli hari ini.",out_of_context,variation,out_of_context_1
+INT-0552,Info pls: tolong rekomendasikan saham teknologi yang bagus untuk dibeli hari ini. makasih,out_of_context,variation,out_of_context_1
+INT-0570,Hai Javara! tolong rekomendasikan saham teknologi yang bagus untuk dibeli hari ini. thanks,out_of_context,variation,out_of_context_1
+INT-0471,rekomendasi laptop gaming budget 10jt dong min,out_of_context,informal,out_of_context_10
+INT-0489,"Halo admin, rekomendasi laptop gaming budget 10jt dong min Permisi.",out_of_context,variation,out_of_context_10
+INT-0507,"Selamat siang kak, mau tanya rekomendasi laptop gaming budget 10jt dong min?",out_of_context,variation,out_of_context_10
+INT-0525,"Pagi min, rekomendasi laptop gaming budget 10jt dong min ya",out_of_context,variation,out_of_context_10
+INT-0543,"Tanya dong, rekomendasi laptop gaming budget 10jt dong min",out_of_context,variation,out_of_context_10
+INT-0561,Info pls: rekomendasi laptop gaming budget 10jt dong min makasih,out_of_context,variation,out_of_context_10
+INT-0474,tulisin codingan python buat kalkulator dong min,out_of_context,typo_slang,out_of_context_13
+INT-0492,"Halo admin, tulisin codingan python buat kalkulator dong min Permisi.",out_of_context,variation,out_of_context_13
+INT-0510,"Selamat siang kak, mau tanya tulisin codingan python buat kalkulator dong min?",out_of_context,variation,out_of_context_13
+INT-0528,"Pagi min, tulisin codingan python buat kalkulator dong min ya",out_of_context,variation,out_of_context_13
+INT-0546,"Tanya dong, tulisin codingan python buat kalkulator dong min",out_of_context,variation,out_of_context_13
+INT-0564,Info pls: tulisin codingan python buat kalkulator dong min makasih,out_of_context,variation,out_of_context_13
