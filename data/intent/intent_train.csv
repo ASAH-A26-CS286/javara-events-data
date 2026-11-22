@@ -1,450 +1,451 @@
 id,text,intent,style,cluster_id
-INT-0016,lokasi acaranya dmn kak? di kemang sblah mana?,info_event,informal,info_event_15
-INT-0051,"Halo admin, lokasi acaranya dmn kak? di kemang sblah mana? Permisi.",info_event,variation,info_event_15
-INT-0086,"Selamat siang kak, mau tanya lokasi acaranya dmn kak? di kemang sblah mana??",info_event,variation,info_event_15
-INT-0017,event besok lokasinya di toko kemang ato di mitra min?,info_event,informal,info_event_16
-INT-0052,"Halo admin, event besok lokasinya di toko kemang ato di mitra min? Permisi.",info_event,variation,info_event_16
-INT-0087,"Selamat siang kak, mau tanya event besok lokasinya di toko kemang ato di mitra min??",info_event,variation,info_event_16
-INT-0018,alamat javara kemang patokannya apa kak?,info_event,informal,info_event_17
-INT-0053,"Halo admin, alamat javara kemang patokannya apa kak? Permisi.",info_event,variation,info_event_17
-INT-0088,"Selamat siang kak, mau tanya alamat javara kemang patokannya apa kak??",info_event,variation,info_event_17
-INT-0019,lksiny dmn min? bs share loc?,info_event,typo_slang,info_event_18
-INT-0054,"Halo admin, lksiny dmn min? bs share loc? Permisi.",info_event,variation,info_event_18
-INT-0089,"Selamat siang kak, mau tanya lksiny dmn min? bs share loc??",info_event,variation,info_event_18
-INT-0020,dmna t4 acarany kak?,info_event,typo_slang,info_event_19
-INT-0055,"Halo admin, dmna t4 acarany kak? Permisi.",info_event,variation,info_event_19
-INT-0090,"Selamat siang kak, mau tanya dmna t4 acarany kak??",info_event,variation,info_event_19
-INT-0003,Bisa infokan agenda kegiatan Javara Culture minggu ini?,info_event,formal,info_event_2
-INT-0038,"Halo admin, bisa infokan agenda kegiatan Javara Culture minggu ini? Permisi.",info_event,variation,info_event_2
-INT-0073,"Selamat siang kak, mau tanya bisa infokan agenda kegiatan Javara Culture minggu ini??",info_event,variation,info_event_2
-INT-0108,"Pagi min, bisa infokan agenda kegiatan Javara Culture minggu ini? ya",info_event,variation,info_event_2
-INT-0021,Tema apa saja yang biasa diangkat dalam kegiatan Javara Culture?,info_event,formal,info_event_20
-INT-0056,"Halo admin, tema apa saja yang biasa diangkat dalam kegiatan Javara Culture? Permisi.",info_event,variation,info_event_20
-INT-0091,"Selamat siang kak, mau tanya tema apa saja yang biasa diangkat dalam kegiatan Javara Culture??",info_event,variation,info_event_20
-INT-0022,Apakah workshop mengenal beras warisan nusantara cocok untuk pemula?,info_event,formal,info_event_21
-INT-0057,"Halo admin, apakah workshop mengenal beras warisan nusantara cocok untuk pemula? Permisi.",info_event,variation,info_event_21
-INT-0092,"Selamat siang kak, mau tanya apakah workshop mengenal beras warisan nusantara cocok untuk pemula??",info_event,variation,info_event_21
-INT-0023,Apa saja materi yang akan dipelajari pada sesi tasting madu hutan?,info_event,formal,info_event_22
-INT-0058,"Halo admin, apa saja materi yang akan dipelajari pada sesi tasting madu hutan? Permisi.",info_event,variation,info_event_22
-INT-0093,"Selamat siang kak, mau tanya apa saja materi yang akan dipelajari pada sesi tasting madu hutan??",info_event,variation,info_event_22
-INT-0024,itu acaranya ngapain aja ya min?,info_event,informal,info_event_23
-INT-0059,"Halo admin, itu acaranya ngapain aja ya min? Permisi.",info_event,variation,info_event_23
-INT-0094,"Selamat siang kak, mau tanya itu acaranya ngapain aja ya min??",info_event,variation,info_event_23
-INT-0025,workshopnya dapet bahan dan produk buat dibawa pulang ga?,info_event,informal,info_event_24
-INT-0060,"Halo admin, workshopnya dapet bahan dan produk buat dibawa pulang ga? Permisi.",info_event,variation,info_event_24
-INT-0095,"Selamat siang kak, mau tanya workshopnya dapet bahan dan produk buat dibawa pulang ga??",info_event,variation,info_event_24
-INT-0026,kegiatannya seru ga kak buat anak muda?,info_event,informal,info_event_25
-INT-0061,"Halo admin, kegiatannya seru ga kak buat anak muda? Permisi.",info_event,variation,info_event_25
-INT-0096,"Selamat siang kak, mau tanya kegiatannya seru ga kak buat anak muda??",info_event,variation,info_event_25
-INT-0027,temany ttg apa min yg bln ini?,info_event,typo_slang,info_event_26
-INT-0062,"Halo admin, temany ttg apa min yg bln ini? Permisi.",info_event,variation,info_event_26
-INT-0097,"Selamat siang kak, mau tanya temany ttg apa min yg bln ini??",info_event,variation,info_event_26
-INT-0028,dpt cicipan mknan ga min di acaranya?,info_event,typo_slang,info_event_27
-INT-0063,"Halo admin, dpt cicipan mknan ga min di acaranya? Permisi.",info_event,variation,info_event_27
-INT-0098,"Selamat siang kak, mau tanya dpt cicipan mknan ga min di acaranya??",info_event,variation,info_event_27
-INT-0029,Berapa biaya pendaftaran untuk mengikuti sesi fine dining artisan?,info_event,formal,info_event_28
-INT-0064,"Halo admin, berapa biaya pendaftaran untuk mengikuti sesi fine dining artisan? Permisi.",info_event,variation,info_event_28
-INT-0099,"Selamat siang kak, mau tanya berapa biaya pendaftaran untuk mengikuti sesi fine dining artisan??",info_event,variation,info_event_28
-INT-0030,Apakah kegiatan pasar artisan terbuka gratis untuk umum?,info_event,formal,info_event_29
-INT-0065,"Halo admin, apakah kegiatan pasar artisan terbuka gratis untuk umum? Permisi.",info_event,variation,info_event_29
-INT-0100,"Selamat siang kak, mau tanya apakah kegiatan pasar artisan terbuka gratis untuk umum??",info_event,variation,info_event_29
-INT-0004,Acara memasak bersama chef diadakan hari apa?,info_event,formal,info_event_3
-INT-0039,"Halo admin, acara memasak bersama chef diadakan hari apa? Permisi.",info_event,variation,info_event_3
-INT-0074,"Selamat siang kak, mau tanya acara memasak bersama chef diadakan hari apa??",info_event,variation,info_event_3
-INT-0109,"Pagi min, acara memasak bersama chef diadakan hari apa? ya",info_event,variation,info_event_3
-INT-0031,Apakah ada syarat khusus untuk mengikuti kelas kuliner nusantara?,info_event,formal,info_event_30
-INT-0066,"Halo admin, apakah ada syarat khusus untuk mengikuti kelas kuliner nusantara? Permisi.",info_event,variation,info_event_30
-INT-0101,"Selamat siang kak, mau tanya apakah ada syarat khusus untuk mengikuti kelas kuliner nusantara??",info_event,variation,info_event_30
-INT-0032,ikut acaranya bayar berapa kak?,info_event,informal,info_event_31
-INT-0067,"Halo admin, ikut acaranya bayar berapa kak? Permisi.",info_event,variation,info_event_31
-INT-0102,"Selamat siang kak, mau tanya ikut acaranya bayar berapa kak??",info_event,variation,info_event_31
-INT-0033,acara besok gratis ato bayar min?,info_event,informal,info_event_32
-INT-0068,"Halo admin, acara besok gratis ato bayar min? Permisi.",info_event,variation,info_event_32
-INT-0103,"Selamat siang kak, mau tanya acara besok gratis ato bayar min??",info_event,variation,info_event_32
-INT-0034,tiket masuknya harganya brp min?,info_event,typo_slang,info_event_33
-INT-0069,"Halo admin, tiket masuknya harganya brp min? Permisi.",info_event,variation,info_event_33
-INT-0104,"Selamat siang kak, mau tanya tiket masuknya harganya brp min??",info_event,variation,info_event_33
-INT-0035,byr brp min buat ikt tasting cokelat?,info_event,typo_slang,info_event_34
-INT-0070,"Halo admin, byr brp min buat ikt tasting cokelat? Permisi.",info_event,variation,info_event_34
-INT-0105,"Selamat siang kak, mau tanya byr brp min buat ikt tasting cokelat??",info_event,variation,info_event_34
-INT-0005,Kapan ada event bazar atau pasar artisan di toko?,info_event,formal,info_event_4
-INT-0040,"Halo admin, kapan ada event bazar atau pasar artisan di toko? Permisi.",info_event,variation,info_event_4
-INT-0075,"Selamat siang kak, mau tanya kapan ada event bazar atau pasar artisan di toko??",info_event,variation,info_event_4
-INT-0110,"Pagi min, kapan ada event bazar atau pasar artisan di toko? ya",info_event,variation,info_event_4
-INT-0006,min event workshop selanjutnya tgl brp ya?,info_event,informal,info_event_5
-INT-0041,"Halo admin, min event workshop selanjutnya tgl brp ya? Permisi.",info_event,variation,info_event_5
-INT-0076,"Selamat siang kak, mau tanya min event workshop selanjutnya tgl brp ya??",info_event,variation,info_event_5
-INT-0111,"Pagi min, min event workshop selanjutnya tgl brp ya? ya",info_event,variation,info_event_5
-INT-0007,kapan ada acara lagi di kemang kak?,info_event,informal,info_event_6
-INT-0042,"Halo admin, kapan ada acara lagi di kemang kak? Permisi.",info_event,variation,info_event_6
-INT-0077,"Selamat siang kak, mau tanya kapan ada acara lagi di kemang kak??",info_event,variation,info_event_6
-INT-0112,"Pagi min, kapan ada acara lagi di kemang kak? ya",info_event,variation,info_event_6
-INT-0008,spill jadwal event javara dong min,info_event,informal,info_event_7
-INT-0043,"Halo admin, spill jadwal event javara dong min Permisi.",info_event,variation,info_event_7
-INT-0078,"Selamat siang kak, mau tanya spill jadwal event javara dong min?",info_event,variation,info_event_7
-INT-0113,"Pagi min, spill jadwal event javara dong min ya",info_event,variation,info_event_7
-INT-0009,ada jadwal buat besok sabtu ga min?,info_event,informal,info_event_8
-INT-0044,"Halo admin, ada jadwal buat besok sabtu ga min? Permisi.",info_event,variation,info_event_8
-INT-0079,"Selamat siang kak, mau tanya ada jadwal buat besok sabtu ga min??",info_event,variation,info_event_8
-INT-0114,"Pagi min, ada jadwal buat besok sabtu ga min? ya",info_event,variation,info_event_8
-INT-0010,tgl brp kls fermentasinya kak?,info_event,typo_slang,info_event_9
-INT-0045,"Halo admin, tgl brp kls fermentasinya kak? Permisi.",info_event,variation,info_event_9
-INT-0080,"Selamat siang kak, mau tanya tgl brp kls fermentasinya kak??",info_event,variation,info_event_9
-INT-0115,"Pagi min, tgl brp kls fermentasinya kak? ya",info_event,variation,info_event_9
-INT-0130,msh ad slot kosong ga min?,cara_daftar,typo_slang,cara_daftar_14
-INT-0159,"Halo admin, msh ad slot kosong ga min? Permisi.",cara_daftar,variation,cara_daftar_14
-INT-0188,"Selamat siang kak, mau tanya msh ad slot kosong ga min??",cara_daftar,variation,cara_daftar_14
-INT-0217,"Pagi min, msh ad slot kosong ga min? ya",cara_daftar,variation,cara_daftar_14
-INT-0131,kuotany tgl brp min?,cara_daftar,typo_slang,cara_daftar_15
-INT-0160,"Halo admin, kuotany tgl brp min? Permisi.",cara_daftar,variation,cara_daftar_15
-INT-0189,"Selamat siang kak, mau tanya kuotany tgl brp min??",cara_daftar,variation,cara_daftar_15
-INT-0218,"Pagi min, kuotany tgl brp min? ya",cara_daftar,variation,cara_daftar_15
-INT-0132,Apakah saya bisa mendaftarkan teman saya dengan kontak yang sama?,cara_daftar,formal,cara_daftar_16
-INT-0161,"Halo admin, apakah saya bisa mendaftarkan teman saya dengan kontak yang sama? Permisi.",cara_daftar,variation,cara_daftar_16
-INT-0190,"Selamat siang kak, mau tanya apakah saya bisa mendaftarkan teman saya dengan kontak yang sama??",cara_daftar,variation,cara_daftar_16
-INT-0219,"Pagi min, apakah saya bisa mendaftarkan teman saya dengan kontak yang sama? ya",cara_daftar,variation,cara_daftar_16
-INT-0133,Bagaimana jika saya ingin membatalkan registrasi yang sudah dibuat?,cara_daftar,formal,cara_daftar_17
-INT-0162,"Halo admin, bagaimana jika saya ingin membatalkan registrasi yang sudah dibuat? Permisi.",cara_daftar,variation,cara_daftar_17
-INT-0191,"Selamat siang kak, mau tanya bagaimana jika saya ingin membatalkan registrasi yang sudah dibuat??",cara_daftar,variation,cara_daftar_17
-INT-0220,"Pagi min, bagaimana jika saya ingin membatalkan registrasi yang sudah dibuat? ya",cara_daftar,variation,cara_daftar_17
-INT-0134,Apakah ada notifikasi konfirmasi setelah berhasil mendaftar?,cara_daftar,formal,cara_daftar_18
-INT-0163,"Halo admin, apakah ada notifikasi konfirmasi setelah berhasil mendaftar? Permisi.",cara_daftar,variation,cara_daftar_18
-INT-0192,"Selamat siang kak, mau tanya apakah ada notifikasi konfirmasi setelah berhasil mendaftar??",cara_daftar,variation,cara_daftar_18
-INT-0221,"Pagi min, apakah ada notifikasi konfirmasi setelah berhasil mendaftar? ya",cara_daftar,variation,cara_daftar_18
-INT-0135,bisa daftar buat 2 orang sekaligus ga kak?,cara_daftar,informal,cara_daftar_19
-INT-0164,"Halo admin, bisa daftar buat 2 orang sekaligus ga kak? Permisi.",cara_daftar,variation,cara_daftar_19
-INT-0193,"Selamat siang kak, mau tanya bisa daftar buat 2 orang sekaligus ga kak??",cara_daftar,variation,cara_daftar_19
-INT-0222,"Pagi min, bisa daftar buat 2 orang sekaligus ga kak? ya",cara_daftar,variation,cara_daftar_19
-INT-0118,Apakah pendaftaran dapat dilakukan secara online melalui website?,cara_daftar,formal,cara_daftar_2
-INT-0147,"Halo admin, apakah pendaftaran dapat dilakukan secara online melalui website? Permisi.",cara_daftar,variation,cara_daftar_2
-INT-0176,"Selamat siang kak, mau tanya apakah pendaftaran dapat dilakukan secara online melalui website??",cara_daftar,variation,cara_daftar_2
-INT-0205,"Pagi min, apakah pendaftaran dapat dilakukan secara online melalui website? ya",cara_daftar,variation,cara_daftar_2
-INT-0136,kalo mau cancel pendaftaran caranya gimana ya min?,cara_daftar,informal,cara_daftar_20
-INT-0165,"Halo admin, kalo mau cancel pendaftaran caranya gimana ya min? Permisi.",cara_daftar,variation,cara_daftar_20
-INT-0194,"Selamat siang kak, mau tanya kalo mau cancel pendaftaran caranya gimana ya min??",cara_daftar,variation,cara_daftar_20
-INT-0223,"Pagi min, kalo mau cancel pendaftaran caranya gimana ya min? ya",cara_daftar,variation,cara_daftar_20
-INT-0137,bisa ganti nama pendaftar ga min?,cara_daftar,informal,cara_daftar_21
-INT-0166,"Halo admin, bisa ganti nama pendaftar ga min? Permisi.",cara_daftar,variation,cara_daftar_21
-INT-0195,"Selamat siang kak, mau tanya bisa ganti nama pendaftar ga min??",cara_daftar,variation,cara_daftar_21
-INT-0224,"Pagi min, bisa ganti nama pendaftar ga min? ya",cara_daftar,variation,cara_daftar_21
-INT-0138,klo udh dftar dpt email konfirmasi ga kak?,cara_daftar,typo_slang,cara_daftar_22
-INT-0167,"Halo admin, klo udh dftar dpt email konfirmasi ga kak? Permisi.",cara_daftar,variation,cara_daftar_22
-INT-0196,"Selamat siang kak, mau tanya klo udh dftar dpt email konfirmasi ga kak??",cara_daftar,variation,cara_daftar_22
-INT-0225,"Pagi min, klo udh dftar dpt email konfirmasi ga kak? ya",cara_daftar,variation,cara_daftar_22
-INT-0139,dftar double pke email sama bsa ga min?,cara_daftar,typo_slang,cara_daftar_23
-INT-0168,"Halo admin, dftar double pke email sama bsa ga min? Permisi.",cara_daftar,variation,cara_daftar_23
-INT-0197,"Selamat siang kak, mau tanya dftar double pke email sama bsa ga min??",cara_daftar,variation,cara_daftar_23
-INT-0226,"Pagi min, dftar double pke email sama bsa ga min? ya",cara_daftar,variation,cara_daftar_23
-INT-0140,Apakah bisa langsung datang dan mendaftar di tempat acara?,cara_daftar,formal,cara_daftar_24
-INT-0169,"Halo admin, apakah bisa langsung datang dan mendaftar di tempat acara? Permisi.",cara_daftar,variation,cara_daftar_24
-INT-0198,"Selamat siang kak, mau tanya apakah bisa langsung datang dan mendaftar di tempat acara??",cara_daftar,variation,cara_daftar_24
-INT-0227,"Pagi min, apakah bisa langsung datang dan mendaftar di tempat acara? ya",cara_daftar,variation,cara_daftar_24
-INT-0141,Apakah menerima pendaftaran on the spot jika kuota masih ada?,cara_daftar,formal,cara_daftar_25
-INT-0170,"Halo admin, apakah menerima pendaftaran on the spot jika kuota masih ada? Permisi.",cara_daftar,variation,cara_daftar_25
-INT-0199,"Selamat siang kak, mau tanya apakah menerima pendaftaran on the spot jika kuota masih ada??",cara_daftar,variation,cara_daftar_25
-INT-0228,"Pagi min, apakah menerima pendaftaran on the spot jika kuota masih ada? ya",cara_daftar,variation,cara_daftar_25
-INT-0142,bisa daftar langsung di toko kemang pas hari H ga min?,cara_daftar,informal,cara_daftar_26
-INT-0171,"Halo admin, bisa daftar langsung di toko kemang pas hari H ga min? Permisi.",cara_daftar,variation,cara_daftar_26
-INT-0200,"Selamat siang kak, mau tanya bisa daftar langsung di toko kemang pas hari H ga min??",cara_daftar,variation,cara_daftar_26
-INT-0229,"Pagi min, bisa daftar langsung di toko kemang pas hari H ga min? ya",cara_daftar,variation,cara_daftar_26
-INT-0143,ots bs ga kak klu lgsg dtg?,cara_daftar,typo_slang,cara_daftar_27
-INT-0172,"Halo admin, ots bs ga kak klu lgsg dtg? Permisi.",cara_daftar,variation,cara_daftar_27
-INT-0201,"Selamat siang kak, mau tanya ots bs ga kak klu lgsg dtg??",cara_daftar,variation,cara_daftar_27
-INT-0230,"Pagi min, ots bs ga kak klu lgsg dtg? ya",cara_daftar,variation,cara_daftar_27
-INT-0144,lgsg dtg tanpa dftar web boleh ga min?,cara_daftar,typo_slang,cara_daftar_28
-INT-0173,"Halo admin, lgsg dtg tanpa dftar web boleh ga min? Permisi.",cara_daftar,variation,cara_daftar_28
-INT-0202,"Selamat siang kak, mau tanya lgsg dtg tanpa dftar web boleh ga min??",cara_daftar,variation,cara_daftar_28
-INT-0119,Mohon panduan langkah pendaftaran workshop akhir pekan.,cara_daftar,formal,cara_daftar_3
-INT-0148,"Halo admin, mohon panduan langkah pendaftaran workshop akhir pekan. Permisi.",cara_daftar,variation,cara_daftar_3
-INT-0177,"Selamat siang kak, mau tanya mohon panduan langkah pendaftaran workshop akhir pekan.?",cara_daftar,variation,cara_daftar_3
-INT-0206,"Pagi min, mohon panduan langkah pendaftaran workshop akhir pekan. ya",cara_daftar,variation,cara_daftar_3
-INT-0120,cara daftarnya gimana ya min?,cara_daftar,informal,cara_daftar_4
-INT-0149,"Halo admin, cara daftarnya gimana ya min? Permisi.",cara_daftar,variation,cara_daftar_4
-INT-0178,"Selamat siang kak, mau tanya cara daftarnya gimana ya min??",cara_daftar,variation,cara_daftar_4
-INT-0207,"Pagi min, cara daftarnya gimana ya min? ya",cara_daftar,variation,cara_daftar_4
-INT-0121,kak link pendaftarannya di sebelah mana ya?,cara_daftar,informal,cara_daftar_5
-INT-0150,"Halo admin, kak link pendaftarannya di sebelah mana ya? Permisi.",cara_daftar,variation,cara_daftar_5
-INT-0179,"Selamat siang kak, mau tanya kak link pendaftarannya di sebelah mana ya??",cara_daftar,variation,cara_daftar_5
-INT-0208,"Pagi min, kak link pendaftarannya di sebelah mana ya? ya",cara_daftar,variation,cara_daftar_5
-INT-0122,"mau ikutan dong min, daftar lewat mana ya?",cara_daftar,informal,cara_daftar_6
-INT-0151,"Halo admin, mau ikutan dong min, daftar lewat mana ya? Permisi.",cara_daftar,variation,cara_daftar_6
-INT-0180,"Selamat siang kak, mau tanya mau ikutan dong min, daftar lewat mana ya??",cara_daftar,variation,cara_daftar_6
-INT-0209,"Pagi min, mau ikutan dong min, daftar lewat mana ya? ya",cara_daftar,variation,cara_daftar_6
-INT-0123,dftrnya kmn ya kak? bgi linknya dong,cara_daftar,typo_slang,cara_daftar_7
-INT-0152,"Halo admin, dftrnya kmn ya kak? bgi linknya dong Permisi.",cara_daftar,variation,cara_daftar_7
-INT-0181,"Selamat siang kak, mau tanya dftrnya kmn ya kak? bgi linknya dong?",cara_daftar,variation,cara_daftar_7
-INT-0210,"Pagi min, dftrnya kmn ya kak? bgi linknya dong ya",cara_daftar,variation,cara_daftar_7
-INT-0124,gmn cra dftar workshopnya min?,cara_daftar,typo_slang,cara_daftar_8
-INT-0153,"Halo admin, gmn cra dftar workshopnya min? Permisi.",cara_daftar,variation,cara_daftar_8
-INT-0182,"Selamat siang kak, mau tanya gmn cra dftar workshopnya min??",cara_daftar,variation,cara_daftar_8
-INT-0211,"Pagi min, gmn cra dftar workshopnya min? ya",cara_daftar,variation,cara_daftar_8
-INT-0125,link registrasiny dmn kak?,cara_daftar,typo_slang,cara_daftar_9
-INT-0154,"Halo admin, link registrasiny dmn kak? Permisi.",cara_daftar,variation,cara_daftar_9
-INT-0183,"Selamat siang kak, mau tanya link registrasiny dmn kak??",cara_daftar,variation,cara_daftar_9
-INT-0212,"Pagi min, link registrasiny dmn kak? ya",cara_daftar,variation,cara_daftar_9
-INT-0245,toko javara kemang buka jam berapa sampai jam berapa kak?,info_javara,informal,info_javara_14
-INT-0272,"Halo admin, toko javara kemang buka jam berapa sampai jam berapa kak? Permisi.",info_javara,variation,info_javara_14
-INT-0299,"Selamat siang kak, mau tanya toko javara kemang buka jam berapa sampai jam berapa kak??",info_javara,variation,info_javara_14
-INT-0326,"Pagi min, toko javara kemang buka jam berapa sampai jam berapa kak? ya",info_javara,variation,info_javara_14
-INT-0246,di kemang ada restonya juga ga min atau cuma supermarket?,info_javara,informal,info_javara_15
-INT-0273,"Halo admin, di kemang ada restonya juga ga min atau cuma supermarket? Permisi.",info_javara,variation,info_javara_15
-INT-0300,"Selamat siang kak, mau tanya di kemang ada restonya juga ga min atau cuma supermarket??",info_javara,variation,info_javara_15
-INT-0327,"Pagi min, di kemang ada restonya juga ga min atau cuma supermarket? ya",info_javara,variation,info_javara_15
-INT-0247,javara store kemang buka tiap hari ga ya?,info_javara,informal,info_javara_16
-INT-0274,"Halo admin, javara store kemang buka tiap hari ga ya? Permisi.",info_javara,variation,info_javara_16
-INT-0301,"Selamat siang kak, mau tanya javara store kemang buka tiap hari ga ya??",info_javara,variation,info_javara_16
-INT-0328,"Pagi min, javara store kemang buka tiap hari ga ya? ya",info_javara,variation,info_javara_16
-INT-0248,tko kmang dkt mana min patokanny?,info_javara,typo_slang,info_javara_17
-INT-0275,"Halo admin, tko kmang dkt mana min patokanny? Permisi.",info_javara,variation,info_javara_17
-INT-0302,"Selamat siang kak, mau tanya tko kmang dkt mana min patokanny??",info_javara,variation,info_javara_17
-INT-0329,"Pagi min, tko kmang dkt mana min patokanny? ya",info_javara,variation,info_javara_17
-INT-0249,bka jam brp toko kmang kak?,info_javara,typo_slang,info_javara_18
-INT-0276,"Halo admin, bka jam brp toko kmang kak? Permisi.",info_javara,variation,info_javara_18
-INT-0303,"Selamat siang kak, mau tanya bka jam brp toko kmang kak??",info_javara,variation,info_javara_18
-INT-0330,"Pagi min, bka jam brp toko kmang kak? ya",info_javara,variation,info_javara_18
-INT-0250,ad cafe ny ga di toko kmang?,info_javara,typo_slang,info_javara_19
-INT-0277,"Halo admin, ad cafe ny ga di toko kmang? Permisi.",info_javara,variation,info_javara_19
-INT-0304,"Selamat siang kak, mau tanya ad cafe ny ga di toko kmang??",info_javara,variation,info_javara_19
-INT-0331,"Pagi min, ad cafe ny ga di toko kmang? ya",info_javara,variation,info_javara_19
-INT-0233,Mengapa produk Javara berfokus pada pangan alami dan artisan Indonesia?,info_javara,formal,info_javara_2
-INT-0260,"Halo admin, mengapa produk Javara berfokus pada pangan alami dan artisan Indonesia? Permisi.",info_javara,variation,info_javara_2
-INT-0287,"Selamat siang kak, mau tanya mengapa produk Javara berfokus pada pangan alami dan artisan Indonesia??",info_javara,variation,info_javara_2
-INT-0314,"Pagi min, mengapa produk Javara berfokus pada pangan alami dan artisan Indonesia? ya",info_javara,variation,info_javara_2
-INT-0341,"Tanya dong, mengapa produk Javara berfokus pada pangan alami dan artisan Indonesia?",info_javara,variation,info_javara_2
-INT-0251,Dari daerah mana saja Javara bermitra dengan petani lokal?,info_javara,formal,info_javara_20
-INT-0278,"Halo admin, dari daerah mana saja Javara bermitra dengan petani lokal? Permisi.",info_javara,variation,info_javara_20
-INT-0305,"Selamat siang kak, mau tanya dari daerah mana saja Javara bermitra dengan petani lokal??",info_javara,variation,info_javara_20
-INT-0332,"Pagi min, dari daerah mana saja Javara bermitra dengan petani lokal? ya",info_javara,variation,info_javara_20
-INT-0252,Bagaimana cara Javara menjaga kualitas varietas beras dan rempah warisan?,info_javara,formal,info_javara_21
-INT-0279,"Halo admin, bagaimana cara Javara menjaga kualitas varietas beras dan rempah warisan? Permisi.",info_javara,variation,info_javara_21
-INT-0306,"Selamat siang kak, mau tanya bagaimana cara Javara menjaga kualitas varietas beras dan rempah warisan??",info_javara,variation,info_javara_21
-INT-0333,"Pagi min, bagaimana cara Javara menjaga kualitas varietas beras dan rempah warisan? ya",info_javara,variation,info_javara_21
-INT-0253,Apakah Javara membuka kesempatan kolaborasi bagi produsen pangan lokal?,info_javara,formal,info_javara_22
-INT-0280,"Halo admin, apakah Javara membuka kesempatan kolaborasi bagi produsen pangan lokal? Permisi.",info_javara,variation,info_javara_22
-INT-0307,"Selamat siang kak, mau tanya apakah Javara membuka kesempatan kolaborasi bagi produsen pangan lokal??",info_javara,variation,info_javara_22
-INT-0334,"Pagi min, apakah Javara membuka kesempatan kolaborasi bagi produsen pangan lokal? ya",info_javara,variation,info_javara_22
-INT-0254,javara dapet bahan pangan dari petani mana aja kak?,info_javara,informal,info_javara_23
-INT-0281,"Halo admin, javara dapet bahan pangan dari petani mana aja kak? Permisi.",info_javara,variation,info_javara_23
-INT-0308,"Selamat siang kak, mau tanya javara dapet bahan pangan dari petani mana aja kak??",info_javara,variation,info_javara_23
-INT-0335,"Pagi min, javara dapet bahan pangan dari petani mana aja kak? ya",info_javara,variation,info_javara_23
-INT-0255,beras artisan javara asalnya dari daerah mana min?,info_javara,informal,info_javara_24
-INT-0282,"Halo admin, beras artisan javara asalnya dari daerah mana min? Permisi.",info_javara,variation,info_javara_24
-INT-0309,"Selamat siang kak, mau tanya beras artisan javara asalnya dari daerah mana min??",info_javara,variation,info_javara_24
-INT-0336,"Pagi min, beras artisan javara asalnya dari daerah mana min? ya",info_javara,variation,info_javara_24
-INT-0256,petani mitranya javara dmn aja kak?,info_javara,typo_slang,info_javara_25
-INT-0283,"Halo admin, petani mitranya javara dmn aja kak? Permisi.",info_javara,variation,info_javara_25
-INT-0310,"Selamat siang kak, mau tanya petani mitranya javara dmn aja kak??",info_javara,variation,info_javara_25
-INT-0337,"Pagi min, petani mitranya javara dmn aja kak? ya",info_javara,variation,info_javara_25
-INT-0257,apakah javara bina petani lgsg min?,info_javara,typo_slang,info_javara_26
-INT-0284,"Halo admin, apakah javara bina petani lgsg min? Permisi.",info_javara,variation,info_javara_26
-INT-0311,"Selamat siang kak, mau tanya apakah javara bina petani lgsg min??",info_javara,variation,info_javara_26
-INT-0338,"Pagi min, apakah javara bina petani lgsg min? ya",info_javara,variation,info_javara_26
-INT-0234,Apakah seluruh produk pangan Javara bersertifikat organik?,info_javara,formal,info_javara_3
-INT-0261,"Halo admin, apakah seluruh produk pangan Javara bersertifikat organik? Permisi.",info_javara,variation,info_javara_3
-INT-0288,"Selamat siang kak, mau tanya apakah seluruh produk pangan Javara bersertifikat organik??",info_javara,variation,info_javara_3
-INT-0315,"Pagi min, apakah seluruh produk pangan Javara bersertifikat organik? ya",info_javara,variation,info_javara_3
-INT-0342,"Tanya dong, apakah seluruh produk pangan Javara bersertifikat organik?",info_javara,variation,info_javara_3
-INT-0235,javara itu perusahaan apa sih min sebenernya?,info_javara,informal,info_javara_4
-INT-0262,"Halo admin, javara itu perusahaan apa sih min sebenernya? Permisi.",info_javara,variation,info_javara_4
-INT-0289,"Selamat siang kak, mau tanya javara itu perusahaan apa sih min sebenernya??",info_javara,variation,info_javara_4
-INT-0316,"Pagi min, javara itu perusahaan apa sih min sebenernya? ya",info_javara,variation,info_javara_4
-INT-0343,"Tanya dong, javara itu perusahaan apa sih min sebenernya?",info_javara,variation,info_javara_4
-INT-0236,produk andalan javara apa aja ya kak?,info_javara,informal,info_javara_5
-INT-0263,"Halo admin, produk andalan javara apa aja ya kak? Permisi.",info_javara,variation,info_javara_5
-INT-0290,"Selamat siang kak, mau tanya produk andalan javara apa aja ya kak??",info_javara,variation,info_javara_5
-INT-0317,"Pagi min, produk andalan javara apa aja ya kak? ya",info_javara,variation,info_javara_5
-INT-0344,"Tanya dong, produk andalan javara apa aja ya kak?",info_javara,variation,info_javara_5
-INT-0237,ceritain dong min tentang sejarah javara indonesia,info_javara,informal,info_javara_6
-INT-0264,"Halo admin, ceritain dong min tentang sejarah javara indonesia Permisi.",info_javara,variation,info_javara_6
-INT-0291,"Selamat siang kak, mau tanya ceritain dong min tentang sejarah javara indonesia?",info_javara,variation,info_javara_6
-INT-0318,"Pagi min, ceritain dong min tentang sejarah javara indonesia ya",info_javara,variation,info_javara_6
-INT-0345,"Tanya dong, ceritain dong min tentang sejarah javara indonesia",info_javara,variation,info_javara_6
-INT-0238,javara tuh jual apa aja kak?,info_javara,informal,info_javara_7
-INT-0265,"Halo admin, javara tuh jual apa aja kak? Permisi.",info_javara,variation,info_javara_7
-INT-0292,"Selamat siang kak, mau tanya javara tuh jual apa aja kak??",info_javara,variation,info_javara_7
-INT-0319,"Pagi min, javara tuh jual apa aja kak? ya",info_javara,variation,info_javara_7
-INT-0239,ap itu javara culture min?,info_javara,typo_slang,info_javara_8
-INT-0266,"Halo admin, ap itu javara culture min? Permisi.",info_javara,variation,info_javara_8
-INT-0293,"Selamat siang kak, mau tanya ap itu javara culture min??",info_javara,variation,info_javara_8
-INT-0320,"Pagi min, ap itu javara culture min? ya",info_javara,variation,info_javara_8
-INT-0240,prdk javara organik smua ya kak?,info_javara,typo_slang,info_javara_9
-INT-0267,"Halo admin, prdk javara organik smua ya kak? Permisi.",info_javara,variation,info_javara_9
-INT-0294,"Selamat siang kak, mau tanya prdk javara organik smua ya kak??",info_javara,variation,info_javara_9
-INT-0321,"Pagi min, prdk javara organik smua ya kak? ya",info_javara,variation,info_javara_9
-INT-0358,"Saya mengalami kendala saat submit form, mohon bantuan tim teknis.",hubungi_admin,formal,hubungi_admin_12
-INT-0379,"Halo admin, saya mengalami kendala saat submit form, mohon bantuan tim teknis. Permisi.",hubungi_admin,variation,hubungi_admin_12
-INT-0400,"Selamat siang kak, mau tanya saya mengalami kendala saat submit form, mohon bantuan tim teknis.?",hubungi_admin,variation,hubungi_admin_12
-INT-0421,"Pagi min, saya mengalami kendala saat submit form, mohon bantuan tim teknis. ya",hubungi_admin,variation,hubungi_admin_12
-INT-0442,"Tanya dong, saya mengalami kendala saat submit form, mohon bantuan tim teknis.",hubungi_admin,variation,hubungi_admin_12
-INT-0360,Saya ingin mengajukan keluhan terkait fasilitas di lokasi acara.,hubungi_admin,formal,hubungi_admin_14
-INT-0381,"Halo admin, saya ingin mengajukan keluhan terkait fasilitas di lokasi acara. Permisi.",hubungi_admin,variation,hubungi_admin_14
-INT-0402,"Selamat siang kak, mau tanya saya ingin mengajukan keluhan terkait fasilitas di lokasi acara.?",hubungi_admin,variation,hubungi_admin_14
-INT-0423,"Pagi min, saya ingin mengajukan keluhan terkait fasilitas di lokasi acara. ya",hubungi_admin,variation,hubungi_admin_14
-INT-0444,"Tanya dong, saya ingin mengajukan keluhan terkait fasilitas di lokasi acara.",hubungi_admin,variation,hubungi_admin_14
-INT-0361,kak tolong dong form pendaftaranku error terus,hubungi_admin,informal,hubungi_admin_15
-INT-0382,"Halo admin, kak tolong dong form pendaftaranku error terus Permisi.",hubungi_admin,variation,hubungi_admin_15
-INT-0403,"Selamat siang kak, mau tanya kak tolong dong form pendaftaranku error terus?",hubungi_admin,variation,hubungi_admin_15
-INT-0424,"Pagi min, kak tolong dong form pendaftaranku error terus ya",hubungi_admin,variation,hubungi_admin_15
-INT-0445,"Tanya dong, kak tolong dong form pendaftaranku error terus",hubungi_admin,variation,hubungi_admin_15
-INT-0362,"min tiketku belum masuk, tolong bantuannya ya",hubungi_admin,informal,hubungi_admin_16
-INT-0383,"Halo admin, min tiketku belum masuk, tolong bantuannya ya Permisi.",hubungi_admin,variation,hubungi_admin_16
-INT-0404,"Selamat siang kak, mau tanya min tiketku belum masuk, tolong bantuannya ya?",hubungi_admin,variation,hubungi_admin_16
-INT-0425,"Pagi min, min tiketku belum masuk, tolong bantuannya ya ya",hubungi_admin,variation,hubungi_admin_16
-INT-0446,"Tanya dong, min tiketku belum masuk, tolong bantuannya ya",hubungi_admin,variation,hubungi_admin_16
-INT-0363,mau komplain soal parkiran event kemaren nih min ke siapa ya?,hubungi_admin,informal,hubungi_admin_17
-INT-0384,"Halo admin, mau komplain soal parkiran event kemaren nih min ke siapa ya? Permisi.",hubungi_admin,variation,hubungi_admin_17
-INT-0405,"Selamat siang kak, mau tanya mau komplain soal parkiran event kemaren nih min ke siapa ya??",hubungi_admin,variation,hubungi_admin_17
-INT-0426,"Pagi min, mau komplain soal parkiran event kemaren nih min ke siapa ya? ya",hubungi_admin,variation,hubungi_admin_17
-INT-0447,"Tanya dong, mau komplain soal parkiran event kemaren nih min ke siapa ya?",hubungi_admin,variation,hubungi_admin_17
-INT-0364,bntu min web error pas submit,hubungi_admin,typo_slang,hubungi_admin_18
-INT-0385,"Halo admin, bntu min web error pas submit Permisi.",hubungi_admin,variation,hubungi_admin_18
-INT-0406,"Selamat siang kak, mau tanya bntu min web error pas submit?",hubungi_admin,variation,hubungi_admin_18
-INT-0427,"Pagi min, bntu min web error pas submit ya",hubungi_admin,variation,hubungi_admin_18
-INT-0448,"Tanya dong, bntu min web error pas submit",hubungi_admin,variation,hubungi_admin_18
-INT-0365,komplain acara kmarin kmn min?,hubungi_admin,typo_slang,hubungi_admin_19
-INT-0386,"Halo admin, komplain acara kmarin kmn min? Permisi.",hubungi_admin,variation,hubungi_admin_19
-INT-0407,"Selamat siang kak, mau tanya komplain acara kmarin kmn min??",hubungi_admin,variation,hubungi_admin_19
-INT-0428,"Pagi min, komplain acara kmarin kmn min? ya",hubungi_admin,variation,hubungi_admin_19
-INT-0449,"Tanya dong, komplain acara kmarin kmn min?",hubungi_admin,variation,hubungi_admin_19
-INT-0348,Apakah ada narahubung yang dapat dihubungi untuk kerja sama institusi?,hubungi_admin,formal,hubungi_admin_2
-INT-0369,"Halo admin, apakah ada narahubung yang dapat dihubungi untuk kerja sama institusi? Permisi.",hubungi_admin,variation,hubungi_admin_2
-INT-0390,"Selamat siang kak, mau tanya apakah ada narahubung yang dapat dihubungi untuk kerja sama institusi??",hubungi_admin,variation,hubungi_admin_2
-INT-0411,"Pagi min, apakah ada narahubung yang dapat dihubungi untuk kerja sama institusi? ya",hubungi_admin,variation,hubungi_admin_2
-INT-0432,"Tanya dong, apakah ada narahubung yang dapat dihubungi untuk kerja sama institusi?",hubungi_admin,variation,hubungi_admin_2
-INT-0453,Info pls: apakah ada narahubung yang dapat dihubungi untuk kerja sama institusi? makasih,hubungi_admin,variation,hubungi_admin_2
-INT-0366,admn tlg respon dm ku ya,hubungi_admin,typo_slang,hubungi_admin_20
-INT-0387,"Halo admin, admn tlg respon dm ku ya Permisi.",hubungi_admin,variation,hubungi_admin_20
-INT-0408,"Selamat siang kak, mau tanya admn tlg respon dm ku ya?",hubungi_admin,variation,hubungi_admin_20
-INT-0429,"Pagi min, admn tlg respon dm ku ya ya",hubungi_admin,variation,hubungi_admin_20
-INT-0450,"Tanya dong, admn tlg respon dm ku ya",hubungi_admin,variation,hubungi_admin_20
-INT-0349,Saya ingin berbicara dengan tim admin terkait kendala pendaftaran.,hubungi_admin,formal,hubungi_admin_3
-INT-0370,"Halo admin, saya ingin berbicara dengan tim admin terkait kendala pendaftaran. Permisi.",hubungi_admin,variation,hubungi_admin_3
-INT-0391,"Selamat siang kak, mau tanya saya ingin berbicara dengan tim admin terkait kendala pendaftaran.?",hubungi_admin,variation,hubungi_admin_3
-INT-0412,"Pagi min, saya ingin berbicara dengan tim admin terkait kendala pendaftaran. ya",hubungi_admin,variation,hubungi_admin_3
-INT-0433,"Tanya dong, saya ingin berbicara dengan tim admin terkait kendala pendaftaran.",hubungi_admin,variation,hubungi_admin_3
-INT-0454,Info pls: saya ingin berbicara dengan tim admin terkait kendala pendaftaran. makasih,hubungi_admin,variation,hubungi_admin_3
-INT-0350,minta no wa admin dong kak,hubungi_admin,informal,hubungi_admin_4
-INT-0371,"Halo admin, minta no wa admin dong kak Permisi.",hubungi_admin,variation,hubungi_admin_4
-INT-0392,"Selamat siang kak, mau tanya minta no wa admin dong kak?",hubungi_admin,variation,hubungi_admin_4
-INT-0413,"Pagi min, minta no wa admin dong kak ya",hubungi_admin,variation,hubungi_admin_4
-INT-0434,"Tanya dong, minta no wa admin dong kak",hubungi_admin,variation,hubungi_admin_4
-INT-0455,Info pls: minta no wa admin dong kak makasih,hubungi_admin,variation,hubungi_admin_4
-INT-0351,min bisa minta kontak pic yang ngurusin acara ini ga?,hubungi_admin,informal,hubungi_admin_5
-INT-0372,"Halo admin, min bisa minta kontak pic yang ngurusin acara ini ga? Permisi.",hubungi_admin,variation,hubungi_admin_5
-INT-0393,"Selamat siang kak, mau tanya min bisa minta kontak pic yang ngurusin acara ini ga??",hubungi_admin,variation,hubungi_admin_5
-INT-0414,"Pagi min, min bisa minta kontak pic yang ngurusin acara ini ga? ya",hubungi_admin,variation,hubungi_admin_5
-INT-0435,"Tanya dong, min bisa minta kontak pic yang ngurusin acara ini ga?",hubungi_admin,variation,hubungi_admin_5
-INT-0456,Info pls: min bisa minta kontak pic yang ngurusin acara ini ga? makasih,hubungi_admin,variation,hubungi_admin_5
-INT-0352,mau ngobrol langsung sama admin javara lewat mana ya?,hubungi_admin,informal,hubungi_admin_6
-INT-0373,"Halo admin, mau ngobrol langsung sama admin javara lewat mana ya? Permisi.",hubungi_admin,variation,hubungi_admin_6
-INT-0394,"Selamat siang kak, mau tanya mau ngobrol langsung sama admin javara lewat mana ya??",hubungi_admin,variation,hubungi_admin_6
-INT-0415,"Pagi min, mau ngobrol langsung sama admin javara lewat mana ya? ya",hubungi_admin,variation,hubungi_admin_6
-INT-0436,"Tanya dong, mau ngobrol langsung sama admin javara lewat mana ya?",hubungi_admin,variation,hubungi_admin_6
-INT-0457,Info pls: mau ngobrol langsung sama admin javara lewat mana ya? makasih,hubungi_admin,variation,hubungi_admin_6
-INT-0353,admin kemang ada wa nya ga min?,hubungi_admin,informal,hubungi_admin_7
-INT-0374,"Halo admin, admin kemang ada wa nya ga min? Permisi.",hubungi_admin,variation,hubungi_admin_7
-INT-0395,"Selamat siang kak, mau tanya admin kemang ada wa nya ga min??",hubungi_admin,variation,hubungi_admin_7
-INT-0416,"Pagi min, admin kemang ada wa nya ga min? ya",hubungi_admin,variation,hubungi_admin_7
-INT-0437,"Tanya dong, admin kemang ada wa nya ga min?",hubungi_admin,variation,hubungi_admin_7
-INT-0458,Info pls: admin kemang ada wa nya ga min? makasih,hubungi_admin,variation,hubungi_admin_7
-INT-0354,no wa kstmr servis brp kak?,hubungi_admin,typo_slang,hubungi_admin_8
-INT-0375,"Halo admin, no wa kstmr servis brp kak? Permisi.",hubungi_admin,variation,hubungi_admin_8
-INT-0396,"Selamat siang kak, mau tanya no wa kstmr servis brp kak??",hubungi_admin,variation,hubungi_admin_8
-INT-0417,"Pagi min, no wa kstmr servis brp kak? ya",hubungi_admin,variation,hubungi_admin_8
-INT-0438,"Tanya dong, no wa kstmr servis brp kak?",hubungi_admin,variation,hubungi_admin_8
-INT-0459,Info pls: no wa kstmr servis brp kak? makasih,hubungi_admin,variation,hubungi_admin_8
-INT-0355,mnta kontak pic min urgent,hubungi_admin,typo_slang,hubungi_admin_9
-INT-0376,"Halo admin, mnta kontak pic min urgent Permisi.",hubungi_admin,variation,hubungi_admin_9
-INT-0397,"Selamat siang kak, mau tanya mnta kontak pic min urgent?",hubungi_admin,variation,hubungi_admin_9
-INT-0418,"Pagi min, mnta kontak pic min urgent ya",hubungi_admin,variation,hubungi_admin_9
-INT-0439,"Tanya dong, mnta kontak pic min urgent",hubungi_admin,variation,hubungi_admin_9
-INT-0460,Info pls: mnta kontak pic min urgent makasih,hubungi_admin,variation,hubungi_admin_9
-INT-0472,harga btc skrg brp kak?,out_of_context,typo_slang,out_of_context_11
-INT-0490,"Halo admin, harga btc skrg brp kak? Permisi.",out_of_context,variation,out_of_context_11
-INT-0508,"Selamat siang kak, mau tanya harga btc skrg brp kak??",out_of_context,variation,out_of_context_11
-INT-0526,"Pagi min, harga btc skrg brp kak? ya",out_of_context,variation,out_of_context_11
-INT-0544,"Tanya dong, harga btc skrg brp kak?",out_of_context,variation,out_of_context_11
-INT-0562,Info pls: harga btc skrg brp kak? makasih,out_of_context,variation,out_of_context_11
-INT-0473,cuaca bsk di jkt ujan ga min?,out_of_context,typo_slang,out_of_context_12
-INT-0491,"Halo admin, cuaca bsk di jkt ujan ga min? Permisi.",out_of_context,variation,out_of_context_12
-INT-0509,"Selamat siang kak, mau tanya cuaca bsk di jkt ujan ga min??",out_of_context,variation,out_of_context_12
-INT-0527,"Pagi min, cuaca bsk di jkt ujan ga min? ya",out_of_context,variation,out_of_context_12
-INT-0545,"Tanya dong, cuaca bsk di jkt ujan ga min?",out_of_context,variation,out_of_context_12
-INT-0563,Info pls: cuaca bsk di jkt ujan ga min? makasih,out_of_context,variation,out_of_context_12
-INT-0475,film bioskop yg rame apa ya skrg?,out_of_context,typo_slang,out_of_context_14
-INT-0493,"Halo admin, film bioskop yg rame apa ya skrg? Permisi.",out_of_context,variation,out_of_context_14
-INT-0511,"Selamat siang kak, mau tanya film bioskop yg rame apa ya skrg??",out_of_context,variation,out_of_context_14
-INT-0529,"Pagi min, film bioskop yg rame apa ya skrg? ya",out_of_context,variation,out_of_context_14
-INT-0547,"Tanya dong, film bioskop yg rame apa ya skrg?",out_of_context,variation,out_of_context_14
-INT-0565,Info pls: film bioskop yg rame apa ya skrg? makasih,out_of_context,variation,out_of_context_14
-INT-0476,kucingku gamau makan knp ya min?,out_of_context,typo_slang,out_of_context_15
-INT-0494,"Halo admin, kucingku gamau makan knp ya min? Permisi.",out_of_context,variation,out_of_context_15
-INT-0512,"Selamat siang kak, mau tanya kucingku gamau makan knp ya min??",out_of_context,variation,out_of_context_15
-INT-0530,"Pagi min, kucingku gamau makan knp ya min? ya",out_of_context,variation,out_of_context_15
-INT-0548,"Tanya dong, kucingku gamau makan knp ya min?",out_of_context,variation,out_of_context_15
-INT-0566,Info pls: kucingku gamau makan knp ya min? makasih,out_of_context,variation,out_of_context_15
-INT-0477,chord gitar lagu komang apa min?,out_of_context,typo_slang,out_of_context_16
-INT-0495,"Halo admin, chord gitar lagu komang apa min? Permisi.",out_of_context,variation,out_of_context_16
-INT-0513,"Selamat siang kak, mau tanya chord gitar lagu komang apa min??",out_of_context,variation,out_of_context_16
-INT-0531,"Pagi min, chord gitar lagu komang apa min? ya",out_of_context,variation,out_of_context_16
-INT-0549,"Tanya dong, chord gitar lagu komang apa min?",out_of_context,variation,out_of_context_16
-INT-0567,Info pls: chord gitar lagu komang apa min? makasih,out_of_context,variation,out_of_context_16
-INT-0478,bisa ramal zodiak aquarius hari ini ga?,out_of_context,informal,out_of_context_17
-INT-0496,"Halo admin, bisa ramal zodiak aquarius hari ini ga? Permisi.",out_of_context,variation,out_of_context_17
-INT-0514,"Selamat siang kak, mau tanya bisa ramal zodiak aquarius hari ini ga??",out_of_context,variation,out_of_context_17
-INT-0532,"Pagi min, bisa ramal zodiak aquarius hari ini ga? ya",out_of_context,variation,out_of_context_17
-INT-0550,"Tanya dong, bisa ramal zodiak aquarius hari ini ga?",out_of_context,variation,out_of_context_17
-INT-0568,Info pls: bisa ramal zodiak aquarius hari ini ga? makasih,out_of_context,variation,out_of_context_17
-INT-0463,Bagaimana cara memperbaiki karburator motor matic yang mogok?,out_of_context,formal,out_of_context_2
-INT-0481,"Halo admin, bagaimana cara memperbaiki karburator motor matic yang mogok? Permisi.",out_of_context,variation,out_of_context_2
-INT-0499,"Selamat siang kak, mau tanya bagaimana cara memperbaiki karburator motor matic yang mogok??",out_of_context,variation,out_of_context_2
-INT-0517,"Pagi min, bagaimana cara memperbaiki karburator motor matic yang mogok? ya",out_of_context,variation,out_of_context_2
-INT-0535,"Tanya dong, bagaimana cara memperbaiki karburator motor matic yang mogok?",out_of_context,variation,out_of_context_2
-INT-0553,Info pls: bagaimana cara memperbaiki karburator motor matic yang mogok? makasih,out_of_context,variation,out_of_context_2
-INT-0571,Hai Javara! bagaimana cara memperbaiki karburator motor matic yang mogok? thanks,out_of_context,variation,out_of_context_2
-INT-0464,Siapa presiden Amerika Serikat pertama?,out_of_context,formal,out_of_context_3
-INT-0482,"Halo admin, siapa presiden Amerika Serikat pertama? Permisi.",out_of_context,variation,out_of_context_3
-INT-0500,"Selamat siang kak, mau tanya siapa presiden Amerika Serikat pertama??",out_of_context,variation,out_of_context_3
-INT-0518,"Pagi min, siapa presiden Amerika Serikat pertama? ya",out_of_context,variation,out_of_context_3
-INT-0536,"Tanya dong, siapa presiden Amerika Serikat pertama?",out_of_context,variation,out_of_context_3
-INT-0554,Info pls: siapa presiden Amerika Serikat pertama? makasih,out_of_context,variation,out_of_context_3
-INT-0572,Hai Javara! siapa presiden Amerika Serikat pertama? thanks,out_of_context,variation,out_of_context_3
-INT-0465,Apakah besok di Jakarta akan turun hujan deras?,out_of_context,formal,out_of_context_4
-INT-0483,"Halo admin, apakah besok di Jakarta akan turun hujan deras? Permisi.",out_of_context,variation,out_of_context_4
-INT-0501,"Selamat siang kak, mau tanya apakah besok di Jakarta akan turun hujan deras??",out_of_context,variation,out_of_context_4
-INT-0519,"Pagi min, apakah besok di Jakarta akan turun hujan deras? ya",out_of_context,variation,out_of_context_4
-INT-0537,"Tanya dong, apakah besok di Jakarta akan turun hujan deras?",out_of_context,variation,out_of_context_4
-INT-0555,Info pls: apakah besok di Jakarta akan turun hujan deras? makasih,out_of_context,variation,out_of_context_4
-INT-0573,Hai Javara! apakah besok di Jakarta akan turun hujan deras? thanks,out_of_context,variation,out_of_context_4
-INT-0466,resep masakan jepang sushi roll gimana min?,out_of_context,informal,out_of_context_5
-INT-0484,"Halo admin, resep masakan jepang sushi roll gimana min? Permisi.",out_of_context,variation,out_of_context_5
-INT-0502,"Selamat siang kak, mau tanya resep masakan jepang sushi roll gimana min??",out_of_context,variation,out_of_context_5
-INT-0520,"Pagi min, resep masakan jepang sushi roll gimana min? ya",out_of_context,variation,out_of_context_5
-INT-0538,"Tanya dong, resep masakan jepang sushi roll gimana min?",out_of_context,variation,out_of_context_5
-INT-0556,Info pls: resep masakan jepang sushi roll gimana min? makasih,out_of_context,variation,out_of_context_5
-INT-0574,Hai Javara! resep masakan jepang sushi roll gimana min? thanks,out_of_context,variation,out_of_context_5
-INT-0467,kamu ai buatan siapa sih?,out_of_context,informal,out_of_context_6
-INT-0485,"Halo admin, kamu ai buatan siapa sih? Permisi.",out_of_context,variation,out_of_context_6
-INT-0503,"Selamat siang kak, mau tanya kamu ai buatan siapa sih??",out_of_context,variation,out_of_context_6
-INT-0521,"Pagi min, kamu ai buatan siapa sih? ya",out_of_context,variation,out_of_context_6
-INT-0539,"Tanya dong, kamu ai buatan siapa sih?",out_of_context,variation,out_of_context_6
-INT-0557,Info pls: kamu ai buatan siapa sih? makasih,out_of_context,variation,out_of_context_6
-INT-0575,Hai Javara! kamu ai buatan siapa sih? thanks,out_of_context,variation,out_of_context_6
-INT-0468,bisa buatin puisi cinta ga min?,out_of_context,informal,out_of_context_7
-INT-0486,"Halo admin, bisa buatin puisi cinta ga min? Permisi.",out_of_context,variation,out_of_context_7
-INT-0504,"Selamat siang kak, mau tanya bisa buatin puisi cinta ga min??",out_of_context,variation,out_of_context_7
-INT-0522,"Pagi min, bisa buatin puisi cinta ga min? ya",out_of_context,variation,out_of_context_7
-INT-0540,"Tanya dong, bisa buatin puisi cinta ga min?",out_of_context,variation,out_of_context_7
-INT-0558,Info pls: bisa buatin puisi cinta ga min? makasih,out_of_context,variation,out_of_context_7
-INT-0469,toko baju terdekat dari sini di mana ya?,out_of_context,informal,out_of_context_8
-INT-0487,"Halo admin, toko baju terdekat dari sini di mana ya? Permisi.",out_of_context,variation,out_of_context_8
-INT-0505,"Selamat siang kak, mau tanya toko baju terdekat dari sini di mana ya??",out_of_context,variation,out_of_context_8
-INT-0523,"Pagi min, toko baju terdekat dari sini di mana ya? ya",out_of_context,variation,out_of_context_8
-INT-0541,"Tanya dong, toko baju terdekat dari sini di mana ya?",out_of_context,variation,out_of_context_8
-INT-0559,Info pls: toko baju terdekat dari sini di mana ya? makasih,out_of_context,variation,out_of_context_8
-INT-0470,cara dapet uang dari internet gmn kak?,out_of_context,informal,out_of_context_9
-INT-0488,"Halo admin, cara dapet uang dari internet gmn kak? Permisi.",out_of_context,variation,out_of_context_9
-INT-0506,"Selamat siang kak, mau tanya cara dapet uang dari internet gmn kak??",out_of_context,variation,out_of_context_9
-INT-0524,"Pagi min, cara dapet uang dari internet gmn kak? ya",out_of_context,variation,out_of_context_9
-INT-0542,"Tanya dong, cara dapet uang dari internet gmn kak?",out_of_context,variation,out_of_context_9
-INT-0560,Info pls: cara dapet uang dari internet gmn kak? makasih,out_of_context,variation,out_of_context_9
+INT-0001,Kapan jadwal pelaksanaan workshop artisan tea blending bulan ini?,info_event,formal,info_event_c01
+INT-0002,Jadwal workshop teh Javara bulan ini tanggal berapa aja kak?,info_event,informal,info_event_c01
+INT-0003,jdwl wshop teh bln ini tgl brp ya min?,info_event,typo_slang,info_event_c01
+INT-0007,Mohon informasi tanggal penyelenggaraan Pasar Artisan Javara berikutnya.,info_event,formal,info_event_c03
+INT-0008,Spill tanggal pasar artisan javara yang paling dekat dong min.,info_event,informal,info_event_c03
+INT-0009,tgl psr artisan javara kpn lg yh?,info_event,typo_slang,info_event_c03
+INT-0010,Di ruangan mana workshop sourdough di Javara Store Kemang akan diselenggarakan?,info_event,formal,info_event_c04
+INT-0011,Workshop sourdough di Kemang diadainnya di lantai berapa kak?,info_event,informal,info_event_c04
+INT-0012,wshop sourdough kmng di lt brp kak?,info_event,typo_slang,info_event_c04
+INT-0013,Siapakah pakar atau chef yang menjadi narasumber pada kelas fermentasi pangan?,info_event,formal,info_event_c05
+INT-0014,Siapa pemateri cooking class fermentasi singkong nanti?,info_event,informal,info_event_c05
+INT-0015,sp pemateri kls fermentasi singkong nnt?,info_event,typo_slang,info_event_c05
+INT-0028,Berapa lama estimasi durasi pelaksanaan workshop meracik garam kristal Kusamba?,info_event,formal,info_event_c10
+INT-0029,Workshop racik garam kristal kira-kira berapa jam acaranya?,info_event,informal,info_event_c10
+INT-0030,wshop garam kusamba brp jam acranya?,info_event,typo_slang,info_event_c10
+INT-0031,Kapan agenda kelas urban farming bersama Kebun Kumara dibuka kembali?,info_event,formal,info_event_c11
+INT-0032,Kelas berkebun organik sama Kebun Kumara ada lagi kapan ya?,info_event,informal,info_event_c11
+INT-0033,kls urban farming kumara kpn ad lg?,info_event,typo_slang,info_event_c11
+INT-0034,Pukul berapa sesi tasting pangan warisan nusantara dimulai dan berakhir?,info_event,formal,info_event_c12
+INT-0035,Tasting session heritage food mulainya jam berapa sampai jam berapa?,info_event,informal,info_event_c12
+INT-0036,tasting food mulai jm brp smpe jm brp?,info_event,typo_slang,info_event_c12
+INT-0037,Apa saja tema kegiatan Javara Culture yang dijadwalkan untuk bulan depan?,info_event,formal,info_event_c13
+INT-0038,Bulan depan javara ada event bertema apa aja nih min?,info_event,informal,info_event_c13
+INT-0039,bln dpn jvra ad event tema ap aj?,info_event,typo_slang,info_event_c13
+INT-0040,Apakah kegiatan cooking class olahan singkong dapat diikuti oleh pemula?,info_event,formal,info_event_c14
+INT-0041,Kalau belum pernah masak bisa ikutan cooking class singkong gak kak?,info_event,informal,info_event_c14
+INT-0042,pemula blm bs masak blh ikut ckg class gk?,info_event,typo_slang,info_event_c14
+INT-0049,Dapatkah panitia membagikan susunan acara untuk workshop sourdough ragi alami?,info_event,formal,info_event_c17
+INT-0050,Boleh minta rundown acara workshop ragi alami besok lusa?,info_event,informal,info_event_c17
+INT-0051,mnta susunan acr wshop ragi alami dong,info_event,typo_slang,info_event_c17
+INT-0055,Apakah peserta akan melakukan praktik langsung dalam cooking class singkong fermentasi?,info_event,formal,info_event_c19
+INT-0056,Di kelas singkong fermentasi kita beneran praktek masak sendiri gak?,info_event,informal,info_event_c19
+INT-0057,praktek masak lgsg sndr gk di kls singkong?,info_event,typo_slang,info_event_c19
+INT-0058,Apakah kegiatan Pasar Artisan Javara ramah untuk dikunjungi bersama anak-anak?,info_event,formal,info_event_c20
+INT-0059,Pasar artisan akhir pekan cocok gak ya buat bawa anak kecil?,info_event,informal,info_event_c20
+INT-0060,psr artisan wiken ramah anak kecil gk?,info_event,typo_slang,info_event_c20
+INT-0061,Kapan kelas barista teh alami nusantara gelombang selanjutnya diadakan?,info_event,formal,info_event_c21
+INT-0062,Kira-kira kapan ada lagi kelas barista teh nusantara kak?,info_event,informal,info_event_c21
+INT-0063,kpn ad lg kls barista teh nusan?,info_event,typo_slang,info_event_c21
+INT-0064,Di manakah lokasi penyelenggaraan sesi eksplorasi beras warisan nusantara?,info_event,formal,info_event_c22
+INT-0065,Sesi cicip beras warisan diadainnya di Javara Kemang atau mitra?,info_event,informal,info_event_c22
+INT-0066,cicip beras warisan di kemang ap mitra?,info_event,typo_slang,info_event_c22
+INT-0067,Berapa target kapasitas maksimal peserta untuk workshop sourdough ragi alami?,info_event,formal,info_event_c23
+INT-0068,Satu kelas workshop sourdough isinya dibatasin berapa orang ya?,info_event,informal,info_event_c23
+INT-0069,1 kls sourdough muat brp org max?,info_event,typo_slang,info_event_c23
+INT-0070,Apakah terdapat jadwal workshop pembuatan tempe menggunakan kacang lokal non-kedelai?,info_event,formal,info_event_c24
+INT-0071,Ada kelas bikin tempe dari kacang koro atau koro pedang gak min?,info_event,informal,info_event_c24
+INT-0072,ad kls bkn tempe koro lokal gk min?,info_event,typo_slang,info_event_c24
+INT-0073,Pukul berapa kegiatan diskusi pangan berkelanjutan diperkirakan selesai?,info_event,formal,info_event_c25
+INT-0074,Diskusi kedaulatan pangan selesainya jam berapa ya kak?,info_event,informal,info_event_c25
+INT-0075,diskusi kedaulatan pangan slesai jm brp?,info_event,typo_slang,info_event_c25
+INT-0076,Bagaimana rute menuju Studio Dapur Komunitas Organik di kawasan Senopati?,info_event,formal,info_event_c26
+INT-0077,Alamat studio komunitas organik di Senopati patokannya apa kak?,info_event,informal,info_event_c26
+INT-0078,patokan dapur komunitas organik senopati mn?,info_event,typo_slang,info_event_c26
+INT-0079,Kapan sesi tasting madu hutan alami nusantara akan dilangsungkan kembali?,info_event,formal,info_event_c27
+INT-0080,Sesi coba madu hutan nusantara jadwalnya kapan lagi ya?,info_event,informal,info_event_c27
+INT-0081,jdwl coba madu hutan kpn lg y?,info_event,typo_slang,info_event_c27
+INT-0085,Apakah modul materi lokakarya akan dibagikan kepada peserta setelah acara selesai?,info_event,formal,info_event_c29
+INT-0086,Nanti dapet slide atau modul materi workshopnya gak kak?,info_event,informal,info_event_c29
+INT-0087,dpt modul mteri wshop gk hbs acr?,info_event,typo_slang,info_event_c29
+INT-0088,Perlengkapan apa sajakah yang wajib dibawa oleh peserta pada saat mengikuti cooking class?,info_event,formal,info_event_c30
+INT-0089,Perlu bawa celemek atau pisau sendiri gak buat cooking class besok?,info_event,informal,info_event_c30
+INT-0090,perlu bw celemek sndr gk buat ckg class?,info_event,typo_slang,info_event_c30
+INT-0091,Kapan workshop pembuatan selai buah tropis alami tanpa pengawet diselenggarakan?,info_event,formal,info_event_c31
+INT-0092,Ada kelas bikin selai buah lokal alami gak bulan ini min?,info_event,informal,info_event_c31
+INT-0093,ad kls selai buah lokal bln ini gk?,info_event,typo_slang,info_event_c31
+INT-0094,Apakah seluruh bahan baku dan peralatan praktik telah disediakan oleh pihak penyelenggara?,info_event,formal,info_event_c32
+INT-0095,Semua bahan dan alat praktek masak udah disediain dari Javara kan ya?,info_event,informal,info_event_c32
+INT-0096,semua bahan alat praktek udh disediain javara kn?,info_event,typo_slang,info_event_c32
+INT-0097,Apakah kegiatan edukasi di kebun mitra diselenggarakan di area terbuka?,info_event,formal,info_event_c33
+INT-0098,Workshop di Kebun Kumara itu acaranya outdoor atau indoor ya kak?,info_event,informal,info_event_c33
+INT-0099,wshop kbn kumara outdoor ap indoor?,info_event,typo_slang,info_event_c33
+INT-0100,Tanggal berapa sajakah sesi tasting cokelat artisan Flores dapat dihadiri?,info_event,formal,info_event_c34
+INT-0101,Bisa pilih tanggal berapa aja untuk tasting cokelat flores kak?,info_event,informal,info_event_c34
+INT-0102,bs pilih tgl brp aj tstng cokelat?,info_event,typo_slang,info_event_c34
+INT-0103,Apakah Chef Ragil Imam Wibowo akan hadir langsung membimbing kelas kuliner di Kemang?,info_event,formal,info_event_c35
+INT-0104,Chef Ragil bakal dateng langsung ngajar di Kemang gak kak?,info_event,informal,info_event_c35
+INT-0105,chef ragil ngajar lgsg di kmng gk min?,info_event,typo_slang,info_event_c35
+INT-0106,Kapan bazar produk tani bersama Asosiasi Petani Organik Jawa Barat diselenggarakan?,info_event,formal,info_event_c36
+INT-0107,Bazar petani organik jabar diadain tanggal berapa aja ya min?,info_event,informal,info_event_c36
+INT-0108,bzr petani jabar tgl brp aj diadain?,info_event,typo_slang,info_event_c36
+INT-0109,Kapan acara eksplorasi rempah lokal bersama pakar kuliner akan diadakan kembali?,info_event,formal,info_event_c37
+INT-0110,Event rempah nusantara bakal diadain lagi bulan apa ya?,info_event,informal,info_event_c37
+INT-0111,kpn event rempah nusan diadain lg?,info_event,typo_slang,info_event_c37
+INT-0112,Apakah peserta lokakarya Javara Culture akan memperoleh sertifikat keikutsertaan?,info_event,formal,info_event_c38
+INT-0113,Kalau ikut workshop meracik garam dapet e-sertifikat gak kak?,info_event,informal,info_event_c38
+INT-0114,ikut wshop dpt e-sertif gk kak?,info_event,typo_slang,info_event_c38
+INT-0118,Di lantai berapa ruang serbaguna pelaksanaan workshop di Javara Flagship Store Kemang?,info_event,formal,info_event_c40
+INT-0119,Ruangan workshop di Javara Kemang ada di lantai berapa min?,info_event,informal,info_event_c40
+INT-0120,ruang wshop javara kemang di lt brp?,info_event,typo_slang,info_event_c40
+INT-0121,Bagaimanakah tata cara mendaftar sebagai peserta workshop sourdough ragi alami?,cara_daftar,formal,cara_daftar_c01
+INT-0122,Gimana cara daftar workshop sourdough di Javara Kemang kak?,cara_daftar,informal,cara_daftar_c01
+INT-0123,gmn cara dftr wshop sourdough min?,cara_daftar,typo_slang,cara_daftar_c01
+INT-0124,Di manakah saya dapat mengakses tautan formulir pendaftaran untuk cooking class?,cara_daftar,formal,cara_daftar_c02
+INT-0125,Boleh minta link pendaftaran cooking class olahan singkong kak?,cara_daftar,informal,cara_daftar_c02
+INT-0126,mnta link dftr cooking class singkong dong,cara_daftar,typo_slang,cara_daftar_c02
+INT-0130,Apakah pendaftaran untuk lokakarya teh herbal ini dikenakan biaya registrasi?,cara_daftar,formal,cara_daftar_c04
+INT-0131,Workshop teh herbal ini gratis atau ada biayanya ya kak?,cara_daftar,informal,cara_daftar_c04
+INT-0132,wshop teh herbal byr ap gratis min?,cara_daftar,typo_slang,cara_daftar_c04
+INT-0133,Bagaimana langkah pengisian formulir RSVP kegiatan pada situs resmi Javara?,cara_daftar,formal,cara_daftar_c05
+INT-0134,Cara isi form RSVP event di website javara gimana ya min?,cara_daftar,informal,cara_daftar_c05
+INT-0135,cara submit form rsvp di web gmn?,cara_daftar,typo_slang,cara_daftar_c05
+INT-0139,Kapan batas akhir waktu pendaftaran untuk sesi tasting cokelat Flores ditutup?,cara_daftar,formal,cara_daftar_c07
+INT-0140,Pendaftaran tasting cokelat flores ditutup sampai tanggal berapa?,cara_daftar,informal,cara_daftar_c07
+INT-0141,deadline dftr tasting cokelat kpn ttp?,cara_daftar,typo_slang,cara_daftar_c07
+INT-0145,Bagaimana cara memastikan bahwa data pendaftaran saya telah berhasil tersimpan di sistem?,cara_daftar,formal,cara_daftar_c09
+INT-0146,Cara ngecek pendaftaran saya udah berhasil masuk atau belum gimana kak?,cara_daftar,informal,cara_daftar_c09
+INT-0147,cr cek rsvp sy udh msk ap blm gmn?,cara_daftar,typo_slang,cara_daftar_c09
+INT-0148,Apa sajakah persyaratan khusus yang harus dipenuhi peserta kelas fermentasi pangan?,cara_daftar,formal,cara_daftar_c10
+INT-0149,Ada syarat khusus gak buat ikut kelas fermentasi singkong?,cara_daftar,informal,cara_daftar_c10
+INT-0150,ad syarat khusus ikut kls fermentasi gk?,cara_daftar,typo_slang,cara_daftar_c10
+INT-0151,Apakah formulir pendaftaran kegiatan dapat diakses dan diisi secara optimal melalui ponsel pintar?,cara_daftar,formal,cara_daftar_c11
+INT-0152,Bisa daftar workshop lewat browser HP langsung gak ya kak?,cara_daftar,informal,cara_daftar_c11
+INT-0153,bs dftr wshop lwt browser hp lgsg gk?,cara_daftar,typo_slang,cara_daftar_c11
+INT-0154,Berapakah besaran kontribusi atau biaya untuk mengikuti kelas seduh teh nusantara?,cara_daftar,formal,cara_daftar_c12
+INT-0155,Biaya ikut kelas seduh teh nusantara berapa ya kak?,cara_daftar,informal,cara_daftar_c12
+INT-0156,byr brp ikut kls seduh teh nusantara?,cara_daftar,typo_slang,cara_daftar_c12
+INT-0157,Apakah peserta diperbolehkan mengubah jadwal pendaftaran ke sesi kegiatan lain?,cara_daftar,formal,cara_daftar_c13
+INT-0158,Bisa reschedule jadwal event yang udah didaftarin gak kak?,cara_daftar,informal,cara_daftar_c13
+INT-0159,bs pindah tgl jadwal event yg udh didftr gk?,cara_daftar,typo_slang,cara_daftar_c13
+INT-0160,Bagaimanakah prosedur untuk membatalkan tiket pendaftaran lokakarya yang telah dibuat?,cara_daftar,formal,cara_daftar_c14
+INT-0161,Kalau mau batalin pendaftaran workshop caranya gimana min?,cara_daftar,informal,cara_daftar_c14
+INT-0162,cara cancel pendaftaran workshop gmn?,cara_daftar,typo_slang,cara_daftar_c14
+INT-0163,Apakah konfirmasi tiket pendaftaran akan dikirimkan secara otomatis ke alamat email?,cara_daftar,formal,cara_daftar_c15
+INT-0164,Bukti tiket pendaftarannya otomatis masuk ke email kita kan ya?,cara_daftar,informal,cara_daftar_c15
+INT-0165,bukti tiket dftr lgsg msk email kn?,cara_daftar,typo_slang,cara_daftar_c15
+INT-0166,Dapatkah saya memperoleh tautan pendaftaran untuk menghadiri bazar komunitas pangan?,cara_daftar,formal,cara_daftar_c16
+INT-0167,Minta link RSVP buat bazar pangan akhir pekan dong kak.,cara_daftar,informal,cara_daftar_c16
+INT-0168,mnta link rsvp bzr pangan wiken dong,cara_daftar,typo_slang,cara_daftar_c16
+INT-0175,Apakah pendaftaran kegiatan ini memerlukan instalasi aplikasi tambahan atau cukup melalui peramban web?,cara_daftar,formal,cara_daftar_c19
+INT-0176,Daftar acaranya perlu download aplikasi dulu atau langsung isi di web ya min?,cara_daftar,informal,cara_daftar_c19
+INT-0177,dftr acr perlu instal app dl ap lgsg web?,cara_daftar,typo_slang,cara_daftar_c19
+INT-0178,Berapakah batasan usia minimum bagi peserta yang ingin mengikuti kegiatan cooking class?,cara_daftar,formal,cara_daftar_c20
+INT-0179,Ada batasan umur minimal buat ikut cooking class gak kak?,cara_daftar,informal,cara_daftar_c20
+INT-0180,umur minimal ikut cooking class brp thn?,cara_daftar,typo_slang,cara_daftar_c20
+INT-0181,Apakah masih terdapat peluang mendaftar apabila kuota peserta dinyatakan telah penuh?,cara_daftar,formal,cara_daftar_c21
+INT-0182,Kalau kuota workshop udah penuh masih bisa daftar gak ya kak?,cara_daftar,informal,cara_daftar_c21
+INT-0183,kuota wshop udh full msh bs dftr gk?,cara_daftar,typo_slang,cara_daftar_c21
+INT-0184,Apakah pihak panitia menyediakan daftar tunggu bagi calon peserta yang kehabisan slot?,cara_daftar,formal,cara_daftar_c22
+INT-0185,Ada sistem waiting list gak kalau tiket workshopnya habis?,cara_daftar,informal,cara_daftar_c22
+INT-0186,ad waiting list gk kl tiket abis?,cara_daftar,typo_slang,cara_daftar_c22
+INT-0190,Apakah proses pendaftaran dapat dilakukan secara langsung melalui pesan WhatsApp admin?,cara_daftar,formal,cara_daftar_c24
+INT-0191,Bisa daftar acara lewat chat WhatsApp langsung gak kak?,cara_daftar,informal,cara_daftar_c24
+INT-0192,bs dftr lwt wa lgsg gk min?,cara_daftar,typo_slang,cara_daftar_c24
+INT-0196,Bagaimanakah cara memverifikasi kode reservasi pendaftaran kelas meracik garam Kusamba?,cara_daftar,formal,cara_daftar_c26
+INT-0197,Cara cek kode booking kelas garam kusamba saya valid atau belum gimana?,cara_daftar,informal,cara_daftar_c26
+INT-0198,cek kode booking kls garam valid blm gmn?,cara_daftar,typo_slang,cara_daftar_c26
+INT-0199,Apakah pendaftaran seluruh kegiatan secara otomatis ditutup satu hari sebelum acara?,cara_daftar,formal,cara_daftar_c27
+INT-0200,Pendaftaran workshop ditutup H-1 atau pas hari H ya kak?,cara_daftar,informal,cara_daftar_c27
+INT-0201,pendaftaran wshop ttp H-1 ap hr H?,cara_daftar,typo_slang,cara_daftar_c27
+INT-0202,Apakah pendaftar wajib mencantumkan nomor ponsel aktif dan alamat surel pada formulir?,cara_daftar,formal,cara_daftar_c28
+INT-0203,Di form daftar wajib isi no HP sama email ya min?,cara_daftar,informal,cara_daftar_c28
+INT-0204,di form wajib isi no hp n email yh?,cara_daftar,typo_slang,cara_daftar_c28
+INT-0205,Berapa lama waktu yang dibutuhkan sistem untuk memverifikasi tiket pendaftaran peserta?,cara_daftar,formal,cara_daftar_c29
+INT-0206,Biasanya tiket RSVP diverifikasi berapa lama setelah submit form?,cara_daftar,informal,cara_daftar_c29
+INT-0207,verifikasi tiket rsvp brp lm stlh submit?,cara_daftar,typo_slang,cara_daftar_c29
+INT-0211,Bagaimanakah langkah registrasi untuk sesi fine dining kolaborasi chef nusantara?,cara_daftar,formal,cara_daftar_c31
+INT-0212,Mau daftar event fine dining bareng chef caranya lewat mana ya?,cara_daftar,informal,cara_daftar_c31
+INT-0213,dftr event fine dining chef lwt mn?,cara_daftar,typo_slang,cara_daftar_c31
+INT-0214,Apakah peserta wajib melakukan konfirmasi ulang kehadiran setelah menerima tiket pendaftaran?,cara_daftar,formal,cara_daftar_c32
+INT-0215,Perlu konfirmasi kehadiran lagi gak sebelum hari H acara kak?,cara_daftar,informal,cara_daftar_c32
+INT-0216,perlu konfirmasi hadir lg sblm hr H gk?,cara_daftar,typo_slang,cara_daftar_c32
+INT-0217,Apakah kegiatan yang bersifat gratis mensyaratkan adanya pembayaran uang komitmen kehadiran?,cara_daftar,formal,cara_daftar_c33
+INT-0218,Event gratis Javara ada biaya deposit komitmen hadirnya gak ya?,cara_daftar,informal,cara_daftar_c33
+INT-0219,event gratis ad deposit komitmen hadir gk?,cara_daftar,typo_slang,cara_daftar_c33
+INT-0220,Mohon petunjuk alur pendaftaran kegiatan bagi masyarakat yang baru pertama kali bergabung.,cara_daftar,formal,cara_daftar_c34
+INT-0221,"Aku baru pertama kali mau ikut event Javara, alur daftarnya gimana ya?",cara_daftar,informal,cara_daftar_c34
+INT-0222,"baru prtm ikut event jvra, alur dftr gmn?",cara_daftar,typo_slang,cara_daftar_c34
+INT-0226,Tautan manakah yang dapat saya akses untuk mendaftar sesi edukasi dan tasting madu hutan?,cara_daftar,formal,cara_daftar_c36
+INT-0227,Mau ikutan tasting madu hutan daftarnya di link mana min?,cara_daftar,informal,cara_daftar_c36
+INT-0228,ikut tasting madu hutan dftr di mn?,cara_daftar,typo_slang,cara_daftar_c36
+INT-0229,Apakah pendaftaran untuk lokakarya pembuatan sourdough masih dibuka pada hari ini?,cara_daftar,formal,cara_daftar_c37
+INT-0230,Pendaftaran workshop sourdough hari ini masih open gak ya kak?,cara_daftar,informal,cara_daftar_c37
+INT-0231,pendaftaran sourdough hr ini msh open gk?,cara_daftar,typo_slang,cara_daftar_c37
+INT-0232,Di manakah saya dapat melihat daftar kegiatan yang telah berhasil saya daftarkan sebelumnya?,cara_daftar,formal,cara_daftar_c38
+INT-0233,Bisa lihat riwayat event yang pernah saya ikutin di mana ya min?,cara_daftar,informal,cara_daftar_c38
+INT-0234,liat riwayat event yg prnh sy dftr dmn?,cara_daftar,typo_slang,cara_daftar_c38
+INT-0235,Bagaimanakah prosedur pendaftaran ulang peserta saat tiba di meja resepsionis toko Kemang?,cara_daftar,formal,cara_daftar_c39
+INT-0236,Alur check-in pas baru nyampe di meja registrasi Javara Kemang gimana kak?,cara_daftar,informal,cara_daftar_c39
+INT-0237,alur checkin meja registrasi kemang gmn?,cara_daftar,typo_slang,cara_daftar_c39
+INT-0241,Pukul berapakah jam buka dan jam tutup operasional Javara Flagship Store Kemang?,info_javara,formal,info_javara_c01
+INT-0242,Toko Javara Kemang buka jam berapa sampai jam berapa ya kak?,info_javara,informal,info_javara_c01
+INT-0243,toko jvra kemang buka jm brp smpe jm brp?,info_javara,typo_slang,info_javara_c01
+INT-0244,Di manakah alamat lengkap serta patokan gedung Javara Flagship Store di kawasan Kemang?,info_javara,formal,info_javara_c02
+INT-0245,Alamat Javara Kemang sebelah mana ya min? Ada patokan gedungnya gak?,info_javara,informal,info_javara_c02
+INT-0246,alamat jvra kmng sblh mn? patokan dkt ap?,info_javara,typo_slang,info_javara_c02
+INT-0247,Produk pangan warisan nusantara apa sajakah yang tersedia secara lengkap di Javara Store?,info_javara,formal,info_javara_c03
+INT-0248,Di toko Javara Kemang jual produk apa aja sih kak?,info_javara,informal,info_javara_c03
+INT-0249,di toko javara jual produk pangan ap aj?,info_javara,typo_slang,info_javara_c03
+INT-0253,Bagaimanakah sejarah singkat dan filosofi pemberdayaan pangan lokal yang diusung oleh Javara?,info_javara,formal,info_javara_c05
+INT-0254,Filosofi Javara Culture itu maksudnya gimana ya kak?,info_javara,informal,info_javara_c05
+INT-0255,filosofi javara culture mksdnya gmn ya?,info_javara,typo_slang,info_javara_c05
+INT-0256,Apakah Javara Flagship Store Kemang tetap melayani kunjungan pada hari libur nasional?,info_javara,formal,info_javara_c06
+INT-0257,Pas tanggal merah atau libur nasional toko Kemang tetep buka gak min?,info_javara,informal,info_javara_c06
+INT-0258,tgl merah toko kemang ttp buka gk?,info_javara,typo_slang,info_javara_c06
+INT-0259,Pilihan garam kristal artisan laut nusantara apa sajakah yang diproduksi oleh Javara?,info_javara,formal,info_javara_c07
+INT-0260,Javara punya produk garam kusamba atau garam laut jenis apa aja kak?,info_javara,informal,info_javara_c07
+INT-0261,produk garam kusamba laut ad ap aj jenisnya?,info_javara,typo_slang,info_javara_c07
+INT-0265,Apakah makna dan asal-usul dari pemilihan nama brand Javara Indonesia?,info_javara,formal,info_javara_c09
+INT-0266,Nama Javara itu artinya apa sih min kalau boleh tau?,info_javara,informal,info_javara_c09
+INT-0267,arti nama javara apaan y kak?,info_javara,typo_slang,info_javara_c09
+INT-0268,Dapatkah pelanggan mengunduh buku katalog produk pangan lokal Javara secara digital?,info_javara,formal,info_javara_c10
+INT-0269,Bisa minta katalog lengkap produk pangan Javara gak min?,info_javara,informal,info_javara_c10
+INT-0270,mnta katalog produk pangan javara dong,info_javara,typo_slang,info_javara_c10
+INT-0274,Apakah tersedia area parkir mobil dan sepeda motor yang aman di Javara Store Kemang?,info_javara,formal,info_javara_c12
+INT-0275,Parkiran di Javara Kemang luas gak ya buat mobil?,info_javara,informal,info_javara_c12
+INT-0276,parkiran mobil di jvra kemang luas gk?,info_javara,typo_slang,info_javara_c12
+INT-0277,Dari kawasan hutan manakah sumber madu hutan murni yang dipasarkan oleh Javara?,info_javara,formal,info_javara_c13
+INT-0278,Madu hutan Javara itu diambil langsung dari hutan mana kak?,info_javara,informal,info_javara_c13
+INT-0279,madu hutan jvra asalnya dr hutan mn?,info_javara,typo_slang,info_javara_c13
+INT-0280,Apakah seluruh varian produk pangan olahan Javara telah memiliki sertifikasi halal dan izin edar resmi?,info_javara,formal,info_javara_c14
+INT-0281,Produk Javara udah bersertifikat halal BPOM dan organik belum ya kak?,info_javara,informal,info_javara_c14
+INT-0282,produk jvra udh halal bpom n organik blm?,info_javara,typo_slang,info_javara_c14
+INT-0289,Moda transportasi umum apa sajakah yang memiliki rute terdekat menuju Javara Store Kemang?,info_javara,formal,info_javara_c17
+INT-0290,Kalau naik kendaraan umum ke Javara Kemang enaknya naik apa ya kak?,info_javara,informal,info_javara_c17
+INT-0291,naik angkutan umum ke jvra kmng naik ap enaknya?,info_javara,typo_slang,info_javara_c17
+INT-0295,Apakah Javara melayani pemesanan paket bingkisan atau hampers pangan warisan nusantara?,info_javara,formal,info_javara_c19
+INT-0296,Bisa pesen paket hampers produk pangan sehat buat kado gak kak?,info_javara,informal,info_javara_c19
+INT-0297,bs order paket hampers pangan sht kado gk?,info_javara,typo_slang,info_javara_c19
+INT-0298,Apakah Javara memiliki gerai atau toko cabang resmi di wilayah lain di luar Kemang?,info_javara,formal,info_javara_c20
+INT-0299,"Selain di Kemang, ada cabang toko Javara di daerah lain gak ya min?",info_javara,informal,info_javara_c20
+INT-0300,ad cabang toko javara selain di kmng gk?,info_javara,typo_slang,info_javara_c20
+INT-0304,Siapakah tokoh pendiri Javara Indonesia dan apa latar belakang beliau mendirikan usaha ini?,info_javara,formal,info_javara_c22
+INT-0305,Siapa founder Javara dan kapan mulai didiriin ya kak?,info_javara,informal,info_javara_c22
+INT-0306,founder javara sp n kpn didiriin?,info_javara,typo_slang,info_javara_c22
+INT-0307,Apakah Javara memproduksi varian mi sayur sehat bebas gluten yang aman bagi penderita alergi?,info_javara,formal,info_javara_c23
+INT-0308,Ada mie sayur pelangi yang gluten free gak di Javara Kemang?,info_javara,informal,info_javara_c23
+INT-0309,ad mie sayur gluten free gk di kmng?,info_javara,typo_slang,info_javara_c23
+INT-0310,Apakah fasilitas fisik toko Javara Kemang dapat diakses dengan nyaman oleh pengguna kursi roda?,info_javara,formal,info_javara_c24
+INT-0311,Toko Kemang ramah buat kursi roda dan lansia gak ya kak?,info_javara,informal,info_javara_c24
+INT-0312,toko kmng aksesibel kursi roda lansia gk?,info_javara,typo_slang,info_javara_c24
+INT-0316,Apakah bahan pangan yang dipasarkan Javara diperoleh secara langsung dari petani binaan?,info_javara,formal,info_javara_c26
+INT-0317,Bahan baku Javara itu langsung dipasok dari petani lokal atau distributor ya?,info_javara,informal,info_javara_c26
+INT-0318,bahan baku lgsg dr petani lokal ap distributor?,info_javara,typo_slang,info_javara_c26
+INT-0319,Apakah pengunjung diperkenankan mencicipi contoh produk artisan sebelum memutuskan membeli?,info_javara,formal,info_javara_c27
+INT-0320,Di toko Kemang kita boleh icip tester selai atau madunya dulu gak?,info_javara,informal,info_javara_c27
+INT-0321,blh coba tester madu selai di toko dlu gk?,info_javara,typo_slang,info_javara_c27
+INT-0322,Bagaimanakah prosedur untuk mengajukan permohonan kemitraan penelitian atau magang di Javara?,info_javara,formal,info_javara_c28
+INT-0323,Javara buka lowongan magang atau riset mahasiswa gak min?,info_javara,informal,info_javara_c28
+INT-0324,ad loker magang / riset mhs di jvra gk?,info_javara,typo_slang,info_javara_c28
+INT-0325,Apakah terdapat varian teh herbal alami berbahan dasar daun kelor dan bunga telang di toko?,info_javara,formal,info_javara_c29
+INT-0326,Di toko Kemang ada teh bunga telang kering sama teh kelor gak ya kak?,info_javara,informal,info_javara_c29
+INT-0327,ad teh bunga telang kering kelor gk?,info_javara,typo_slang,info_javara_c29
+INT-0331,Apa perbedaan karakteristik antara varietas beras merah dan beras hitam organik Javara?,info_javara,formal,info_javara_c31
+INT-0332,Bedanya beras merah cendana sama beras hitam Javara apa ya kak?,info_javara,informal,info_javara_c31
+INT-0333,beda beras merah cendana sm hitam jvra ap?,info_javara,typo_slang,info_javara_c31
+INT-0334,Di kanal e-commerce manakah pelanggan dapat membeli produk pangan Javara secara resmi?,info_javara,formal,info_javara_c32
+INT-0335,Kalau mau beli produk Javara secara online bisa lewat e-commerce apa aja ya min?,info_javara,informal,info_javara_c32
+INT-0336,beli produk online bs lwt marketplace ap aj?,info_javara,typo_slang,info_javara_c32
+INT-0337,Apakah Javara juga memperjualbelikan benih tanaman sayur atau bibit padi warisan nusantara?,info_javara,formal,info_javara_c33
+INT-0338,Javara jual bibit tanaman organik atau benih sayur juga gak ya?,info_javara,informal,info_javara_c33
+INT-0339,jual bibit tanaman organik benih sayur gk?,info_javara,typo_slang,info_javara_c33
+INT-0340,Apakah loket kasir dan layanan toko Kemang tetap buka pada saat jam istirahat siang?,info_javara,formal,info_javara_c34
+INT-0341,Pas jam makan siang toko dan kasir tetep layani pembeli kan kak?,info_javara,informal,info_javara_c34
+INT-0342,jm mkn siang kasir toko ttp layani gk?,info_javara,typo_slang,info_javara_c34
+INT-0346,Varian tepung bebas gluten apa sajakah yang diproduksi Javara dari bahan baku lokal?,info_javara,formal,info_javara_c36
+INT-0347,Ada tepung mocaf singkong sama tepung garut lokal gak di toko min?,info_javara,informal,info_javara_c36
+INT-0348,ad tepung mocaf garut lokal di toko gk?,info_javara,typo_slang,info_javara_c36
+INT-0349,Apakah pengunjung toko Kemang dapat memesan minuman seduhan herbal untuk dinikmati di tempat?,info_javara,formal,info_javara_c37
+INT-0350,Bisa ngopi atau ngeteh santai di tempat di Javara Kemang gak kak?,info_javara,informal,info_javara_c37
+INT-0351,bs ngopi ngeteh santai di toko kmng gk?,info_javara,typo_slang,info_javara_c37
+INT-0352,Apakah Javara menyediakan skema harga khusus untuk pembelian pasokan bahan baku restoran?,info_javara,formal,info_javara_c38
+INT-0353,Kalau beli bahan pangan jumlah banyak buat kebutuhan resto dapet harga grosir gak?,info_javara,informal,info_javara_c38
+INT-0354,beli bnyk buat resto dpt hrg grosir gk?,info_javara,typo_slang,info_javara_c38
+INT-0355,Di manakah saya dapat membaca artikel dokumentasi kisah petani lokal mitra binaan Javara?,info_javara,formal,info_javara_c39
+INT-0356,Bisa baca cerita petani lokal mitra Javara di web mana ya kak?,info_javara,informal,info_javara_c39
+INT-0357,baca cerita petani mitra jvra dmn yh?,info_javara,typo_slang,info_javara_c39
+INT-0358,Gedung atau fasilitas umum apakah yang posisinya paling dekat dengan Javara Store Kemang Raya?,info_javara,formal,info_javara_c40
+INT-0359,Toko Javara Kemang itu deket sama gedung apa ya min patokannya?,info_javara,informal,info_javara_c40
+INT-0360,jvra kemang deket gedung ap patokannya?,info_javara,typo_slang,info_javara_c40
+INT-0361,Dapatkah panitia memberikan nomor kontak resmi WhatsApp layanan admin Javara?,hubungi_admin,formal,hubungi_admin_c01
+INT-0362,Boleh minta nomor WhatsApp customer service admin Javara kak?,hubungi_admin,informal,hubungi_admin_c01
+INT-0363,mnta no wa admin cs javara dong,hubungi_admin,typo_slang,hubungi_admin_c01
+INT-0364,Mohon sambungkan komunikasi ini dengan staf customer service yang sedang bertugas.,hubungi_admin,formal,hubungi_admin_c02
+INT-0365,Mau ngobrol langsung sama customer service yang lagi jaga dong min.,hubungi_admin,informal,hubungi_admin_c02
+INT-0366,sambungin ke cs yg jaga dong min,hubungi_admin,typo_slang,hubungi_admin_c02
+INT-0367,Formulir pendaftaran pada laman web mengalami kendala teknis dan gagal diproses.,hubungi_admin,formal,hubungi_admin_c03
+INT-0368,Kak tolong form pendaftaran error terus nih gak bisa disubmit.,hubungi_admin,informal,hubungi_admin_c03
+INT-0369,form daftar error trs gk bs submit tolong,hubungi_admin,typo_slang,hubungi_admin_c03
+INT-0379,Jawaban sistem otomatis ini tidak memadai untuk menyelesaikan permasalahan spesifik saya.,hubungi_admin,formal,hubungi_admin_c07
+INT-0380,Botnya gak paham maksud saya nih tolong kasih nomor staf manusia.,hubungi_admin,informal,hubungi_admin_c07
+INT-0381,"bot gk nyambung, oper ke staf manusia dong",hubungi_admin,typo_slang,hubungi_admin_c07
+INT-0385,Terdapat kekeliruan ejaan nama pada sertifikat elektronik yang saya terima dari panitia.,hubungi_admin,formal,hubungi_admin_c09
+INT-0386,"Min sertifikat workshop nama saya salah ketik nih, minta tolong dibenerin.",hubungi_admin,informal,hubungi_admin_c09
+INT-0387,sertif wshop nama sy typo tolong dibenerin min,hubungi_admin,typo_slang,hubungi_admin_c09
+INT-0394,Saya ingin melaporkan adanya gangguan teknis pada tautan pemilihan jadwal kegiatan.,hubungi_admin,formal,hubungi_admin_c12
+INT-0395,Min mau lapor ada bug di halaman web pas milih tanggal jadwal.,hubungi_admin,informal,hubungi_admin_c12
+INT-0396,lapor bug di web pas pilih jadwal min,hubungi_admin,typo_slang,hubungi_admin_c12
+INT-0397,Dapatkah panitia membagikan kontak narahubung PIC lapangan untuk acara siang nanti?,hubungi_admin,formal,hubungi_admin_c13
+INT-0398,Minta kontak nomor PIC yang di lokasi acara Kemang siang nanti dong kak.,hubungi_admin,informal,hubungi_admin_c13
+INT-0399,mnta kontak pic lapangan di kemang siang ini,hubungi_admin,typo_slang,hubungi_admin_c13
+INT-0400,Saya ingin menyampaikan masukan evaluasi perihal sikap staf resepsionis yang kurang kooperatif.,hubungi_admin,formal,hubungi_admin_c14
+INT-0401,Mau kasih kritik nih staf meja registrasi tadi pagi judes banget pelayanannya.,hubungi_admin,informal,hubungi_admin_c14
+INT-0402,kritik staf meja rsvp tdi krg ramah tlg dievaluasi,hubungi_admin,typo_slang,hubungi_admin_c14
+INT-0403,Saya menghendaki berbicara secara langsung dengan narahubung manusia dan bukan asisten cerdas.,hubungi_admin,formal,hubungi_admin_c15
+INT-0404,Saya mau ngomong langsung sama orang admin bukan sama mesin bot.,hubungi_admin,informal,hubungi_admin_c15
+INT-0405,mau ngmg lgsg sm org bkn sm bot,hubungi_admin,typo_slang,hubungi_admin_c15
+INT-0406,Status tiket pendaftaran saya belum terverifikasi meskipun formulir telah terkirim sempurna.,hubungi_admin,formal,hubungi_admin_c16
+INT-0407,Kak tiket RSVP saya statusnya masih pending padahal udah submit kemarin.,hubungi_admin,informal,hubungi_admin_c16
+INT-0408,tiket rsvp msh pending pdhl udh submit,hubungi_admin,typo_slang,hubungi_admin_c16
+INT-0409,Berapakah nomor kontak darurat pengelola yang dapat dihubungi saat acara berlangsung?,hubungi_admin,formal,hubungi_admin_c17
+INT-0410,Ada nomor kontak darurat panitia yang bisa ditelepon pas acara gak kak?,hubungi_admin,informal,hubungi_admin_c17
+INT-0411,ad no darurat panitia pas acara gk?,hubungi_admin,typo_slang,hubungi_admin_c17
+INT-0412,Saya memiliki pertanyaan spesifik mengenai alergi bahan pangan yang belum tercantum pada panduan.,hubungi_admin,formal,hubungi_admin_c18
+INT-0413,"Mau nanya hal khusus soal alergi menu pangan nih, bisa sambungin ke panitia?",hubungi_admin,informal,hubungi_admin_c18
+INT-0414,nanya khusus soal alergi menu bs smbg k panitia?,hubungi_admin,typo_slang,hubungi_admin_c18
+INT-0415,Ke alamat email manakah saran dan masukan tertulis untuk perbaikan acara dapat kami kirimkan?,hubungi_admin,formal,hubungi_admin_c19
+INT-0416,Mau kirim kritik dan saran buat kemajuan event Javara ke email mana ya?,hubungi_admin,informal,hubungi_admin_c19
+INT-0417,kirim kritik saran event javara ke email mn?,hubungi_admin,typo_slang,hubungi_admin_c19
+INT-0421,Bagaimanakah alur konfirmasi khusus untuk undangan instansi atau tamu narasumber kehormatan?,hubungi_admin,formal,hubungi_admin_c21
+INT-0422,Mau konfirmasi kehadiran tamu undangan khusus hubungin ke siapa ya kak?,hubungi_admin,informal,hubungi_admin_c21
+INT-0423,konfirmasi hadir tamu undangan kmn hubunginnya?,hubungi_admin,typo_slang,hubungi_admin_c21
+INT-0424,Akun Telegram saya tidak menerima pesan konfirmasi otomatis dari bot pengingat kegiatan.,hubungi_admin,formal,hubungi_admin_c22
+INT-0425,Kak bot telegram Javara kok gak ngirim pesan pengingat ke akunku ya?,hubungi_admin,informal,hubungi_admin_c22
+INT-0426,bot telegram javara gk kirim notif pengingat k akun sy,hubungi_admin,typo_slang,hubungi_admin_c22
+INT-0427,Ke manakah rekan media pers harus menghubungi bagian humas untuk permohonan liputan acara?,hubungi_admin,formal,hubungi_admin_c23
+INT-0428,Kontak divisi humas media buat liputan acara Javara ke nomor berapa ya?,hubungi_admin,informal,hubungi_admin_c23
+INT-0429,kontak humas media buat liputan kmn ya?,hubungi_admin,typo_slang,hubungi_admin_c23
+INT-0430,Mohon agar staf admin Javara dapat menghubungi nomor telepon saya kembali sore ini.,hubungi_admin,formal,hubungi_admin_c24
+INT-0431,Bisa minta tolong staf admin telepon balik ke nomor saya sore ini gak?,hubungi_admin,informal,hubungi_admin_c24
+INT-0432,tlg staf admin tlp balik k no sy sore ini,hubungi_admin,typo_slang,hubungi_admin_c24
+INT-0436,Apakah saya dapat meminta bantuan staf pengelola untuk memindahkan jadwal kehadiran saya?,hubungi_admin,formal,hubungi_admin_c26
+INT-0437,Bisa minta bantuan admin buat tuker tanggal kehadiran workshop gak ya?,hubungi_admin,informal,hubungi_admin_c26
+INT-0438,bs mnta tlg admin tuker tgl hadir wshop gk?,hubungi_admin,typo_slang,hubungi_admin_c26
+INT-0439,Dapatkah kami diberikan kontak narahubung penyedia sajian pangan lokal Javara?,hubungi_admin,formal,hubungi_admin_c27
+INT-0440,Minta kontak tim penyedia makanan sehat Javara dong kak buat acara kantor.,hubungi_admin,informal,hubungi_admin_c27
+INT-0441,mnta kontak tim katering pangan sehat javara dong,hubungi_admin,typo_slang,hubungi_admin_c27
+INT-0445,Saya ingin menanyakan kelanjutan pengajuan proposal kolaborasi chef yang dikirim pekan lalu.,hubungi_admin,formal,hubungi_admin_c29
+INT-0446,Admin mau tanya kabar proposal kolaborasi masak kemarin udah dibaca belum?,hubungi_admin,informal,hubungi_admin_c29
+INT-0447,proposal kolaborasi masak kbrnya gmn admin?,hubungi_admin,typo_slang,hubungi_admin_c29
+INT-0448,Saya sedang berada di lokasi kegiatan namun nama saya tidak ditemukan oleh petugas presensi.,hubungi_admin,formal,hubungi_admin_c30
+INT-0449,Kak saya udah di toko Kemang nih tapi nama saya gak ada di daftar absensi staf.,hubungi_admin,informal,hubungi_admin_c30
+INT-0450,sy udh di lokasi tp nama gk ad di absensi staf tolong,hubungi_admin,typo_slang,hubungi_admin_c30
+INT-0451,Saluran apakah yang disediakan oleh manajemen untuk pengaduan mutu pelayanan toko Kemang?,hubungi_admin,formal,hubungi_admin_c31
+INT-0452,Mau lapor pengaduan soal kasir toko Kemang lewat mana ya min?,hubungi_admin,informal,hubungi_admin_c31
+INT-0453,saluran pengaduan mutu layanan toko kemang kmn?,hubungi_admin,typo_slang,hubungi_admin_c31
+INT-0454,Dapatkah saya diberikan kontak bagian kemitraan komunitas petani produsen pangan alami?,hubungi_admin,formal,hubungi_admin_c32
+INT-0455,Boleh minta nomor PIC bagian kerja sama petani lokal gak kak?,hubungi_admin,informal,hubungi_admin_c32
+INT-0456,mnta kontak admin kerja sama petani lokal dong,hubungi_admin,typo_slang,hubungi_admin_c32
+INT-0460,Berapakah nomor WhatsApp panitia pelaksana kegiatan workshop yang bertugas hari ini?,hubungi_admin,formal,hubungi_admin_c34
+INT-0461,Bagi nomor WA panitia pelaksana workshop hari ini dong min darurat nih.,hubungi_admin,informal,hubungi_admin_c34
+INT-0462,bagi no wa panitia workshop hr ini dong min,hubungi_admin,typo_slang,hubungi_admin_c34
+INT-0463,Saya ingin menanyakan kebijakan perlindungan data pribadi terhadap kontak yang saya daftarkan.,hubungi_admin,formal,hubungi_admin_c35
+INT-0464,Data kontak nomor HP saya dijamin aman gak disebar ke pihak luar kan ya?,hubungi_admin,informal,hubungi_admin_c35
+INT-0465,kontak no hp sy dijamin aman gk disebar kn?,hubungi_admin,typo_slang,hubungi_admin_c35
+INT-0466,Dapatkah saya berkonsultasi langsung dengan ahli gizi Javara terkait pantangan makanan?,hubungi_admin,formal,hubungi_admin_c36
+INT-0467,Mau konsultasi soal diet alergi sebelum ikut tasting bisa disambungin ke staf?,hubungi_admin,informal,hubungi_admin_c36
+INT-0468,konsul diet alergi sblm tasting sm staf mn ya?,hubungi_admin,typo_slang,hubungi_admin_c36
+INT-0469,"Saya sedang mencari lokasi toko di sekitar Kemang Raya namun tersesat, mohon panduan staf.",hubungi_admin,formal,hubungi_admin_c37
+INT-0470,"Min tolong saya muter-muter di Kemang gak nemu tokonya, ada yang bisa ditelepon?",hubungi_admin,informal,hubungi_admin_c37
+INT-0471,min nyasar di kemang gk ktemu tokonya tolong bantu,hubungi_admin,typo_slang,hubungi_admin_c37
+INT-0472,Ke bagian manakah proposal pengajuan sponsorship kegiatan pangan nusantara dapat kami ajukan?,hubungi_admin,formal,hubungi_admin_c38
+INT-0473,Mau kirim penawaran sponsor event pangan ke bagian mana ya kak?,hubungi_admin,informal,hubungi_admin_c38
+INT-0474,kirim tawaran sponsor event pangan kmn yh?,hubungi_admin,typo_slang,hubungi_admin_c38
+INT-0475,"Saya telah mengirimkan surat keluhan resmi melalui surel kemarin, mohon bantuan untuk diperiksa.",hubungi_admin,formal,hubungi_admin_c39
+INT-0476,Min tolong cek email pengaduan yang saya kirim kemarin siang ya.,hubungi_admin,informal,hubungi_admin_c39
+INT-0477,tlg cek email komplain yg sy kirim kmrn siang min,hubungi_admin,typo_slang,hubungi_admin_c39
+INT-0478,Apakah kanal komunikasi resmi yang paling cepat dalam menangani keluhan pelanggan Javara?,hubungi_admin,formal,hubungi_admin_c40
+INT-0479,Kalau ada kendala mendesak paling cepet komplain ke kontak mana ya kak?,hubungi_admin,informal,hubungi_admin_c40
+INT-0480,saluran komplain paling fast respon javara kmn?,hubungi_admin,typo_slang,hubungi_admin_c40
+INT-0487,Rekomendasi destinasi wisata pantai manakah yang paling indah untuk dikunjungi di pulau Bali?,out_of_context,formal,out_of_context_c03
+INT-0488,Sebutin rekomendasi pantai sunset yang bagus di Bali dong.,out_of_context,informal,out_of_context_c03
+INT-0489,pantai bagus bwt liat sunset di bali ap aj?,out_of_context,typo_slang,out_of_context_c03
+INT-0490,Siapakah nama presiden pertama Amerika Serikat dan tahun berapa beliau menjabat?,out_of_context,formal,out_of_context_c04
+INT-0491,Presiden pertama Amerika itu siapa namanya ya kalau boleh tau?,out_of_context,informal,out_of_context_c04
+INT-0492,presiden prtm amerika sp namanya?,out_of_context,typo_slang,out_of_context_c04
+INT-0493,Bagaimanakah cara membuat aplikasi seluler Android menggunakan framework Flutter dari awal?,out_of_context,formal,out_of_context_c05
+INT-0494,Tutorial bikin aplikasi mobile pake Flutter buat pemula gimana caranya?,out_of_context,informal,out_of_context_c05
+INT-0495,cr bikin app android pke flutter gmn?,out_of_context,typo_slang,out_of_context_c05
+INT-0496,Bagaimanakah peruntungan asmara dan karir menurut ramalan zodiak Libra pekan ini?,out_of_context,formal,out_of_context_c06
+INT-0497,Ramalan zodiak Libra minggu ini soal jodoh lagi bagus gak ya?,out_of_context,informal,out_of_context_c06
+INT-0498,ramalan zodiak libra mggu ini gmn?,out_of_context,typo_slang,out_of_context_c06
+INT-0499,Racikan bahan apakah yang paling efektif digunakan sebagai umpan pancing ikan lele liar?,out_of_context,formal,out_of_context_c07
+INT-0500,Resep umpan pancing yang jitu buat mancing ikan lele di kolam apa ya?,out_of_context,informal,out_of_context_c07
+INT-0501,resep umpan jitu mancing lele kolam ap?,out_of_context,typo_slang,out_of_context_c07
+INT-0505,Berapakah hasil akhir skor pertandingan sepak bola Liga Champions Eropa tadi malam?,out_of_context,formal,out_of_context_c09
+INT-0506,Hasil skor bola liga champions semalem Real Madrid menang gak?,out_of_context,informal,out_of_context_c09
+INT-0507,skor liga champions semalem menang sp?,out_of_context,typo_slang,out_of_context_c09
+INT-0508,Judul film genre laga apakah yang saat ini sedang populer ditayangkan di bioskop?,out_of_context,formal,out_of_context_c10
+INT-0509,Ada film bioskop action yang seru gak yang lagi tayang minggu ini?,out_of_context,informal,out_of_context_c10
+INT-0510,film action bioskop yg lg rame tayang ap?,out_of_context,typo_slang,out_of_context_c10
+INT-0514,Bagaimanakah tahapan reaksi kimia dalam proses fotosintesis pada daun tumbuhan hijau?,out_of_context,formal,out_of_context_c12
+INT-0515,Jelasin proses fotosintesis tumbuhan dong secara singkat.,out_of_context,informal,out_of_context_c12
+INT-0516,jelasin proses fotosintesis pd daun scr singkat,out_of_context,typo_slang,out_of_context_c12
+INT-0517,Bagaimanakah pola makan dan perawatan bulu yang tepat untuk kucing ras anggora?,out_of_context,formal,out_of_context_c13
+INT-0518,Tips ngerawat bulu kucing anggora biar gak rontok dan lebat gimana kak?,out_of_context,informal,out_of_context_c13
+INT-0519,tips rawat bulu kucing anggora biar lebat gmn?,out_of_context,typo_slang,out_of_context_c13
+INT-0520,Apakah formula matematis baku untuk menghitung luas dan keliling sebuah bangun datar lingkaran?,out_of_context,formal,out_of_context_c14
+INT-0521,Rumus ngitung keliling lingkaran apa ya lupa nih?,out_of_context,informal,out_of_context_c14
+INT-0522,rumus keliling lingkaran apaan y?,out_of_context,typo_slang,out_of_context_c14
+INT-0523,Apakah isu politik nasional terkini yang sedang banyak diperbincangkan di media massa?,out_of_context,formal,out_of_context_c15
+INT-0524,Lagi ada berita politik apa nih yang rame dibahas di berita hari ini?,out_of_context,informal,out_of_context_c15
+INT-0525,kabar berita politik terpanas hr ini ap?,out_of_context,typo_slang,out_of_context_c15
+INT-0526,Bagaimanakah tata cara memperpanjang masa berlaku surat izin mengemudi secara daring?,out_of_context,formal,out_of_context_c16
+INT-0527,Cara perpanjang SIM C lewat aplikasi online di HP gimana ya?,out_of_context,informal,out_of_context_c16
+INT-0528,cr perpanjang sim lewat app online gmn?,out_of_context,typo_slang,out_of_context_c16
+INT-0529,Bagaimanakah prakiraan suhu udara dan cuaca rata-rata di kota Tokyo pada bulan mendatang?,out_of_context,formal,out_of_context_c17
+INT-0530,Bulan depan cuaca di Tokyo Jepang biasanya dingin banget gak ya?,out_of_context,informal,out_of_context_c17
+INT-0531,cuaca di tokyo bln dpn dingin bgt gk?,out_of_context,typo_slang,out_of_context_c17
+INT-0532,Lagu barat berirama pop apakah yang saat ini sedang banyak digunakan sebagai latar video TikTok?,out_of_context,formal,out_of_context_c18
+INT-0533,Lagu pop barat apa yang lagi viral banget di TikTok sekarang?,out_of_context,informal,out_of_context_c18
+INT-0534,lagu pop barat yg lg viral di tiktok ap namanya?,out_of_context,typo_slang,out_of_context_c18
+INT-0535,Obat pertolongan pertama apa sajakah yang dapat meredakan rasa nyeri akibat sakit gigi berlubang?,out_of_context,formal,out_of_context_c19
+INT-0536,Cara ngilangin rasa ngilu sakit gigi berlubang pake bahan alami apa ya?,out_of_context,informal,out_of_context_c19
+INT-0537,cara redain ngilu sakit gigi alami gmn?,out_of_context,typo_slang,out_of_context_c19
+INT-0538,Berapakah jarak perkiraan rata-rata lintasan antariksa dari planet bumi ke planet mars?,out_of_context,formal,out_of_context_c20
+INT-0539,Jarak dari bumi ke planet mars itu berapa juta kilometer ya?,out_of_context,informal,out_of_context_c20
+INT-0540,jarak dr bumi k planet mars brp km?,out_of_context,typo_slang,out_of_context_c20
+INT-0544,Negara manakah yang berhasil meraih gelar juara pada turnamen sepak bola Piala Dunia tahun 2022?,out_of_context,formal,out_of_context_c22
+INT-0545,Siapa negara yang menang final piala dunia bola tahun 2022 kemarin?,out_of_context,informal,out_of_context_c22
+INT-0546,juara piala dunia bola 2022 negara mn?,out_of_context,typo_slang,out_of_context_c22
+INT-0547,Aplikasi atau situs daring apakah yang dapat menghapus latar belakang foto secara otomatis?,out_of_context,formal,out_of_context_c23
+INT-0548,Website gratis buat hapus background foto tanpa editan photoshop apa namanya?,out_of_context,informal,out_of_context_c23
+INT-0549,web hapus background foto gratis ap?,out_of_context,typo_slang,out_of_context_c23
+INT-0553,Dapatkah Anda menuliskan susunan kunci akord gitar untuk lagu pop kenangan masa lalu?,out_of_context,formal,out_of_context_c25
+INT-0554,Kunci gitar lagu pop kenangan buat pemula mainin apa aja kuncinya?,out_of_context,informal,out_of_context_c25
+INT-0555,chord gitar lagu pop buat pemula ap aj?,out_of_context,typo_slang,out_of_context_c25
+INT-0556,Bahan pembersih apakah yang efektif menghilangkan bercak noda tinta pulpen pada kemeja putih?,out_of_context,formal,out_of_context_c26
+INT-0557,Cara ngilangin noda tinta pulpen di baju putih pake apa ya biar bersih?,out_of_context,informal,out_of_context_c26
+INT-0558,cr hilangin noda tinta pulpen di baju putih gmn?,out_of_context,typo_slang,out_of_context_c26
+INT-0559,Ponsel pintar kelas flagship manakah yang memiliki sertifikasi ketahanan air paling tinggi saat ini?,out_of_context,formal,out_of_context_c27
+INT-0560,Hp flagship apa yang kameranya bagus dan tahan dicelupin air kak?,out_of_context,informal,out_of_context_c27
+INT-0561,rekomendasi hp flagship tahan air kamera bagus,out_of_context,typo_slang,out_of_context_c27
+INT-0562,Bagaimanakah prinsip hukum fisika yang mendasari daya dorong mesin roket ke luar angkasa?,out_of_context,formal,out_of_context_c28
+INT-0563,Gimana caranya roket luar angkasa bisa meluncur nembus atmosfer bumi ya?,out_of_context,informal,out_of_context_c28
+INT-0564,cr kerja mesin roket meluncur k luar angkasa gmn?,out_of_context,typo_slang,out_of_context_c28
+INT-0568,Mengapa hamburan cahaya matahari di atmosfer menyebabkan langit tampak berwarna biru pada siang hari?,out_of_context,formal,out_of_context_c30
+INT-0569,Kenapa langit pas siang hari warnanya biru ya min menurut sains?,out_of_context,informal,out_of_context_c30
+INT-0570,knp warna langit siang hari jd biru menurut sains?,out_of_context,typo_slang,out_of_context_c30
+INT-0571,Bagaimanakah urutan yang tepat untuk mempelajari aksara hiragana dan katakana bahasa Jepang secara mandiri?,out_of_context,formal,out_of_context_c31
+INT-0572,Kalau mau belajar bahasa Jepang otodidak dari nol enaknya mulai dari mana?,out_of_context,informal,out_of_context_c31
+INT-0573,bljr bhs jepang otodidak dr nol mulainya gmn?,out_of_context,typo_slang,out_of_context_c31
+INT-0577,Apakah perbedaan mendasar antara instrumen investasi saham dan obligasi pemerintah?,out_of_context,formal,out_of_context_c33
+INT-0578,Bedanya investasi saham sama obligasi itu di mananya sih kak?,out_of_context,informal,out_of_context_c33
+INT-0579,beda investasi saham sm obligasi ap?,out_of_context,typo_slang,out_of_context_c33
+INT-0586,Bagaimanakah cara membuat mainan plastisin atau slime kenyal yang aman untuk anak-anak?,out_of_context,formal,out_of_context_c36
+INT-0587,Cara bikin mainan slime sendiri di rumah pake lem apa ya?,out_of_context,informal,out_of_context_c36
+INT-0588,cr bikin slime sndr di rmh pke lem ap?,out_of_context,typo_slang,out_of_context_c36
+INT-0589,Bukti ilmiah apakah yang membuktikan secara empiris bahwa bentuk planet bumi adalah bulat pepat?,out_of_context,formal,out_of_context_c37
+INT-0590,Apa bukti nyata dalam sains kalau bumi itu bulat bukan datar?,out_of_context,informal,out_of_context_c37
+INT-0591,bukti sains kl bumi beneran bulat bkn datar ap?,out_of_context,typo_slang,out_of_context_c37
+INT-0592,Metode apa sajakah yang dianjurkan secara medis untuk mengatasi gangguan sulit tidur pada malam hari?,out_of_context,formal,out_of_context_c38
+INT-0593,Tips biar gampang tidur nyenyak pas malam hari gak insomnia gimana ya?,out_of_context,informal,out_of_context_c38
+INT-0594,tips tidur cepet nyenyak gk insomnia gmn?,out_of_context,typo_slang,out_of_context_c38
+INT-0595,Faktor utama apakah yang memicu pecahnya peristiwa Perang Dunia Kedua di benua Eropa?,out_of_context,formal,out_of_context_c39
+INT-0596,Kapan perang dunia kedua di eropa pertama kali meletus ya kak?,out_of_context,informal,out_of_context_c39
+INT-0597,kpn perang dunia 2 di eropa meletus?,out_of_context,typo_slang,out_of_context_c39
+INT-0598,Alat apa sajakah yang diperlukan untuk membuka penutup belakang dan mengganti baterai jam tangan secara mandiri?,out_of_context,formal,out_of_context_c40
+INT-0599,Cara ganti sendiri baterai jam tangan yang mati di rumah gimana langkahnya?,out_of_context,informal,out_of_context_c40
+INT-0600,cr ganti baterai jam tangan sndr di rmh gmn?,out_of_context,typo_slang,out_of_context_c40

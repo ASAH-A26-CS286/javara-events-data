@@ -1,9 +1,8 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "project": "Javara - Event Management & AI-Powered Promotional Content",
   "team_id": "A26-CS286",
   "wbs_id": "1.1.4",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "effective_date": "2026-11-21",
   "data_type": "synthetic",
   "entities": {
@@ -12,15 +11,15 @@
       "primary_key": "event_id",
       "columns": [
         {"name": "event_id", "type": "string", "format": "EVT-YYYYMMDD-XXX", "nullable": false},
-        {"name": "title", "type": "string", "max_length": 150, "nullable": false},
-        {"name": "theme", "type": "enum", "values": ["Shop", "Eat", "Learn", "Artisan Collab", "Workshop & Tasting"], "nullable": false},
-        {"name": "schedule", "type": "timestamp", "format": "ISO 8601", "nullable": false},
-        {"name": "location_type", "type": "enum", "values": ["Javara Store Kemang", "Lokasi Mitra"], "nullable": false},
-        {"name": "location_detail", "type": "string", "max_length": 255, "nullable": false},
+        {"name": "title", "type": "string", "min_length": 5, "max_length": 150, "nullable": false},
+        {"name": "theme", "type": "enum", "values": ["SHOP", "EAT", "LEARN", "ARTISAN_COLLAB", "WORKSHOP_TASTING"], "nullable": false},
+        {"name": "schedule", "type": "timestamp", "format": "ISO 8601 UTC (YYYY-MM-DDTHH:mm:ssZ)", "nullable": false},
+        {"name": "location_type", "type": "enum", "values": ["JAVARA_STORE_KEMANG", "LOKASI_MITRA"], "nullable": false},
+        {"name": "location_detail", "type": "string", "min_length": 5, "max_length": 255, "nullable": false},
         {"name": "collaborator", "type": "string", "max_length": 100, "nullable": true},
-        {"name": "target_participants", "type": "integer", "min": 15, "max": 100, "nullable": false},
-        {"name": "status", "type": "enum", "values": ["Draft", "Published", "Completed", "Cancelled"], "nullable": false},
-        {"name": "created_at", "type": "timestamp", "format": "ISO 8601", "nullable": false}
+        {"name": "target_participants", "type": "integer", "min": 1, "synthetic_generation_range": [15, 100], "nullable": false},
+        {"name": "status", "type": "enum", "values": ["DRAFT", "PUBLISHED", "COMPLETED", "CANCELLED"], "nullable": false},
+        {"name": "created_at", "type": "timestamp", "format": "ISO 8601 UTC (YYYY-MM-DDTHH:mm:ssZ)", "nullable": false}
       ]
     },
     "registrations": {
@@ -32,10 +31,10 @@
       "columns": [
         {"name": "registration_id", "type": "string", "format": "REG-YYYYMMDD-XXXX", "nullable": false},
         {"name": "event_id", "type": "string", "nullable": false},
-        {"name": "user_name", "type": "string", "max_length": 100, "nullable": false},
-        {"name": "user_contact", "type": "string", "format": "email_or_phone", "nullable": false},
-        {"name": "telegram_chat_id", "type": "string", "nullable": true},
-        {"name": "registered_at", "type": "timestamp", "format": "ISO 8601", "nullable": false}
+        {"name": "user_name", "type": "string", "min_length": 3, "max_length": 100, "nullable": false},
+        {"name": "user_contact", "type": "string", "format": "email_or_phone", "normalization": "lowercase_trim_email_or_standard_phone", "nullable": false},
+        {"name": "telegram_chat_id", "type": "string", "nullable": true, "note": "opt-in notification; linked to telegram_links in 8-table BE schema"},
+        {"name": "registered_at", "type": "timestamp", "format": "ISO 8601 UTC (YYYY-MM-DDTHH:mm:ssZ)", "nullable": false}
       ],
       "unique_constraints": [
         ["event_id", "user_contact"]
@@ -53,7 +52,13 @@
         {"name": "registration_id", "type": "string", "nullable": false},
         {"name": "event_id", "type": "string", "nullable": false},
         {"name": "is_attended", "type": "boolean", "nullable": false},
-        {"name": "attended_at", "type": "timestamp", "format": "ISO 8601", "nullable": true}
+        {"name": "attended_at", "type": "timestamp", "format": "ISO 8601 UTC (YYYY-MM-DDTHH:mm:ssZ)", "nullable": true}
+      ],
+      "unique_constraints": [
+        ["registration_id"]
+      ],
+      "referential_constraints": [
+        "attendances.event_id == registrations.event_id"
       ]
     },
     "feedbacks": {
@@ -67,17 +72,44 @@
         {"name": "feedback_id", "type": "string", "format": "FDB-YYYYMMDD-XXXX", "nullable": false},
         {"name": "registration_id", "type": "string", "nullable": false},
         {"name": "event_id", "type": "string", "nullable": false},
-        {"name": "feedback_text", "type": "string", "nullable": false},
-        {"name": "sentiment_label", "type": "enum", "values": ["positif", "negatif"], "nullable": true},
-        {"name": "submitted_at", "type": "timestamp", "format": "ISO 8601", "nullable": false}
+        {"name": "feedback_text", "type": "string", "min_length": 5, "max_length": 500, "nullable": false},
+        {"name": "sentiment_label", "type": "enum", "values": ["POSITIF", "NEGATIF"], "nullable": true},
+        {"name": "submitted_at", "type": "timestamp", "format": "ISO 8601 UTC (YYYY-MM-DDTHH:mm:ssZ)", "nullable": false}
+      ],
+      "unique_constraints": [
+        ["registration_id"]
+      ],
+      "referential_constraints": [
+        "feedbacks.event_id == registrations.event_id",
+        "feedbacks only allowed if attendances.is_attended == true"
       ]
     }
   },
   "metrics_definitions": {
-    "fill_rate": "(total_registrations / target_participants) * 100",
-    "attendance_rate": "(total_attended / total_registrations) * 100",
-    "achievement_rate": "(total_attended / target_participants) * 100",
-    "no_show_rate": "100 - attendance_rate",
-    "positive_feedback_rate": "(total_positive_feedback / total_feedbacks) * 100"
+    "fill_rate": {
+      "formula": "round((total_registrations / target_participants) * 100, 2) if target_participants > 0 else null",
+      "guard_clause": "target_participants > 0",
+      "allow_over_100": true
+    },
+    "attendance_rate": {
+      "formula": "round((total_attended / total_registrations) * 100, 2) if total_registrations > 0 else null",
+      "guard_clause": "total_registrations > 0",
+      "default_when_zero": null
+    },
+    "no_show_rate": {
+      "formula": "round(100.0 - attendance_rate, 2) if total_registrations > 0 else null",
+      "guard_clause": "total_registrations > 0",
+      "default_when_zero": null
+    },
+    "achievement_rate": {
+      "formula": "round((total_attended / target_participants) * 100, 2) if target_participants > 0 else null",
+      "guard_clause": "target_participants > 0",
+      "allow_over_100": true
+    },
+    "positive_feedback_rate": {
+      "formula": "round((total_positive_feedback / total_feedbacks) * 100, 2) if total_feedbacks > 0 else null",
+      "guard_clause": "total_feedbacks > 0",
+      "default_when_zero": null
+    }
   }
 }
