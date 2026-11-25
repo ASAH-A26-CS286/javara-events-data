@@ -79,51 +79,50 @@ aktual maupun representasi kinerja operasional Javara. Setiap hasil
 analisis dan rekomendasi harus dipahami dalam konteks simulasi, bukan
 sebagai kesimpulan mengenai kondisi bisnis Javara yang sebenarnya.
 
+
 ## 3. Pertanyaan Bisnis (*Business Questions*)
 
-Berdasarkan kebutuhan prototipe pengelolaan event Javara, analisis Data
-Science diarahkan untuk menjawab beberapa pertanyaan bisnis berikut:
+Berdasarkan kebutuhan prototipe pengelolaan event Javara, analisis Data Science diarahkan untuk menjawab beberapa pertanyaan bisnis berikut:
 
-1.  **Bagaimana tingkat keterisian pendaftaran setiap event?**\
-    Mengetahui perbandingan jumlah peserta yang mendaftar dengan target
-    peserta yang telah ditentukan.
+1. **Bagaimana tingkat keterisian pendaftaran setiap event?**
+   Mengetahui perbandingan jumlah peserta yang mendaftar dengan target peserta yang telah ditentukan.
 
-2.  **Bagaimana tingkat kehadiran peserta pada setiap event?**\
-    Mengetahui perbandingan jumlah peserta yang benar-benar hadir dengan
-    jumlah peserta yang telah mendaftar.
+   **Keputusan yang didukung:** Jika Fill Rate rendah, admin dapat meningkatkan promosi event atau mengevaluasi kembali target peserta yang ditetapkan.
 
-3.  **Apakah jumlah peserta yang hadir telah mencapai target event?**\
-    Mengetahui sejauh mana target peserta tercapai berdasarkan jumlah
-    kehadiran aktual.
+2. **Bagaimana tingkat kehadiran peserta pada setiap event?**
+   Mengetahui perbandingan jumlah peserta yang benar-benar hadir dengan jumlah peserta yang telah mendaftar.
 
-4.  **Berapa banyak peserta yang tidak hadir setelah melakukan
-    pendaftaran?**\
-    Mengidentifikasi tingkat ketidakhadiran peserta (*no-show*) pada
-    setiap event.
+   **Keputusan yang didukung:** Jika Attendance Rate rendah, admin dapat mengevaluasi proses konfirmasi kehadiran, mengirim pengingat kepada peserta sebelum event, atau meninjau kembali jadwal pelaksanaan.
 
-5.  **Bagaimana tanggapan peserta terhadap pelaksanaan event?**\
-    Mengetahui persentase feedback positif dari seluruh feedback yang
-    diterima.
+3. **Apakah jumlah peserta yang hadir telah mencapai target event?**
+   Mengetahui sejauh mana target peserta tercapai berdasarkan jumlah kehadiran aktual.
 
-6.  **Bagaimana perbandingan kinerja event antara Javara Store Kemang
-    dan lokasi mitra?**\
-    Membandingkan indikator pendaftaran, kehadiran, pencapaian target,
-    dan feedback berdasarkan lokasi penyelenggaraan.
+   **Keputusan yang didukung:** Jika Achievement Rate belum mencapai target, admin dapat mengevaluasi strategi promosi, target peserta, atau kapasitas lokasi untuk penyelenggaraan event berikutnya.
 
-7.  **Tema event atau kolaborator mana yang memperoleh tanggapan peserta
-    lebih positif?**\
-    Menganalisis feedback berdasarkan tema event atau kolaborator untuk
-    mengidentifikasi pola tanggapan peserta.
+4. **Berapa banyak peserta yang tidak hadir setelah melakukan pendaftaran?**
+   Mengidentifikasi tingkat ketidakhadiran peserta (*no-show*) pada setiap event.
 
-Pertanyaan bisnis tersebut menjadi dasar dalam menentukan metrik,
-kebutuhan data, dan tahapan analisis. Hasilnya akan digunakan sebagai
-informasi pendukung bagi admin dalam memantau dan mengevaluasi
-pelaksanaan event.
+   **Keputusan yang didukung:** Jika No-Show Rate tinggi, admin dapat mengirim pengingat H-1 kepada peserta atau mengevaluasi waktu pelaksanaan event.
 
-**Batasan analisis:** Pertanyaan mengenai perbandingan lokasi, tema, dan
-kolaborator hanya dapat dianalisis apabila atribut tersebut tersedia
-dalam dataset simulasi. Hasilnya tidak dapat dianggap sebagai gambaran
-kondisi aktual Javara karena menggunakan data dummy atau sintetis.
+5. **Bagaimana tanggapan peserta terhadap pelaksanaan event?**
+   Mengetahui persentase feedback positif dari seluruh feedback yang diterima.
+
+   **Keputusan yang didukung:** Jika Positive Feedback Rate rendah, admin dapat mengevaluasi konsep, materi, atau pelaksanaan event untuk menentukan aspek yang perlu diperbaiki.
+
+6. **Bagaimana perbandingan kinerja event antara Javara Store Kemang dan lokasi mitra?**
+   Membandingkan indikator pendaftaran, kehadiran, pencapaian target, dan feedback berdasarkan lokasi penyelenggaraan.
+
+   **Keputusan yang didukung:** Admin dapat menggunakan hasil perbandingan untuk mempertimbangkan pemilihan lokasi penyelenggaraan event berikutnya berdasarkan indikator yang tersedia.
+
+7. **Tema event atau kolaborator mana yang memperoleh tanggapan peserta lebih positif?**
+   Menganalisis feedback berdasarkan tema event atau kolaborator untuk mengidentifikasi pola tanggapan peserta.
+
+   **Keputusan yang didukung:** Admin dapat mempertimbangkan tema atau kolaborator dengan tanggapan lebih positif sebagai referensi dalam merencanakan event berikutnya.
+
+Pertanyaan bisnis tersebut menjadi dasar dalam menentukan metrik, kebutuhan data, dan tahapan analisis. Hasilnya akan digunakan sebagai informasi pendukung bagi admin dalam memantau dan mengevaluasi pelaksanaan event.
+
+**Batasan analisis:** Pertanyaan mengenai perbandingan lokasi, tema, dan kolaborator hanya dapat dianalisis apabila atribut tersebut tersedia dalam dataset simulasi. Hasilnya tidak dapat dianggap sebagai gambaran kondisi aktual Javara karena menggunakan data dummy atau sintetis.
+
 
 ## 4. Definisi Metrik
 
@@ -174,17 +173,23 @@ tercapai.
 
 ### 4.4 No-Show Rate (Tingkat Ketidakhadiran)
 
-Mengukur persentase peserta yang telah mendaftar tetapi tidak hadir pada
-event.
+Mengukur persentase peserta yang mendaftar tetapi tidak hadir pada event.
 
-**Rumus:**
+**Rumus utama:**
 
-``` text
-No-Show Rate = ((Jumlah Pendaftar - Jumlah Peserta Hadir) / Jumlah Pendaftar) × 100%
+```text
+No-Show Rate = 1 - Attendance Rate
 ```
 
-**Tujuan:** Mengetahui persentase peserta yang tidak hadir setelah
-melakukan pendaftaran.
+**Rumus penjelas (ekuivalen):**
+
+```text
+No-Show Rate = (Jumlah Pendaftar - Jumlah Peserta Hadir) / Jumlah Pendaftar
+```
+
+Kedua rumus menghasilkan nilai yang identik selama jumlah pendaftar lebih dari nol dan data kehadiran menggunakan dasar perhitungan yang sama.
+
+**Tujuan:** Mengetahui tingkat ketidakhadiran peserta yang telah mendaftar sebagai bahan evaluasi pelaksanaan event.
 
 ### 4.5 Positive Feedback Rate (Tingkat Feedback Positif)
 
@@ -200,26 +205,15 @@ Positive Feedback Rate = (Jumlah Feedback Positif / Total Feedback) × 100%
 **Tujuan:** Mengetahui proporsi tanggapan positif peserta terhadap
 pelaksanaan event.
 
+**Catatan:** Rumus pada bagian 4.1–4.5 menggunakan perkalian dengan 100% untuk menyajikan hasil dalam bentuk persentase pada dashboard. Nilai metrik yang disimpan dan dikirim melalui API tetap menggunakan rasio 0–1 dengan pembulatan hingga 4 angka di belakang koma.
+
 ### 4.6 Ketentuan Perhitungan Metrik
 
-1.  Seluruh metrik berbentuk persentase dan ditampilkan dengan satuan
-    `%`.
-2.  Jika target peserta bernilai nol atau tidak tersedia, Fill Rate dan
-    Achievement Rate ditampilkan sebagai `N/A`.
-3.  Jika jumlah pendaftar bernilai nol atau tidak tersedia, Attendance
-    Rate dan No-Show Rate ditampilkan sebagai `N/A`.
-4.  Jika tidak ada feedback yang diterima, Positive Feedback Rate
-    ditampilkan sebagai `N/A`.
-5.  Jumlah peserta hadir tidak boleh melebihi jumlah peserta yang
-    mendaftar dalam perhitungan metrik ini.
-6.  Data yang tidak lengkap atau tidak valid perlu diperiksa sebelum
-    digunakan dalam analisis.
-7.  Hasil perhitungan berdasarkan data dummy atau sintetis hanya
-    digunakan untuk simulasi dan pengujian prototipe.
-
-**Catatan:** No-Show Rate juga dapat dihitung menggunakan rumus
-`100% - Attendance Rate` apabila kedua metrik menggunakan jumlah
-pendaftar dan periode event yang sama serta data kehadirannya lengkap.
+1. Seluruh metrik disimpan dan dikirim melalui API dalam bentuk rasio dengan rentang nilai 0–1.
+2. Nilai rasio dibulatkan hingga 4 angka di belakang koma.
+3. Pada dashboard, nilai rasio dikonversi menjadi persentase (%) dengan mengalikan nilai rasio dengan 100 untuk keperluan tampilan.
+4. Rumus metrik pada bagian 4.1–4.5 yang menggunakan perkalian dengan 100% merupakan format penyajian untuk tampilan dashboard, bukan format nilai yang disimpan atau dikirim melalui API.
+5. Jika target peserta, jumlah pendaftar, atau total feedback yang menjadi penyebut bernilai nol atau tidak tersedia, hasil metrik mengikuti ketentuan yang berlaku pada Kontrak API.
 
 ## 5. Kebutuhan Data
 
@@ -236,15 +230,15 @@ dataset dummy atau sintetis untuk simulasi prototipe.
 Data event digunakan sebagai informasi utama dalam pengelompokan dan
 analisis kinerja setiap event.
 
-  Nama Kolom              Tipe Data   Keterangan
-  ----------------------- ----------- ---------------------------------------
-  `event_id`              String      Identitas unik setiap event
-  `event_name`            String      Nama event
-  `event_date`            Date        Tanggal pelaksanaan event
-  `location`              String      Lokasi penyelenggaraan event
-  `event_theme`           String      Tema atau kategori event
-  `collaborator`          String      Nama atau jenis kolaborator, jika ada
-  `target_participants`   Integer     Target jumlah peserta event
+| Nama Kolom | Tipe Data | Keterangan |
+|---|---|---|
+| `event_id` | String | Identitas unik setiap event |
+| `title` | String | Nama atau judul event |
+| `scheduled_at` | DateTime | Tanggal dan waktu pelaksanaan event |
+| `location_type` | Enum | Jenis atau kategori lokasi penyelenggaraan event sesuai nilai enum pada Kontrak API |
+| `theme` | String | Tema atau kategori event |
+| `collaborator` | String | Nama atau jenis kolaborator, jika ada |
+| `target_participants` | Integer | Target jumlah peserta event |
 
 ### 5.2 Data Pendaftaran dan Kehadiran
 
@@ -287,20 +281,21 @@ mendukung analisis tanggapan peserta berdasarkan tema atau kolaborator.
   `sentiment`             String                  Klasifikasi tanggapan,
                                                   misalnya positif,
                                                   negatif, atau netral
+
+    Klasifikasi sentimen harus memiliki aturan pelabelan yang konsisten.
   -----------------------------------------------------------------------
-klasifikasi sentimen harus memiliki aturan pelabelan yang konsisten
 
 ### 5.4 Penggunaan Data untuk Perhitungan Metrik
 
-  Metrik                   Data yang Dibutuhkan
-  ------------------------ ----------------------------------------------------
-  Fill Rate                `target_participants` dan jumlah `registration_id`
-  Attendance Rate          Jumlah peserta hadir dan jumlah pendaftar
-  Achievement Rate         Jumlah peserta hadir dan `target_participants`
-  No-Show Rate             Jumlah pendaftar dan jumlah peserta hadir
-  Positive Feedback Rate   Jumlah feedback positif dan total feedback
-  
-jumlah pendaftar dihitung berdasarkan jumlah registration_id unik untuk setiap event.
+| Metrik                 | Data yang Dibutuhkan                                 |
+| :--------------------- | :--------------------------------------------------- |
+| Fill Rate              | `target_participants` dan jumlah `registration_id`   |
+| Attendance Rate        | Jumlah peserta hadir dan jumlah pendaftar            |
+| Achievement Rate       | Jumlah peserta hadir dan `target_participants`       |
+| No-Show Rate           | Jumlah pendaftar dan jumlah peserta hadir            |
+| Positive Feedback Rate | Jumlah feedback positif dan total feedback           |
+
+Jumlah pendaftar dihitung berdasarkan jumlah `registration_id` unik untuk setiap event.
 
 ### 5.5 Ketentuan Penyusunan Dataset
 
