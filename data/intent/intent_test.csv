@@ -1,34 +1,34 @@
 id,text,intent,style,cluster_id
-INT-0004,Pukul berapa kegiatan cooking class pada akhir pekan dimulai?,info_event,formal,info_event_c02
-INT-0005,Cooking class sabtu besok mulainya jam berapa ya?,info_event,informal,info_event_c02
-INT-0006,ckg class bsk sabtu mulai jam brp min?,info_event,typo_slang,info_event_c02
-INT-0016,Kapan sesi tasting cokelat artisan Papua dan Flores dilaksanakan?,info_event,formal,info_event_c06
-INT-0017,Sesi icip-icip cokelat artisan flores tanggal berapa diadain?,info_event,informal,info_event_c06
-INT-0018,tasting cokelat flores tgl brp y?,info_event,typo_slang,info_event_c06
-INT-0019,Apa tema utama yang akan dibahas dalam diskusi kedaulatan pangan nusantara?,info_event,formal,info_event_c07
-INT-0020,Diskusi kedaulatan tani nanti bakal ngebahas topik apa aja?,info_event,informal,info_event_c07
-INT-0021,diskusi kedaulatan tani bhas ap aj min?,info_event,typo_slang,info_event_c07
-INT-0022,Apakah kelas edukasi madu hutan diselenggarakan secara luring di toko?,info_event,formal,info_event_c08
-INT-0023,Kelas madu hutan nanti sistemnya tatap muka langsung kan ya?,info_event,informal,info_event_c08
-INT-0024,kls madu htn offline di toko kn?,info_event,typo_slang,info_event_c08
-INT-0025,Bagaimana susunan agenda kegiatan bazar komunitas pangan alami akhir pekan ini?,info_event,formal,info_event_c09
-INT-0026,Rundown bazar pangan sehat weekend ini apa aja kak?,info_event,informal,info_event_c09
-INT-0027,rundown bzr pangan sht wiken ini ap?,info_event,typo_slang,info_event_c09
-INT-0043,Dengan pihak manakah Javara berkolaborasi dalam acara fine dining pangan liar nusantara?,info_event,formal,info_event_c15
-INT-0044,Event fine dining nanti kolaborasi Javara sama resto atau chef siapa?,info_event,informal,info_event_c15
-INT-0045,fine dining jvra sm chef sp kolaborasinya?,info_event,typo_slang,info_event_c15
-INT-0046,Kapan jadwal terdekat untuk kelas seduh herbal alami dan rempah nusantara?,info_event,formal,info_event_c16
-INT-0047,Ada jadwal kelas seduh herbal rempah minggu depan gak min?,info_event,informal,info_event_c16
-INT-0048,jdwl seduh herbal rempah mgg dpn ad gk?,info_event,typo_slang,info_event_c16
-INT-0052,Di mana alamat pasti venue kegiatan kolaborasi kuliner bersama Restoran Nusa Gastronomy?,info_event,formal,info_event_c18
-INT-0053,Acara collab bareng Nusa Gastronomy lokasinya di resto mana kak?,info_event,informal,info_event_c18
-INT-0054,lokasi collab nusa gastronomy di mn?,info_event,typo_slang,info_event_c18
-INT-0082,Kegiatan apa sajakah yang tersedia di Javara Flagship Store sepanjang akhir pekan ini?,info_event,formal,info_event_c28
-INT-0083,Weekend ini di Javara Kemang ada acara apa aja yang seru?,info_event,informal,info_event_c28
-INT-0084,wiken ini di jvra kmng ad acr ap aj?,info_event,typo_slang,info_event_c28
-INT-0115,Di manakah saya dapat melihat kalender lengkap seluruh agenda kegiatan Javara bulan ini?,info_event,formal,info_event_c39
-INT-0116,Bisa lihat jadwal lengkap semua event javara bulan ini di mana ya?,info_event,informal,info_event_c39
-INT-0117,liat kalender event jvra bln ini dmn?,info_event,typo_slang,info_event_c39
+INT-0004,Pukul berapa kegiatan cooking class pada akhir pekan dimulai?,tanya_event,formal,tanya_event_c02
+INT-0005,Cooking class sabtu besok mulainya jam berapa ya?,tanya_event,informal,tanya_event_c02
+INT-0006,ckg class bsk sabtu mulai jam brp min?,tanya_event,typo_slang,tanya_event_c02
+INT-0016,Kapan sesi tasting cokelat artisan Papua dan Flores dilaksanakan?,tanya_event,formal,tanya_event_c06
+INT-0017,Sesi icip-icip cokelat artisan flores tanggal berapa diadain?,tanya_event,informal,tanya_event_c06
+INT-0018,tasting cokelat flores tgl brp y?,tanya_event,typo_slang,tanya_event_c06
+INT-0019,Apa tema utama yang akan dibahas dalam diskusi kedaulatan pangan nusantara?,tanya_event,formal,tanya_event_c07
+INT-0020,Diskusi kedaulatan tani nanti bakal ngebahas topik apa aja?,tanya_event,informal,tanya_event_c07
+INT-0021,diskusi kedaulatan tani bhas ap aj min?,tanya_event,typo_slang,tanya_event_c07
+INT-0022,Apakah kelas edukasi madu hutan diselenggarakan secara luring di toko?,tanya_event,formal,tanya_event_c08
+INT-0023,Kelas madu hutan nanti sistemnya tatap muka langsung kan ya?,tanya_event,informal,tanya_event_c08
+INT-0024,kls madu htn offline di toko kn?,tanya_event,typo_slang,tanya_event_c08
+INT-0025,Bagaimana susunan agenda kegiatan bazar komunitas pangan alami akhir pekan ini?,tanya_event,formal,tanya_event_c09
+INT-0026,Rundown bazar pangan sehat weekend ini apa aja kak?,tanya_event,informal,tanya_event_c09
+INT-0027,rundown bzr pangan sht wiken ini ap?,tanya_event,typo_slang,tanya_event_c09
+INT-0043,Dengan pihak manakah Javara berkolaborasi dalam acara fine dining pangan liar nusantara?,tanya_event,formal,tanya_event_c15
+INT-0044,Event fine dining nanti kolaborasi Javara sama resto atau chef siapa?,tanya_event,informal,tanya_event_c15
+INT-0045,fine dining jvra sm chef sp kolaborasinya?,tanya_event,typo_slang,tanya_event_c15
+INT-0046,Kapan jadwal terdekat untuk kelas seduh herbal alami dan rempah nusantara?,tanya_event,formal,tanya_event_c16
+INT-0047,Ada jadwal kelas seduh herbal rempah minggu depan gak min?,tanya_event,informal,tanya_event_c16
+INT-0048,jdwl seduh herbal rempah mgg dpn ad gk?,tanya_event,typo_slang,tanya_event_c16
+INT-0052,Di mana alamat pasti venue kegiatan kolaborasi kuliner bersama Restoran Nusa Gastronomy?,tanya_event,formal,tanya_event_c18
+INT-0053,Acara collab bareng Nusa Gastronomy lokasinya di resto mana kak?,tanya_event,informal,tanya_event_c18
+INT-0054,lokasi collab nusa gastronomy di mn?,tanya_event,typo_slang,tanya_event_c18
+INT-0082,Kegiatan apa sajakah yang tersedia di Javara Flagship Store sepanjang akhir pekan ini?,tanya_event,formal,tanya_event_c28
+INT-0083,Weekend ini di Javara Kemang ada acara apa aja yang seru?,tanya_event,informal,tanya_event_c28
+INT-0084,wiken ini di jvra kmng ad acr ap aj?,tanya_event,typo_slang,tanya_event_c28
+INT-0115,Di manakah saya dapat melihat kalender lengkap seluruh agenda kegiatan Javara bulan ini?,tanya_event,formal,tanya_event_c39
+INT-0116,Bisa lihat jadwal lengkap semua event javara bulan ini di mana ya?,tanya_event,informal,tanya_event_c39
+INT-0117,liat kalender event jvra bln ini dmn?,tanya_event,typo_slang,tanya_event_c39
 INT-0127,Berapakah sisa kuota peserta yang masih tersedia untuk Pasar Artisan Javara?,cara_daftar,formal,cara_daftar_c03
 INT-0128,Slot pendaftaran pasar artisan wiken ini masih sisa berapa kak?,cara_daftar,informal,cara_daftar_c03
 INT-0129,sisa kuota pasar artisan msh ad brp?,cara_daftar,typo_slang,cara_daftar_c03
@@ -119,33 +119,33 @@ INT-0444,urgent bgt tlg bls chatnya admin,hubungi_admin,typo_slang,hubungi_admin
 INT-0457,"Asisten cerdas ini terus memberikan jawaban berulang, mohon alihkan segera ke petugas manusia.",hubungi_admin,formal,hubungi_admin_c33
 INT-0458,Botnya muter-muter terus nih tolong langsung terusin ke admin manusia ya.,hubungi_admin,informal,hubungi_admin_c33
 INT-0459,"bot muter2 trs, oper k admin manusia cptan",hubungi_admin,typo_slang,hubungi_admin_c33
-INT-0481,Berapakah harga perdagangan koin Bitcoin dan Ethereum di pasar global hari ini?,out_of_context,formal,out_of_context_c01
-INT-0482,Berapa harga 1 Bitcoin dalam rupiah hari ini ya?,out_of_context,informal,out_of_context_c01
-INT-0483,harga bitcoin crypto hr ini brp rupiah?,out_of_context,typo_slang,out_of_context_c01
-INT-0484,Bagaimanakah langkah awal memperbaiki mesin sepeda motor matik yang tiba-tiba mogok?,out_of_context,formal,out_of_context_c02
-INT-0485,Gimana cara benerin motor matic yang mendadak mogok di jalan ya?,out_of_context,informal,out_of_context_c02
-INT-0486,cr benerin motor matic mogok di jln gmn?,out_of_context,typo_slang,out_of_context_c02
-INT-0502,Komponen apa sajakah yang dibutuhkan untuk merakit komputer permainan berbiaya terjangkau?,out_of_context,formal,out_of_context_c08
-INT-0503,Spill racikan spek PC gaming budget lima jutaan dong kak.,out_of_context,informal,out_of_context_c08
-INT-0504,spek pc gaming 5 jtan ap aj yg bgs?,out_of_context,typo_slang,out_of_context_c08
-INT-0511,Bagaimana prosedur membersihkan perangkat lunak perusak atau virus pada sistem komputer?,out_of_context,formal,out_of_context_c11
-INT-0512,"Laptopku lemot banget nih gara-gara kena virus, cara bersihinnya gimana?",out_of_context,informal,out_of_context_c11
-INT-0513,"laptop lemot bgt kna virus, cr hapus virus gmn?",out_of_context,typo_slang,out_of_context_c11
-INT-0541,Bagaimanakah langkah melakukan instalasi sistem operasi Windows sebelas pada laptop pribadi?,out_of_context,formal,out_of_context_c21
-INT-0542,Cara install ulang Windows 11 pake flashdisk gimana langkahnya kak?,out_of_context,informal,out_of_context_c21
-INT-0543,cr instal ulang win 11 pke flashdisk gmn?,out_of_context,typo_slang,out_of_context_c21
-INT-0550,Berapakah nilai konversi satu dollar Amerika terhadap mata uang rupiah pada perdagangan hari ini?,out_of_context,formal,out_of_context_c24
-INT-0551,Kurs 1 dollar AS sekarang berapa rupiah ya kak?,out_of_context,informal,out_of_context_c24
-INT-0552,kurs 1 dollar us brp rupiah skr?,out_of_context,typo_slang,out_of_context_c24
-INT-0565,Kiat apa sajakah yang penting dipersiapkan agar berhasil dalam sesi wawancara kerja profesional?,out_of_context,formal,out_of_context_c29
-INT-0566,Bagi tips lolos wawancara kerja di perusahaan besar dong kak.,out_of_context,informal,out_of_context_c29
-INT-0567,tips jitu lolos interview kerja dong kak,out_of_context,typo_slang,out_of_context_c29
-INT-0574,Spesifikasi kekentalan oli mesin apakah yang paling dianjurkan untuk kendaraan roda empat bermesin bensin?,out_of_context,formal,out_of_context_c32
-INT-0575,Rekomendasi merk oli mesin mobil bensin yang bagus dan awet apa ya?,out_of_context,informal,out_of_context_c32
-INT-0576,oli mesin mobil bensin yg bgs merk ap?,out_of_context,typo_slang,out_of_context_c32
-INT-0580,Seberapa sering intensitas penyiraman air yang dibutuhkan oleh tanaman hias kaktus mini dalam ruangan?,out_of_context,formal,out_of_context_c34
-INT-0581,Kaktus mini dalam kamar perlu disiram berapa hari sekali kak?,out_of_context,informal,out_of_context_c34
-INT-0582,kaktus mini disiram brp hr sekali?,out_of_context,typo_slang,out_of_context_c34
-INT-0583,Bagaimanakah garis besar kelanjutan cerita pada episode terbaru serial animasi One Piece?,out_of_context,formal,out_of_context_c35
-INT-0584,Episode terbaru anime One Piece ceritanya lagi nyeritain pulau apa ya?,out_of_context,informal,out_of_context_c35
-INT-0585,anime one piece eps baru lg nyeritain arc ap?,out_of_context,typo_slang,out_of_context_c35
+INT-0481,Berapakah harga perdagangan koin Bitcoin dan Ethereum di pasar global hari ini?,di_luar_konteks,formal,di_luar_konteks_c01
+INT-0482,Berapa harga 1 Bitcoin dalam rupiah hari ini ya?,di_luar_konteks,informal,di_luar_konteks_c01
+INT-0483,harga bitcoin crypto hr ini brp rupiah?,di_luar_konteks,typo_slang,di_luar_konteks_c01
+INT-0484,Bagaimanakah langkah awal memperbaiki mesin sepeda motor matik yang tiba-tiba mogok?,di_luar_konteks,formal,di_luar_konteks_c02
+INT-0485,Gimana cara benerin motor matic yang mendadak mogok di jalan ya?,di_luar_konteks,informal,di_luar_konteks_c02
+INT-0486,cr benerin motor matic mogok di jln gmn?,di_luar_konteks,typo_slang,di_luar_konteks_c02
+INT-0502,Komponen apa sajakah yang dibutuhkan untuk merakit komputer permainan berbiaya terjangkau?,di_luar_konteks,formal,di_luar_konteks_c08
+INT-0503,Spill racikan spek PC gaming budget lima jutaan dong kak.,di_luar_konteks,informal,di_luar_konteks_c08
+INT-0504,spek pc gaming 5 jtan ap aj yg bgs?,di_luar_konteks,typo_slang,di_luar_konteks_c08
+INT-0511,Bagaimana prosedur membersihkan perangkat lunak perusak atau virus pada sistem komputer?,di_luar_konteks,formal,di_luar_konteks_c11
+INT-0512,"Laptopku lemot banget nih gara-gara kena virus, cara bersihinnya gimana?",di_luar_konteks,informal,di_luar_konteks_c11
+INT-0513,"laptop lemot bgt kna virus, cr hapus virus gmn?",di_luar_konteks,typo_slang,di_luar_konteks_c11
+INT-0541,Bagaimanakah langkah melakukan instalasi sistem operasi Windows sebelas pada laptop pribadi?,di_luar_konteks,formal,di_luar_konteks_c21
+INT-0542,Cara install ulang Windows 11 pake flashdisk gimana langkahnya kak?,di_luar_konteks,informal,di_luar_konteks_c21
+INT-0543,cr instal ulang win 11 pke flashdisk gmn?,di_luar_konteks,typo_slang,di_luar_konteks_c21
+INT-0550,Berapakah nilai konversi satu dollar Amerika terhadap mata uang rupiah pada perdagangan hari ini?,di_luar_konteks,formal,di_luar_konteks_c24
+INT-0551,Kurs 1 dollar AS sekarang berapa rupiah ya kak?,di_luar_konteks,informal,di_luar_konteks_c24
+INT-0552,kurs 1 dollar us brp rupiah skr?,di_luar_konteks,typo_slang,di_luar_konteks_c24
+INT-0565,Kiat apa sajakah yang penting dipersiapkan agar berhasil dalam sesi wawancara kerja profesional?,di_luar_konteks,formal,di_luar_konteks_c29
+INT-0566,Bagi tips lolos wawancara kerja di perusahaan besar dong kak.,di_luar_konteks,informal,di_luar_konteks_c29
+INT-0567,tips jitu lolos interview kerja dong kak,di_luar_konteks,typo_slang,di_luar_konteks_c29
+INT-0574,Spesifikasi kekentalan oli mesin apakah yang paling dianjurkan untuk kendaraan roda empat bermesin bensin?,di_luar_konteks,formal,di_luar_konteks_c32
+INT-0575,Rekomendasi merk oli mesin mobil bensin yang bagus dan awet apa ya?,di_luar_konteks,informal,di_luar_konteks_c32
+INT-0576,oli mesin mobil bensin yg bgs merk ap?,di_luar_konteks,typo_slang,di_luar_konteks_c32
+INT-0580,Seberapa sering intensitas penyiraman air yang dibutuhkan oleh tanaman hias kaktus mini dalam ruangan?,di_luar_konteks,formal,di_luar_konteks_c34
+INT-0581,Kaktus mini dalam kamar perlu disiram berapa hari sekali kak?,di_luar_konteks,informal,di_luar_konteks_c34
+INT-0582,kaktus mini disiram brp hr sekali?,di_luar_konteks,typo_slang,di_luar_konteks_c34
+INT-0583,Bagaimanakah garis besar kelanjutan cerita pada episode terbaru serial animasi One Piece?,di_luar_konteks,formal,di_luar_konteks_c35
+INT-0584,Episode terbaru anime One Piece ceritanya lagi nyeritain pulau apa ya?,di_luar_konteks,informal,di_luar_konteks_c35
+INT-0585,anime one piece eps baru lg nyeritain arc ap?,di_luar_konteks,typo_slang,di_luar_konteks_c35

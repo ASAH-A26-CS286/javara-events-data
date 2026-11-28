@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal state / non-deliverable files
+PROJECT_STATE_*.md

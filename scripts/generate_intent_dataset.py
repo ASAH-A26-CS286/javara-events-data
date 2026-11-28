@@ -15,7 +15,7 @@ from collections import Counter
 # Inisialisasi random seed agar pemisahan train/test konsisten dan deterministik
 random.seed(42)
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INTENT_DIR = os.path.join(BASE_DIR, "data", "intent")
 os.makedirs(INTENT_DIR, exist_ok=True)
 
@@ -25,7 +25,7 @@ os.makedirs(INTENT_DIR, exist_ok=True)
 # -------------------------------------------------------------
 
 RAW_CLUSTERS = {
-    "info_event": [
+    "tanya_event": [
         ("Jadwal workshop teh bulan ini", [
             ("Kapan jadwal pelaksanaan workshop artisan tea blending bulan ini?", "formal"),
             ("Jadwal workshop teh Javara bulan ini tanggal berapa aja kak?", "informal"),
@@ -837,7 +837,7 @@ RAW_CLUSTERS = {
         ])
     ],
 
-    "out_of_context": [
+    "di_luar_konteks": [
         ("Harga crypto Bitcoin hari ini", [
             ("Berapakah harga perdagangan koin Bitcoin dan Ethereum di pasar global hari ini?", "formal"),
             ("Berapa harga 1 Bitcoin dalam rupiah hari ini ya?", "informal"),
