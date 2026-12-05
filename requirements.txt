@@ -1,0 +1,8 @@
+# Dependensi Python untuk repositori javara-events-data (Tim A26-CS286 - Asah 2026)
+# Catatan: Keempat skrip generator & wrangling Sprint 1 pada folder scripts/
+# berjalan menggunakan Python 3.10+ standard library tanpa paket eksternal.
+# Paket di bawah ini digunakan untuk pemuatan dataset, EDA, dan validasi ML baseline.
+
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
