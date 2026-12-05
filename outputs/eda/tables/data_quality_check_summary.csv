@@ -1,0 +1,13 @@
+check_name,observed_value,detail,status
+row_count_events,320,Tepat 320 event unik bersih,PASS
+row_count_registrations,11042,Total pendaftar bersih (11.042),PASS
+row_count_attendances,10664,Total record presensi bersih (10.664; is_attended=true: 8.823),PASS
+row_count_feedbacks,5162,Total ulasan bersih (5.162; unclassified: 180),PASS
+duplicate_pk_all_tables,0,0 duplikat Primary Key,PASS
+duplicate_1to1_att_fdb,0,0 duplikat relasi 1:1 registration_id,PASS
+orphan_fk_and_eid_mismatch,0,0 orphan FK & 0 mismatch event_id,PASS
+status_integrity_draft_cancelled,0,0 pendaftar draft & 0 presensi cancelled,PASS
+hadir_gt_pendaftar_after_join,0,0 event dengan hadir > pendaftar (validasi anti-join duplikasi),PASS
+event_metrics_row_count,320,Tepat 320 baris unik pada event_level_metrics,PASS
+feedback_unclassified_valid,180,"180 baris unclassified sah (sentiment=null, confidence=null)",PASS
+feedback_unique_templates,18,"18 template teks berulang (simulasi dashboard/seeding Sprint 1, bukan pelatihan NLP)",INFO
