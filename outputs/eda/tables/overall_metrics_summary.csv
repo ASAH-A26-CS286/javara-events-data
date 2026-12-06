@@ -1,0 +1,6 @@
+metric_name,formula_note,pooled_aggregate_ratio,pooled_ratio_expr,event_level_valid_n,event_level_mean_ratio,event_level_std_ratio,event_level_median_ratio,event_level_min_ratio,event_level_max_ratio
+fill_rate,total_registrations / total_target_participants,0.9186,11042/12020,320,0.9124,0.2312,0.9333,0.0,1.2667
+attendance_rate,non_cancelled_attended / non_cancelled_registrations,0.8086,8823/10911,306,0.8091,0.1446,0.8281,0.0,1.0
+achievement_rate,total_attended / total_target_participants,0.734,8823/12020,320,0.7294,0.2362,0.7667,0.0,1.2
+no_show_rate,1.0 - attendance_rate (non-cancelled),0.1914,1 - 0.8086,306,0.1909,0.1446,0.1719,0.0,1.0
+positive_feedback_rate,positive_feedbacks / classified_feedbacks,0.8284,4127/4982,295,0.8264,0.1031,0.8421,0.4,1.0

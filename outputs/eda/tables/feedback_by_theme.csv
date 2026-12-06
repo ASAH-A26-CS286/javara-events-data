@@ -1,0 +1,6 @@
+theme,display_label,total_events,completed_events,cancelled_events,total_target_participants,total_registrations,non_cancelled_registrations,total_attended,non_cancelled_attended,avg_target_per_event,avg_registrations_per_event,avg_attended_per_event,feedback_total,classified_feedbacks,positive_feedbacks,negative_feedbacks,unclassified_feedbacks,fill_rate,attendance_rate,achievement_rate,no_show_rate,positive_feedback_rate,event_mean_fill_rate,event_mean_attendance_rate,event_mean_achievement_rate,event_mean_no_show_rate,event_mean_positive_feedback_rate
+shop,Shop,40,36,2,1540,1365,1365,1118,1118,38.5,34.12,27.95,668,647,545,102,21,0.8864,0.819,0.726,0.181,0.8423,0.8773,0.8204,0.7125,0.1796,0.8445
+learn,Learn,89,81,3,3220,2908,2873,2256,2256,36.18,32.67,25.35,1323,1268,1063,205,55,0.9031,0.7852,0.7006,0.2148,0.8383,0.9053,0.7803,0.6972,0.2197,0.8432
+eat,Eat,65,59,3,2560,2376,2336,1908,1908,39.38,36.55,29.35,1115,1080,895,185,35,0.9281,0.8168,0.7453,0.1832,0.8287,0.9041,0.8185,0.7273,0.1815,0.8103
+artisan_collab,Artisan Collab,41,36,1,1620,1463,1407,1087,1087,39.51,35.68,26.51,666,641,526,115,25,0.9031,0.7726,0.671,0.2274,0.8206,0.9059,0.7884,0.6935,0.2116,0.8197
+workshop_tasting,Workshop & Tasting,85,83,0,3080,2930,2930,2454,2454,36.24,34.47,28.87,1390,1346,1098,248,44,0.9513,0.8375,0.7968,0.1625,0.8158,0.9458,0.8356,0.7901,0.1644,0.8164
