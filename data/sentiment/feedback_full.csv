@@ -1,0 +1,401 @@
+feedback_id,text,sentiment,source_type,aspect,style,cluster_id
+SFB-0001,Sesi meracik teh herbal Nusantara terasa interaktif dari awal hingga selesai dan memberi pengalaman sensorik yang mengesankan bagi seluruh tamu meja.,positive,synthetic,event_experience,formal,pos_c01
+SFB-0002,Seru banget ngeracik teh rempah sendiri!,positive,synthetic,event_experience,informal,pos_c01
+SFB-0003,racik teh rempah sndiri td asikk pol,positive,synthetic,event_experience,typo_slang,pos_c01
+SFB-0004,Dua jam meramu daun teh kering dan sereh wangi berlalu tanpa sempat melirik jam tangan.,positive,synthetic,event_experience,implicit,pos_c01
+SFB-0005,Pengalaman mencicipi beragam madu hutan liar memberi pemahaman baru mengenai karakter rasa tiap daerah.,positive,synthetic,event_experience,formal,pos_c02
+SFB-0006,Icip madu hutan berbagai pulau seru banget!,positive,synthetic,event_experience,informal,pos_c02
+SFB-0007,tasting mdu htn beda daerah td bikin ketagihan sm rasa yg agak asam manis,positive,synthetic,event_experience,typo_slang,pos_c02
+SFB-0008,"Dari meja cicip pertama sampai kelima, saya baru tahu bahwa madu asal Sumatera dan Sulawesi menyimpan aroma bunga hutan yang sangat kontras.",positive,synthetic,event_experience,implicit,pos_c02
+SFB-0009,Praktek mengulen adonan roti ragi alami berjalan lancar dan seluruh peserta memperoleh giliran mencoba teknik pelipatan adonan dari tahap awal.,positive,synthetic,event_experience,formal,pos_c03
+SFB-0010,Praktek ngulen sourdough langsung terasa asyik banget.,positive,synthetic,event_experience,informal,pos_c03
+SFB-0011,prktek ulen adonan sourdough lngsung jd dapet feel-nya,positive,synthetic,event_experience,typo_slang,pos_c03
+SFB-0012,Tangan penuh tepung selama kelas berlangsung malah membuat suasana meja kerja kami cair dan akrab.,positive,synthetic,event_experience,implicit,pos_c03
+SFB-0013,Diskusi kelompok mengenai pelestarian varietas beras warisan berlangsung dinamis dan penuh gagasan segar.,positive,synthetic,event_experience,formal,pos_c04
+SFB-0014,Ngobrol soal beras lokal tadi seru banget.,positive,synthetic,event_experience,informal,pos_c04
+SFB-0015,diskusi beras warisan td rame bgt tuker pikiran,positive,synthetic,event_experience,typo_slang,pos_c04
+SFB-0016,"Meskipun waktu tanya jawab tinggal lima menit lagi, meja diskusi kami masih terus bertukar catatan mengenai perbedaan tekstur beras hitam organik.",positive,synthetic,event_experience,implicit,pos_c04
+SFB-0017,Aktivitas mengolah kakao asal Flores menjadi praline memberi kesan mendalam bagi peserta pemula.,positive,synthetic,event_experience,formal,pos_c05
+SFB-0018,Bikin praline dari cokelat Flores ternyata gampang-gampang susah tapi bikin nagih.,positive,synthetic,event_experience,informal,pos_c05
+SFB-0019,cetak praline cokelat flores td seruu pol,positive,synthetic,event_experience,typo_slang,pos_c05
+SFB-0020,Kotak praline hasil karya sendiri langsung saya abadikan lewat kamera ponsel sebelum sempat mencair sedikit pun selama perjalanan pulang ke rumah.,positive,synthetic,event_experience,implicit,pos_c05
+SFB-0021,Lokakarya jamu modern ini berhasil memadukan teknik tradisional dengan penyajian minuman herbal kekinian yang tetap menjaga keaslian cita rasa rimpang.,positive,synthetic,event_experience,formal,pos_c06
+SFB-0022,Kelas jamu modernnya segar dan gak pahit.,positive,synthetic,event_experience,informal,pos_c06
+SFB-0023,wshop jmu modern td oke bgt racikannya seger n gmpg dipraktekin,positive,synthetic,event_experience,typo_slang,pos_c06
+SFB-0024,Teman kantor saya yang biasanya menghindari jamu ikut menghabiskan dua gelas dingin racikan sore tadi.,positive,synthetic,event_experience,implicit,pos_c06
+SFB-0025,Demo memasak menu berbasis tepung singkong mokaf membuka perspektif baru tentang pangan bebas gluten.,positive,synthetic,event_experience,formal,pos_c07
+SFB-0026,Asik banget lihat olahan mokaf disulap jadi kue lembut tanpa terigu sama sekali.,positive,synthetic,event_experience,informal,pos_c07
+SFB-0027,demo bolu mokaf td empuk bgt hasilnya,positive,synthetic,event_experience,typo_slang,pos_c07
+SFB-0028,"Setelah mencicipi sepotong kue panggang singkong di meja demo, saya segera menghampiri rak kemasan tepung di lantai bawah sebelum kehabisan stok.",positive,synthetic,event_experience,implicit,pos_c07
+SFB-0029,"Modul panduan fermentasi tempe disusun sangat runtut mulai dari pemilihan jenis kedelai lokal, penimbangan ragi, hingga pengendalian suhu ruang inkubasi.",positive,synthetic,material_content,formal,pos_c08
+SFB-0030,Buku panduan bikin tempenya jelas banget langkahnya.,positive,synthetic,material_content,informal,pos_c08
+SFB-0031,modul frmntasi tempe gmpg bgt diikutin step2ny,positive,synthetic,material_content,typo_slang,pos_c08
+SFB-0032,Kertas resep yang dibagikan masih saya jepit di kulkas karena takaran ragi per kilogram kedelainya tertulis rinci.,positive,synthetic,material_content,implicit,pos_c08
+SFB-0033,Penjelasan mengenai perbedaan garam laut tradisional Kusamba dan garam industri sangat informatif dan aplikatif.,positive,synthetic,material_content,formal,pos_c09
+SFB-0034,Baru paham beda garam Kusamba di masakan.,positive,synthetic,material_content,informal,pos_c09
+SFB-0035,materi bda garam kusamba sm grm biasa ngena bgt di logika masak,positive,synthetic,material_content,typo_slang,pos_c09
+SFB-0036,"Tiba di dapur rumah sore tadi, saya langsung menaburkan sejumput garam piramida di atas tumisan sayur untuk membuktikan catatan perbedaan mineral tadi.",positive,synthetic,material_content,implicit,pos_c09
+SFB-0037,Materi perbandingan komposisi bumbu dasar Nusantara mudah diterapkan untuk memasak harian di rumah.,positive,synthetic,material_content,formal,pos_c10
+SFB-0038,Tips nyimpen bumbu dasar merah kepake banget!,positive,synthetic,material_content,informal,pos_c10
+SFB-0039,isi materi bumbu dsr bner2 praktikal bgtt,positive,synthetic,material_content,typo_slang,pos_c10
+SFB-0040,"Tiga halaman buku catatan saya terisi penuh oleh rasio bawang merah, kemiri sangrai, dan kunyit segar yang ditampilkan pada salindia.",positive,synthetic,material_content,implicit,pos_c10
+SFB-0041,Infografis peta asal komoditas petani mitra dari Sabang sampai Papua membantu peserta memahami rantai nilai pangan berkelanjutan secara utuh dan jelas.,positive,synthetic,material_content,formal,pos_c11
+SFB-0042,Peta sebaran petani mitra Javara informatif banget.,positive,synthetic,material_content,informal,pos_c11
+SFB-0043,slide peta asal bhn pangan dr petani mitra td nambah wawasan bgt sih,positive,synthetic,material_content,typo_slang,pos_c11
+SFB-0044,"Melihat asal daerah lada, pala, dan cengkeh pada diagram membuat label kemasan produk lebih mudah dicerna.",positive,synthetic,material_content,implicit,pos_c11
+SFB-0045,Pembahasan mengenai titik kritis kehigienisan kultur kombucha memberikan pegangan yang jelas bagi pemula.,positive,synthetic,material_content,formal,pos_c12
+SFB-0046,Cara jaga scoby kombucha dijelaskan detail banget.,positive,synthetic,material_content,informal,pos_c12
+SFB-0047,info jaga kbrsihan scoby kombuha jlas bgt,positive,synthetic,material_content,typo_slang,pos_c12
+SFB-0048,"Begitu tabel derajat keasaman dan standar kebersihan stoples kaca dipaparkan pada salindia ketiga, keraguan saya meracik kombucha sendiri langsung sirna seketika.",positive,synthetic,material_content,implicit,pos_c12
+SFB-0049,Lembar kerja substitusi gula aren organik pada resep kue mudah diikuti tanpa mengubah tekstur akhir.,positive,synthetic,material_content,formal,pos_c13
+SFB-0050,Takaran ganti gula kelapa tadi akurat banget!,positive,synthetic,material_content,informal,pos_c13
+SFB-0051,cttan ganti gula ke gula aren dlm resep kue td kepake bgtt,positive,synthetic,material_content,typo_slang,pos_c13
+SFB-0052,Sore harinya adonan bolu pisang panggang di oven rumah berhasil mengembang merata cukup dengan mengikuti rasio pemanis alami pada lembar panduan.,positive,synthetic,material_content,implicit,pos_c13
+SFB-0053,Kajian nutrisi daun kelor serta cara mengolahnya tanpa merusak kandungan vitamin dan antioksidan penting disajikan secara rinci berdasarkan referensi ilmiah terbaru.,positive,synthetic,material_content,formal,pos_c14
+SFB-0054,"Penjelasan nutrisi kelor dan suhu seduhnya masuk akal, bukan cuma mitos kesehatan doang.",positive,synthetic,material_content,informal,pos_c14
+SFB-0055,bahasan gzi kelor n cara seduh oke bgt,positive,synthetic,material_content,typo_slang,pos_c14
+SFB-0056,Saya langsung mematikan kompor lebih cepat saat menyeduh daun kelor setelah melihat grafik penurunan kadar vitamin pada suhu didih.,positive,synthetic,material_content,implicit,pos_c14
+SFB-0057,Chef tamu menyampaikan teknik penyajian hidangan warisan dengan gaya komunikatif dan sabar.,positive,synthetic,speaker_collaborator,formal,pos_c15
+SFB-0058,Chef tamunya asyik banget diajak diskusi meja.,positive,synthetic,speaker_collaborator,informal,pos_c15
+SFB-0059,chef tamu ny ramah bgtt mau nyamperin tiap kmpok pas plating,positive,synthetic,speaker_collaborator,typo_slang,pos_c15
+SFB-0060,"Ketika emulsi saus di panci meja kami nyaris terpisah, beliau sigap melangkah mendekat dan mencontohkan gerakan pengadukan pelan searah jarum jam.",positive,synthetic,speaker_collaborator,implicit,pos_c15
+SFB-0061,Kehadiran petani mitra penghasil beras organik memberikan perspektif autentik tentang perjuangan menjaga kesuburan lahan pertanian dari kebun hingga ke meja makan.,positive,synthetic,speaker_collaborator,formal,pos_c16
+SFB-0062,Cerita langsung petani beras organiknya tulus banget.,positive,synthetic,speaker_collaborator,informal,pos_c16
+SFB-0063,dengerin crta ptani beras organik bkin terharu bgt,positive,synthetic,speaker_collaborator,typo_slang,pos_c16
+SFB-0064,Seluruh ruangan terdiam menyimak ketika Pak Darno menceritakan bagaimana hama tikus diatasi tanpa pestisida kimia.,positive,synthetic,speaker_collaborator,implicit,pos_c16
+SFB-0065,Peracik teh senior membimbing peserta mengenali profil aroma seduhan dengan penuh antusias.,positive,synthetic,speaker_collaborator,formal,pos_c17
+SFB-0066,Tea master-nya jago banget ngejelasin aroma melati.,positive,synthetic,speaker_collaborator,informal,pos_c17
+SFB-0067,pembimbing teh td piawai bgtt ajarin bedain wangi seduhan prtama n kedua,positive,synthetic,speaker_collaborator,typo_slang,pos_c17
+SFB-0068,"Cukup lewat mengendus uap cangkir ketiga tanpa mencicip, rekan semeja saya sudah mampu menebak suhu air seduhan yang digunakan sang pemandu.",positive,synthetic,speaker_collaborator,implicit,pos_c17
+SFB-0069,Moderator mengelola alur diskusi panel komunitas pangan secara adil sehingga peserta dari berbagai latar belakang memperoleh porsi bicara yang berimbang sepanjang acara.,positive,synthetic,speaker_collaborator,formal,pos_c18
+SFB-0070,MC acaranya pinter mencairkan suasana tanya jawab.,positive,synthetic,speaker_collaborator,informal,pos_c18
+SFB-0071,moderatorny pnter bgt atur ritme diskusi,positive,synthetic,speaker_collaborator,typo_slang,pos_c18
+SFB-0072,Bahkan peserta pemalu di baris belakang ikut mengangkat tangan berkat pancingan pertanyaan sang pemandu acara.,positive,synthetic,speaker_collaborator,implicit,pos_c18
+SFB-0073,Praktisi fermentasi menjawab seluruh pertanyaan teknis mengenai kontaminasi ragi dengan rinci dan lugas.,positive,synthetic,speaker_collaborator,formal,pos_c19
+SFB-0074,Narasumber fermentasinya jago jelasin ciri ragi sehat.,positive,synthetic,speaker_collaborator,informal,pos_c19
+SFB-0075,narsum fermentasiny enk bgt jlsin tnda ragi idup,positive,synthetic,speaker_collaborator,typo_slang,pos_c19
+SFB-0076,"Walau lampu studio mulai diredupkan sesudah sesi foto bersama, beliau tetap bertahan dua puluh menit memeriksa foto stoples fermentasi para peserta.",positive,synthetic,speaker_collaborator,implicit,pos_c19
+SFB-0077,"Kolaborasi bersama komunitas penggiat kopi lokal menambah kekayaan wawasan penyeduhan manual yang presisi, mulai dari kehalusan gilingan hingga kontrol aliran air panas.",positive,synthetic,speaker_collaborator,formal,pos_c20
+SFB-0078,Barista partnernya sabar banget ngajarin tuang V60 buat yang baru pertama pegang ketel.,positive,synthetic,speaker_collaborator,informal,pos_c20
+SFB-0079,barista kolaboratorny telaten bgtt bimbing tuang V60,positive,synthetic,speaker_collaborator,typo_slang,pos_c20
+SFB-0080,"Berkat koreksi posisi siku dari barista tamu, seduhan kopi Flores saya tidak lagi terasa getir di lidah.",positive,synthetic,speaker_collaborator,implicit,pos_c20
+SFB-0081,Tim koki mitra menunjukkan sikap profesional dan rapi selama mendemonstrasikan pengolahan ikan asap tradisional.,positive,synthetic,speaker_collaborator,formal,pos_c21
+SFB-0082,Koki mitranya rapi banget pas masak demo.,positive,synthetic,speaker_collaborator,informal,pos_c21
+SFB-0083,tim chef partner kerjany cekatan bgtt meja demo ttep bersih rapi,positive,synthetic,speaker_collaborator,typo_slang,pos_c21
+SFB-0084,"Setiap kali satu jenis rempah selesai ditumis, talenan kayu langsung diseka dan diganti asisten dapur sebelum bahan berikutnya disentuh pisau.",positive,synthetic,speaker_collaborator,implicit,pos_c21
+SFB-0085,Rangkaian kegiatan dimulai tepat pukul sembilan pagi dan berakhir akurat sesuai urutan jadwal yang telah dikirimkan kepada seluruh peserta melalui surel.,positive,synthetic,event_execution,formal,pos_c22
+SFB-0086,Acara mulai jam sembilan teng tanpa ngaret.,positive,synthetic,event_execution,informal,pos_c22
+SFB-0087,wktu mulai ontime bgt beres jg pas,positive,synthetic,event_execution,typo_slang,pos_c22
+SFB-0088,Kereta komuter pulang yang sudah saya pesan pukul dua siang sempat terkejar karena penutupan acara akurat.,positive,synthetic,event_execution,implicit,pos_c22
+SFB-0089,Pembagian paket bahan masakan di setiap meja kerja berlangsung tertib tanpa antrean panjang.,positive,synthetic,event_execution,formal,pos_c23
+SFB-0090,Panitia sigap bagikan kit bahan ke meja.,positive,synthetic,event_execution,informal,pos_c23
+SFB-0091,pnyerahan kit bahan masak rapi bgt tiap org dpt porsi lengkap tanpa rebutan,positive,synthetic,event_execution,typo_slang,pos_c23
+SFB-0092,"Begitu saya melangkah menuju bangku bernomor empat, timbangan digital beserta delapan mangkuk kecil berisi rempah sudah tersusun sesuai urutan resep.",positive,synthetic,event_execution,implicit,pos_c23
+SFB-0093,Kualitas tata suara dan mikrofon nirkabel terdengar jernih hingga ke barisan kursi paling belakang tanpa gangguan dengung meski peralatan dapur aktif.,positive,synthetic,event_execution,formal,pos_c24
+SFB-0094,Suara speaker jernih sampai kursi paling belakang.,positive,synthetic,event_execution,informal,pos_c24
+SFB-0095,audio mic n speakerny bening bgtt,positive,synthetic,event_execution,typo_slang,pos_c24
+SFB-0096,"Meskipun tiga kompor induksi di meja depan menyala bersamaan, penjelasan tahap demi tahap tetap terdengar bulat.",positive,synthetic,event_execution,implicit,pos_c24
+SFB-0097,Transisi antara sesi penyampaian materi teori dan praktek dapur berjalan mulus tanpa jeda kosong.,positive,synthetic,event_execution,formal,pos_c25
+SFB-0098,Perpindahan sesi teori ke praktek rapi banget.,positive,synthetic,event_execution,informal,pos_c25
+SFB-0099,transisi teori k praktek dapur mulus bgtt alat sdh stand by,positive,synthetic,event_execution,typo_slang,pos_c25
+SFB-0100,"Tepat ketika layar proyektor dimatikan panitia, minyak kelapa pada wajan di meja demonstrasi sudah hangat siap menerima irisan bawang putih.",positive,synthetic,event_execution,implicit,pos_c25
+SFB-0101,Kebersihan peralatan makan dan pergantian sendok uji rasa diterapkan secara disiplin oleh petugas di setiap stasiun cicip sepanjang sesi berlangsung.,positive,synthetic,event_execution,formal,pos_c26
+SFB-0102,Sendok tester di meja selalu diganti bersih.,positive,synthetic,event_execution,informal,pos_c26
+SFB-0103,sendok cicip slalu dganti baru jd aman,positive,synthetic,event_execution,typo_slang,pos_c26
+SFB-0104,Petugas di samping nampan keju artisan langsung mengambil wadah sendok bekas sebelum tangan saya meraih sampel kedua.,positive,synthetic,event_execution,implicit,pos_c26
+SFB-0105,Pencahayaan studio serta sudut kamera proyeksi ke layar utama memudahkan peserta melihat tekstur adonan.,positive,synthetic,event_execution,formal,pos_c27
+SFB-0106,Kamera proyektornya nyorot panci demo dengan jelas.,positive,synthetic,event_execution,informal,pos_c27
+SFB-0107,sorotan kamera k wajan jlas bgt kliatan tekstur adonanny,positive,synthetic,event_execution,typo_slang,pos_c27
+SFB-0108,Peserta yang duduk enam meter dari meja peraga pun masih bisa menghitung jumlah gelembung karamel yang pecah di layar gantung.,positive,synthetic,event_execution,implicit,pos_c27
+SFB-0109,Pengaturan jumlah peserta di setiap kelompok praktek cukup proporsional sehingga koordinasi alat dan pembagian tugas mengaduk adonan berjalan sangat efektif.,positive,synthetic,event_execution,formal,pos_c28
+SFB-0110,"Satu kelompok cuma berempat, jadi lega banget.",positive,synthetic,event_execution,informal,pos_c28
+SFB-0111,porsi org per grup pas bgtt cm br4 jd lluasa gantian aduk panci,positive,synthetic,event_execution,typo_slang,pos_c28
+SFB-0112,Tidak ada peserta yang terpaksa berdiri memotret dari kejauhan karena tiap meja cukup lapang untuk empat tangan.,positive,synthetic,event_execution,implicit,pos_c28
+SFB-0113,Ruang workshop di lantai dua Javara Store Kemang terasa sejuk dan memiliki pencahayaan alami yang nyaman.,positive,synthetic,venue_facilities,formal,pos_c29
+SFB-0114,Ruangan lantai duanya adem dan terang banget.,positive,synthetic,venue_facilities,informal,pos_c29
+SFB-0115,rungan lt 2 kmng adem terang bgt,positive,synthetic,venue_facilities,typo_slang,pos_c29
+SFB-0116,Pendingin ruangan mampu mengimbangi panas tiga kompor sekaligus sehingga baju peserta tetap kering sampai acara ditutup menjelang senja.,positive,synthetic,venue_facilities,implicit,pos_c29
+SFB-0117,Penataan meja kerja kayu panjang serta jarak antar kursi di ruang belajar memudahkan peserta bergerak membawa nampan tanpa khawatir bersenggolan.,positive,synthetic,venue_facilities,formal,pos_c30
+SFB-0118,Jarak antar kursinya lega dan gak sempit.,positive,synthetic,venue_facilities,informal,pos_c30
+SFB-0119,tata letak mja kayu n lorong jlan luas gmpang lwat bawa nampan,positive,synthetic,venue_facilities,typo_slang,pos_c30
+SFB-0120,Dua peserta yang membawa tas kamera besar masih bisa melintas di belakang kursi saya tanpa perlu menggeser bangku.,positive,synthetic,venue_facilities,implicit,pos_c30
+SFB-0121,Tersedia wastafel cuci tangan lengkap dengan sabun serta lap kering di sudut ruang praktek.,positive,synthetic,venue_facilities,formal,pos_c31
+SFB-0122,Wastafel langsung di dalam ruangan praktis banget.,positive,synthetic,venue_facilities,informal,pos_c31
+SFB-0123,ada wastafel d dlm ruang praktek n sabunny wangi praktis bgtt,positive,synthetic,venue_facilities,typo_slang,pos_c31
+SFB-0124,"Sesudah mencelupkan sepuluh jari ke dalam adonan gula semut lengket, cukup melangkah tiga meter saja untuk membilas tangan hingga bersih kesat.",positive,synthetic,venue_facilities,implicit,pos_c31
+SFB-0125,Lokasi mitra di kafe taman bernuansa terbuka menghadirkan suasana sejuk nan asri untuk menikmati rangkaian kegiatan edukatif di akhir pekan.,positive,synthetic,venue_facilities,formal,pos_c32
+SFB-0126,Tempat di taman kafe mitra sejuk banget!,positive,synthetic,venue_facilities,informal,pos_c32
+SFB-0127,venue kebun kafe asri bgtt seger anginny,positive,synthetic,venue_facilities,typo_slang,pos_c32
+SFB-0128,Suara gemericik kolam di samping pendopo menemani sesi minum teh sore tanpa suara bising lalu lintas.,positive,synthetic,venue_facilities,implicit,pos_c32
+SFB-0129,Ketersediaan ruang parkir kendaraan roda empat dan papan petunjuk di gerbang depan sangat membantu.,positive,synthetic,venue_facilities,formal,pos_c33
+SFB-0130,Parkiran di lokasi gampang dan aman banget.,positive,synthetic,venue_facilities,informal,pos_c33
+SFB-0131,parkirny luas plang ptunjuk k lantai atas jlas bgtt,positive,synthetic,venue_facilities,typo_slang,pos_c33
+SFB-0132,Mobil keluarga kami langsung mendapat ruang teduh di dekat pintu masuk dan petunjuk arah terbaca rapi sejak dari gerbang pagar.,positive,synthetic,venue_facilities,implicit,pos_c33
+SFB-0133,"Fasilitas toilet bersih, kering, dan terjaga kondisinya dari pagi hingga penghujung kegiatan sore meskipun jumlah hadirin cukup padat.",positive,synthetic,venue_facilities,formal,pos_c34
+SFB-0134,Toiletnya bersih banget sampai sore.,positive,synthetic,venue_facilities,informal,pos_c34
+SFB-0135,toilet d lokasi brsih kering tisu jg msh penuh smpe acr slesai,positive,synthetic,venue_facilities,typo_slang,pos_c34
+SFB-0136,"Ketika saya singgah sebelum acara ditutup pukul lima sore, lantai kamar mandi tetap kering dan tempat sampahnya kosong.",positive,synthetic,venue_facilities,implicit,pos_c34
+SFB-0137,Area pajang produk artisan yang menyatu dengan lobi memberi kemudahan untuk melihat sampel bahan baku secara dekat.,positive,synthetic,venue_facilities,formal,pos_c35
+SFB-0138,Etalase rempah dekat ruang kelas estetik banget!,positive,synthetic,venue_facilities,informal,pos_c35
+SFB-0139,display bhan pangan rapi bgt estetik buat foto2,positive,synthetic,venue_facilities,typo_slang,pos_c35
+SFB-0140,"Puluhan botol kaca berisi biji sorgum, wijen hitam, dan bunga telang kering tertata sejajar pandangan mata tepat di sepanjang dinding lobi masuk.",positive,synthetic,venue_facilities,implicit,pos_c35
+SFB-0141,"Proses pengisian formulir pendaftaran daring di situs resmi berlangsung sangat cepat, ringkas, dan tidak memunculkan kendala teknis apa pun pada peramban.",positive,synthetic,registration_attendance,formal,pos_c36
+SFB-0142,Daftar lewat webnya gak sampe dua menit!,positive,synthetic,registration_attendance,informal,pos_c36
+SFB-0143,pndftran online d web lsg jdi gmpg bgt gak muter2 isi formny,positive,synthetic,registration_attendance,typo_slang,pos_c36
+SFB-0144,"Sambil menunggu kopi pagi diseduh, tiket konfirmasi sudah mendarat di kotak masuk surel saya.",positive,synthetic,registration_attendance,implicit,pos_c36
+SFB-0145,Pesan pengingat otomatis melalui bot Telegram satu hari sebelum acara sangat membantu jadwal pribadi saya.,positive,synthetic,registration_attendance,formal,pos_c37
+SFB-0146,Pengingat H-1 Telegramnya berguna banget buat jadwal.,positive,synthetic,registration_attendance,informal,pos_c37
+SFB-0147,notif reminder h-1 d telegram ngebantu bgtt,positive,synthetic,registration_attendance,typo_slang,pos_c37
+SFB-0148,Beruntung notifikasi Telegram berdering pada Jumat malam lengkap dengan jam kedatangan karena sebelumnya saya nyaris mengira kelas berlangsung siang hari.,positive,synthetic,registration_attendance,implicit,pos_c37
+SFB-0149,Verifikasi kehadiran di meja registrasi berlangsung efisien dengan memindai kode konfirmasi digital sehingga tidak terjadi penumpukan tamu di lobi depan.,positive,synthetic,registration_attendance,formal,pos_c38
+SFB-0150,Check-in di meja depan cepat banget!,positive,synthetic,registration_attendance,informal,pos_c38
+SFB-0151,check-in dpn cpet bgt tgl tnjuk kode lgsg msk ruangn,positive,synthetic,registration_attendance,typo_slang,pos_c38
+SFB-0152,Antrean di meja depan habis terlayani bahkan lima menit sebelum sesi pembukaan dimulai.,positive,synthetic,registration_attendance,implicit,pos_c38
+SFB-0153,Informasi batas kuota peserta pada halaman event diperbarui secara akurat sehingga mencegah pendaftaran ganda.,positive,synthetic,registration_attendance,formal,pos_c39
+SFB-0154,Sisa kursi di web terpantau real-time terus.,positive,synthetic,registration_attendance,informal,pos_c39
+SFB-0155,info kuota tersisa akurt bgt gak bkin php pas klik daftar,positive,synthetic,registration_attendance,typo_slang,pos_c39
+SFB-0156,"Saat dua kursi terakhir tampak di layar dan saya menyelesaikan isian kontak, angka penanda di halaman situs langsung berubah menjadi penuh.",positive,synthetic,registration_attendance,implicit,pos_c39
+SFB-0157,Tim admin menanggapi permintaan penjadwalan ulang tiket ke sesi pekan berikutnya secara sangat responsif sehingga rencana keikutsertaan tetap dapat berjalan.,positive,synthetic,registration_attendance,formal,pos_c40
+SFB-0158,Adminnya sigap bantu pindah jadwal tiketku.,positive,synthetic,registration_attendance,informal,pos_c40
+SFB-0159,minta reschedule tkt lsg dproses cpet sm admin,positive,synthetic,registration_attendance,typo_slang,pos_c40
+SFB-0160,"Dua puluh lima menit sesudah pesan permohonan terkirim, nama saya sudah tercatat rapi pada daftar hadir kelas Sabtu pekan berikutnya.",positive,synthetic,registration_attendance,implicit,pos_c40
+SFB-0161,Tautan lokasi peta pada surel konfirmasi mengarahkan pengemudi tepat ke pintu masuk lokasi acara.,positive,synthetic,registration_attendance,formal,pos_c41
+SFB-0162,Titik maps di tiket konfirmasi akurat banget.,positive,synthetic,registration_attendance,informal,pos_c41
+SFB-0163,pin google maps dr pesan konfirm akurt bgtt lsg berenti dpn pintu,positive,synthetic,registration_attendance,typo_slang,pos_c41
+SFB-0164,Pengemudi taksi daring kami langsung menurunkan penumpang persis di depan kanopi pintu kaca toko tanpa satu kali pun menelepon bertanya patokan.,positive,synthetic,registration_attendance,implicit,pos_c41
+SFB-0165,Daftar perlengkapan pribadi yang perlu dibawa dijelaskan secara rinci pada lembar tiket konfirmasi elektronik beberapa hari sebelum tanggal pelaksanaan acara.,positive,synthetic,registration_attendance,formal,pos_c42
+SFB-0166,Info bawa wadah sendiri di tiket jelas banget.,positive,synthetic,registration_attendance,informal,pos_c42
+SFB-0167,catatan bawa wadah sndri d tkt konfirmasi jls bgt jd gak klupaan,positive,synthetic,registration_attendance,typo_slang,pos_c42
+SFB-0168,"Karena imbauan membawa kotak makan tercantum di bawah kode registrasi, kue hasil kelas bisa dibawa utuh tanpa plastik.",positive,synthetic,registration_attendance,implicit,pos_c42
+SFB-0169,Keseluruhan penyelenggaraan kelas akhir pekan ini memberikan pengalaman edukatif yang sangat memuaskan.,positive,synthetic,overall_experience,formal,pos_c43
+SFB-0170,"Acaranya berkesan banget, weekend pagi jadi produktif!",positive,synthetic,overall_experience,informal,pos_c43
+SFB-0171,overall acra weekend kmren top bgt dpt ilmu trus dpt tmn bru,positive,synthetic,overall_experience,typo_slang,pos_c43
+SFB-0172,"Setibanya di rumah siang tadi, saya langsung meneruskan tautan jadwal kelas bulan depan ke grup keluarga besar untuk mengajak mereka mendaftar.",positive,synthetic,overall_experience,implicit,pos_c43
+SFB-0173,Integrasi antara sesi praktek memasak di dapur dan etalase belanja bahan pangan lokal terasa harmonis tanpa kesan memaksa pengunjung untuk berbelanja.,positive,synthetic,overall_experience,formal,pos_c44
+SFB-0174,Abis belajar masak bebas belanja tanpa dipaksa.,positive,synthetic,overall_experience,informal,pos_c44
+SFB-0175,konsep bljr smbil blnja panganny enak gak ada kesan maksa jualan,positive,synthetic,overall_experience,typo_slang,pos_c44
+SFB-0176,Staf di kasir bawah hanya tersenyum membantu membungkus dua pak tepung mocaf tanpa menjejalkan promo lain.,positive,synthetic,overall_experience,implicit,pos_c44
+SFB-0177,Keramahan seluruh tim di lapangan menciptakan suasana hangat bagi peserta yang baru pertama kali hadir.,positive,synthetic,overall_experience,formal,pos_c45
+SFB-0178,Semua panitia ramah banget ke tamu baru.,positive,synthetic,overall_experience,informal,pos_c45
+SFB-0179,team javara ramah2 pol dateng sndiri jg gak canggung,positive,synthetic,overall_experience,typo_slang,pos_c45
+SFB-0180,"Baru satu langkah melewati pintu kaca lobi utama, seorang staf segera menyapa akrab sambil menyodorkan segelas kecil air infus daun pandan hangat.",positive,synthetic,overall_experience,implicit,pos_c45
+SFB-0181,Nilai pengetahuan dan keterampilan kuliner yang dibawa pulang terasa sepadan dengan waktu akhir pekan yang diluangkan untuk mengikuti kegiatan sejak pagi.,positive,synthetic,overall_experience,formal,pos_c46
+SFB-0182,Worth it banget ikut acara ini seharian.,positive,synthetic,overall_experience,informal,pos_c46
+SFB-0183,sepadan bgt sm wktu libur yg dpake dpt resep n bhan praktek lgsg,positive,synthetic,overall_experience,typo_slang,pos_c46
+SFB-0184,Meja makan Minggu pagi keluarga kami kini menyajikan sarapan granola bumbu rempah hasil catatan kemarin.,positive,synthetic,overall_experience,implicit,pos_c46
+SFB-0185,Pelaksanaan kegiatan promosi budaya pangan Nusantara dikemas elegan dan menghormati tradisi lokal.,positive,synthetic,overall_experience,formal,pos_c47
+SFB-0186,Cara kenalin pangan lokalnya elegan banget!,positive,synthetic,overall_experience,informal,pos_c47
+SFB-0187,cara kemas budaya pangan lokalny kece bgtt jd bangga sm rempah kita,positive,synthetic,overall_experience,typo_slang,pos_c47
+SFB-0188,Mengetahui kisah panjang petani garam pesisir Bali membuat saya menjadi jauh lebih berhati-hati menakar setiap jumput bumbu di meja makan rumah.,positive,synthetic,overall_experience,implicit,pos_c47
+SFB-0189,Peserta merasa terdorong untuk kembali menghadiri rangkaian kegiatan tematik bulanan Javara karena kualitas penyelenggaraan yang konsisten sejak awal hingga penutupan.,positive,synthetic,overall_experience,formal,pos_c48
+SFB-0190,Pasti balik lagi buat kelas bulan depan!,positive,synthetic,overall_experience,informal,pos_c48
+SFB-0191,fix bkal ikut lg kl ad seri kelas selanjutny bulan dpn,positive,synthetic,overall_experience,typo_slang,pos_c48
+SFB-0192,"Belum juga beranjak dari halaman parkir Kemang, saya sudah menekan tombol notifikasi untuk agenda edisi Mei.",positive,synthetic,overall_experience,implicit,pos_c48
+SFB-0193,Keseimbangan antara teori sejarah pangan dan sesi mencicip produk menciptakan pengalaman belajar yang utuh.,positive,synthetic,overall_experience,formal,pos_c49
+SFB-0194,Kombinasi cerita sejarah sama icip-icipnya pas banget.,positive,synthetic,overall_experience,informal,pos_c49
+SFB-0195,perpaduan cerita sejarah sm tasting produkny pas bgtt anti ngantuk,positive,synthetic,overall_experience,typo_slang,pos_c49
+SFB-0196,Dua jam mendengarkan kisah sorgum Nusantara diselingi camilan renyah panggang membuat perhatian saya bertahan utuh tanpa sedikit pun rasa kantuk.,positive,synthetic,overall_experience,implicit,pos_c49
+SFB-0197,Kegiatan ini sangat layak direkomendasikan kepada rekan kerja maupun komunitas keluarga yang tertarik mendalami gaya hidup pangan lokal berkelanjutan.,positive,synthetic,overall_experience,formal,pos_c50
+SFB-0198,Bakal saya rekomendasiin ke teman kantor deh.,positive,synthetic,overall_experience,informal,pos_c50
+SFB-0199,recommended pol buat tmn2 yg demen eksplor bahan mknan nusantara,positive,synthetic,overall_experience,typo_slang,pos_c50
+SFB-0200,Tautan pendaftaran agenda berikutnya langsung saya bagikan ke komunitas ibu-ibu komplek begitu acara berakhir.,positive,synthetic,overall_experience,implicit,pos_c50
+SFB-0201,Sesi lokakarya terasa terlalu berpusat pada paparan satu arah dengan porsi praktek yang sangat minim.,negative,synthetic,event_experience,formal,neg_c01
+SFB-0202,"Kebanyakan dengerin presentasi doang, dikit banget prakteknya.",negative,synthetic,event_experience,informal,neg_c01
+SFB-0203,wshopny byk teori cramah praktek cm bntr,negative,synthetic,event_experience,typo_slang,neg_c01
+SFB-0204,Celemek yang dibagikan di pintu masuk akhirnya tetap terlipat rapi dalam tas karena hanya dua perwakilan peserta yang dipanggil ke meja depan.,negative,synthetic,event_experience,implicit,neg_c01
+SFB-0205,Interaksi tanya jawab antara peserta dan pemateri utama terputus terlampau cepat akibat manajemen durasi yang belum memadai pada sesi pembuka.,negative,synthetic,event_experience,formal,neg_c02
+SFB-0206,Sesi tanya jawabnya terlalu cepat disetop panitia.,negative,synthetic,event_experience,informal,neg_c02
+SFB-0207,tnya jwbny cpet bgt udh dstop pdhl byk yg blm ngeh sm langkah akhir,negative,synthetic,event_experience,typo_slang,neg_c02
+SFB-0208,Lima tangan masih terangkat di baris tengah ketika moderator mengucapkan kalimat penutup acara.,negative,synthetic,event_experience,implicit,neg_c02
+SFB-0209,Aktivitas mencicip pangan terasa kurang bervariasi karena sebagian besar sampel memiliki rasa yang serupa.,negative,synthetic,event_experience,formal,neg_c03
+SFB-0210,Menu cicipannya monoton dan mirip semua rasanya.,negative,synthetic,event_experience,informal,neg_c03
+SFB-0211,sampel tastingny krg variasi mirip smua rsanya,negative,synthetic,event_experience,typo_slang,neg_c03
+SFB-0212,"Sesudah menelan sampel minuman ketiga, lidah kami tidak lagi sanggup membedakan keasaman antarvarian karena seluruh gelas berasa manis pekat.",negative,synthetic,event_experience,implicit,neg_c03
+SFB-0213,Suasana diskusi kelompok berjalan pasif tanpa adanya panduan topik terstruktur ataupun pertanyaan pemantik dari fasilitator di masing-masing meja peserta.,negative,synthetic,event_experience,formal,neg_c04
+SFB-0214,Diskusi kelompoknya sepi tanpa arahan topik jelas.,negative,synthetic,event_experience,informal,neg_c04
+SFB-0215,diskusi klompokny garing bgtt gak ada pndamping yg arahin obrolan,negative,synthetic,event_experience,typo_slang,neg_c04
+SFB-0216,Dua puluh menit waktu diskusi di meja kami habis dipakai menebak instruksi apa yang sebenarnya harus dikerjakan.,negative,synthetic,event_experience,implicit,neg_c04
+SFB-0217,Keterbatasan peralatan di meja kerja memaksa sebagian peserta hanya berdiri menyaksikan anggota lain bekerja.,negative,synthetic,event_experience,formal,neg_c05
+SFB-0218,"Alat di meja kurang, banyak yang nganggur.",negative,synthetic,event_experience,informal,neg_c05
+SFB-0219,alat praktek per meja krg bgt jdinya banyakan nganggur cm liatin tmn,negative,synthetic,event_experience,typo_slang,neg_c05
+SFB-0220,"Dari total empat puluh lima menit jadwal meracik bumbu basah, empat peserta di kelompok kami hanya sempat menyentuh cobek batu selama lima menit saja.",negative,synthetic,event_experience,implicit,neg_c05
+SFB-0221,Penekanan promosi penjualan produk ritel mendominasi setengah bagian akhir acara sehingga mengaburkan tujuan utama pembelajaran yang sebelumnya dijanjikan.,negative,synthetic,event_experience,formal,neg_c06
+SFB-0222,Setengah acara akhir malah kayak jualan terus.,negative,synthetic,event_experience,informal,neg_c06
+SFB-0223,stengah acr akhir jd promo jualan trus,negative,synthetic,event_experience,typo_slang,neg_c06
+SFB-0224,Presentasi terakhir lebih banyak membahas diskon kemasan bundel dibandingkan teknik pengeringan rempah yang dijanjikan.,negative,synthetic,event_experience,implicit,neg_c06
+SFB-0225,Pengalaman kelas hibrida kurang optimal karena peserta di lokasi terabaikan saat pembawa acara fokus ke kamera.,negative,synthetic,event_experience,formal,neg_c07
+SFB-0226,Peserta yang datang offline dicuekin sama host.,negative,synthetic,event_experience,informal,neg_c07
+SFB-0227,peserta offline d lokasi krg dprhatiin krn host fkus bca chat zoom,negative,synthetic,event_experience,typo_slang,neg_c07
+SFB-0228,Tiga pertanyaan lisan dari baris depan panggung berulang kali terlewat sementara pemandu acara terus membacakan komentar daring dari layar monitor.,negative,synthetic,event_experience,implicit,neg_c07
+SFB-0229,Materi yang disampaikan terlampau dangkal dan belum menyentuh teknik pemecahan masalah ketika adonan fermentasi gagal mengembang pada suhu ruang normal.,negative,synthetic,material_content,formal,neg_c08
+SFB-0230,"Materinya dangkal banget, gak bahas solusi gagal.",negative,synthetic,material_content,informal,neg_c08
+SFB-0231,mtriny msh dngkal bgt g ada bhsn troubleshooting,negative,synthetic,material_content,typo_slang,neg_c08
+SFB-0232,Seluruh poin di slide tadi sudah pernah saya baca di unggahan blog singkat tanpa penjelasan rasio bakteri dan ragi.,negative,synthetic,material_content,implicit,neg_c08
+SFB-0233,Salinan resep digital maupun cetak tidak dibagikan sehingga peserta kesulitan mencatat takaran gramasi secara akurat.,negative,synthetic,material_content,formal,neg_c09
+SFB-0234,Gak dikasih lembar resep sama sekali nih.,negative,synthetic,material_content,informal,neg_c09
+SFB-0235,gak ada modul ato pdf resep jd ktinggalan catet tkrn gram bhan,negative,synthetic,material_content,typo_slang,neg_c09
+SFB-0236,"Ketika tiba kembali di dapur rumah untuk mengulang saus kacang mete tadi sore, catatan buru-buru saya ternyata kehilangan dua takaran cairan cuka.",negative,synthetic,material_content,implicit,neg_c09
+SFB-0237,Tampilan ukuran huruf pada salindia presentasi terlalu kecil dengan kontras warna buram sehingga sangat menyulitkan pembacaan dari bangku bagian tengah.,negative,synthetic,material_content,formal,neg_c10
+SFB-0238,Tulisan slide proyektor kekecilan dan burem banget.,negative,synthetic,material_content,informal,neg_c10
+SFB-0239,font slide kcil pol wrnany jg pudar,negative,synthetic,material_content,typo_slang,neg_c10
+SFB-0240,Separuh ruangan terpaksa mengarahkan zoom kamera ponsel ke layar putih hanya untuk membaca angka suhu pemanggangan.,negative,synthetic,material_content,implicit,neg_c10
+SFB-0241,Isi materi kurang selaras dengan deskripsi tingkat lanjutan yang dicantumkan pada laman publikasi kegiatan.,negative,synthetic,material_content,formal,neg_c11
+SFB-0242,Katanya kelas lanjutan tapi isinya dasar banget.,negative,synthetic,material_content,informal,neg_c11
+SFB-0243,deskripsi bilng kls lnjutan tp isiny msh pngenalan dsr yg umum bgt,negative,synthetic,material_content,typo_slang,neg_c11
+SFB-0244,Empat puluh menit pertama habis dipakai mengulang definisi dasar protein gluten padahal mayoritas peserta yang datang hari ini sudah rutin berjualan roti.,negative,synthetic,material_content,implicit,neg_c11
+SFB-0245,Terdapat ketidaksesuaian angka takaran air antara tampilan proyektor di depan dan ucapan lisan pemateri selama sesi praktek berlangsung.,negative,synthetic,material_content,formal,neg_c12
+SFB-0246,Takaran di slide beda sama omongan pemateri.,negative,synthetic,material_content,informal,neg_c12
+SFB-0247,tkrn air d layar sm yg dsebut narsum beda bkin bngung nmbng,negative,synthetic,material_content,typo_slang,neg_c12
+SFB-0248,Meja sebelah memakai 200 mililiter air mengikuti proyektor sedangkan kami memakai 150 mililiter mengikuti suara mikrofon.,negative,synthetic,material_content,implicit,neg_c12
+SFB-0249,Bahan substitusi yang disarankan dalam modul sulit dijangkau masyarakat umum di luar kota besar.,negative,synthetic,material_content,formal,neg_c13
+SFB-0250,Bahannya mahal dan susah dicari di pasar.,negative,synthetic,material_content,informal,neg_c13
+SFB-0251,bhan d modul trlalu ribet n mhal susah dcri,negative,synthetic,material_content,typo_slang,neg_c13
+SFB-0252,Daftar belanja resep kedua mencantumkan ekstrak vanili impor berikut termometer inframerah yang belum tentu tersedia pada toko bahan kue di kota kami.,negative,synthetic,material_content,implicit,neg_c13
+SFB-0253,Urutan penyajian materi terasa meloncat-loncat tanpa jembatan logika yang rapi antara tahap persiapan bahan mentah hingga teknik penyimpanan produk akhir.,negative,synthetic,material_content,formal,neg_c14
+SFB-0254,Alur penjelasan materinya meloncat-loncat gak urut.,negative,synthetic,material_content,informal,neg_c14
+SFB-0255,alur pnjlasan ny loncat2 krg runtut jd bngung nyambungin stepny,negative,synthetic,material_content,typo_slang,neg_c14
+SFB-0256,Di menit kesepuluh peserta sudah diminta menghitung umur simpan padahal bahan bakunya belum selesai dicuci.,negative,synthetic,material_content,implicit,neg_c14
+SFB-0257,Pemateri berbicara terlalu cepat dengan banyak istilah teknis tanpa memberikan penjelasan dalam bahasa populer.,negative,synthetic,speaker_collaborator,formal,neg_c15
+SFB-0258,Pembicara ngomongnya kecepetan dan susah ditangkap.,negative,synthetic,speaker_collaborator,informal,neg_c15
+SFB-0259,narsum ngmngny kceptan n byk bhs teknis,negative,synthetic,speaker_collaborator,typo_slang,neg_c15
+SFB-0260,Ujung pena saya terhenti total sejak menit kelima belas akibat lima istilah biokimia disebutkan dalam satu tarikan napas tanpa penjelasan ulang.,negative,synthetic,speaker_collaborator,implicit,neg_c15
+SFB-0261,Chef tamu tampak kurang siap mendemonstrasikan resep karena beberapa kali menghentikan urutan kerja demi menanyakan letak bumbu ke asisten dapur.,negative,synthetic,speaker_collaborator,formal,neg_c16
+SFB-0262,Chef tamunya kelihatan kurang siap di meja.,negative,synthetic,speaker_collaborator,informal,neg_c16
+SFB-0263,kolaboratorny ky blm siap bbrp kali kliru ambil takaran bhan sndiri,negative,synthetic,speaker_collaborator,typo_slang,neg_c16
+SFB-0264,Pada menit kedua puluh panci harus diangkat ulang karena garam halus baru ditemukan asisten di kardus belakang.,negative,synthetic,speaker_collaborator,implicit,neg_c16
+SFB-0265,Tanggapan pemateri atas pertanyaan kritis peserta mengenai efek samping alergi terasa kurang empatik.,negative,synthetic,speaker_collaborator,formal,neg_c17
+SFB-0266,Jawaban pemateri soal alergi bahan agak ketus.,negative,synthetic,speaker_collaborator,informal,neg_c17
+SFB-0267,jwban pmateri ps dtya alergi bhan judes,negative,synthetic,speaker_collaborator,typo_slang,neg_c17
+SFB-0268,Pengunjung yang menanyakan alternatif bebas kacang mete hanya dijawab singkat agar tidak usah ikut mencicip menu tersebut sama sekali.,negative,synthetic,speaker_collaborator,implicit,neg_c17
+SFB-0269,Pembawa acara mendominasi percakapan dengan candaan pribadi yang berulang kali memotong durasi berharga milik narasumber utama di panggung.,negative,synthetic,speaker_collaborator,formal,neg_c18
+SFB-0270,MC-nya kebanyakan bercanda sampai potong waktu pembicara.,negative,synthetic,speaker_collaborator,informal,neg_c18
+SFB-0271,host ny kbykn becanda gk nyambung wktu inti narasumber jd kpotong,negative,synthetic,speaker_collaborator,typo_slang,neg_c18
+SFB-0272,Separuh sesi perkenalan dihabiskan untuk cerita liburan pembawa acara sementara sesi tanya jawab tinggal tujuh menit.,negative,synthetic,speaker_collaborator,implicit,neg_c18
+SFB-0273,Kolaborator lebih banyak berfokus pada pengalamannya di luar negeri ketimbang konteks pangan lokal Javara.,negative,synthetic,speaker_collaborator,formal,neg_c19
+SFB-0274,Terlalu banyak cerita restoran luar negeri melulu.,negative,synthetic,speaker_collaborator,informal,neg_c19
+SFB-0275,narsum lbih byk crta eropa drpd lokal,negative,synthetic,speaker_collaborator,typo_slang,neg_c19
+SFB-0276,"Selama empat puluh menit paparan di depan peserta, seluruh contoh memasak selalu memakai mentega impor kendati botol minyak kelapa murni berdiri tepat di sampingnya.",negative,synthetic,speaker_collaborator,implicit,neg_c19
+SFB-0277,Koordinasi antara pemateri utama di depan dan petugas pendamping meja tidak sinkron ketika memberi instruksi penambahan air ke dalam mangkuk adonan.,negative,synthetic,speaker_collaborator,formal,neg_c20
+SFB-0278,Instruksi asisten meja beda sama chef depan.,negative,synthetic,speaker_collaborator,informal,neg_c20
+SFB-0279,instruksi chef dpn sm pendamping meja beda2 bkin adonan jd lembek,negative,synthetic,speaker_collaborator,typo_slang,neg_c20
+SFB-0280,Dua loyang roti di meja kami berakhir terlalu basah setelah mengikuti instruksi tambahan air dari dua petugas berbeda.,negative,synthetic,speaker_collaborator,implicit,neg_c20
+SFB-0281,Kehadiran pembicara utama digantikan secara mendadak tanpa pemberitahuan terlebih dahulu kepada peserta.,negative,synthetic,speaker_collaborator,formal,neg_c21
+SFB-0282,Pembicara di poster diganti mendadak tanpa info.,negative,synthetic,speaker_collaborator,informal,neg_c21
+SFB-0283,narsum utama d ganti dadakan tnp notif,negative,synthetic,speaker_collaborator,typo_slang,neg_c21
+SFB-0284,Saya baru menyadari tokoh pakar rempah yang fotonya terpasang besar pada poster promosi berhalangan hadir tepat ketika pembawa acara membacakan susunan acara.,negative,synthetic,speaker_collaborator,implicit,neg_c21
+SFB-0285,Kegiatan dimulai terlambat lebih dari empat puluh menit melewati jadwal resmi tanpa penjelasan atau permohonan maaf dari panitia di lokasi.,negative,synthetic,event_execution,formal,neg_c22
+SFB-0286,Acaranya ngaret parah sampai empat puluh menit!,negative,synthetic,event_execution,informal,neg_c22
+SFB-0287,mulainy molor 40 mnit gk ad kabar,negative,synthetic,event_execution,typo_slang,neg_c22
+SFB-0288,"Sudah datang pukul setengah sembilan pagi, tetapi pintu ruang lokakarya baru dibuka lewat pukul sembilan lewat tiga puluh lima.",negative,synthetic,event_execution,implicit,neg_c22
+SFB-0289,Sistem pengeras suara mengalami gangguan dengung dan mati mendadak berulang kali sepanjang paparan berlangsung.,negative,synthetic,event_execution,formal,neg_c23
+SFB-0290,"Mic-nya putus-nyambung terus, bikin capek dengernya.",negative,synthetic,event_execution,informal,neg_c23
+SFB-0291,mic ny mati idup trus dr awal smpe tgh acr bkin pusing nyimakny,negative,synthetic,event_execution,typo_slang,neg_c23
+SFB-0292,"Setiap kali pemateri menoleh menghadap papan tulis putih, suara penjelasannya lenyap seketika lalu disusul bunyi mendesis tajam dari pengeras suara sebelah kanan.",negative,synthetic,event_execution,implicit,neg_c23
+SFB-0293,Persediaan bahan demo dan mesin penghalus tidak disiapkan sebelum pintu dibuka sehingga membuang banyak waktu peserta saat acara sudah dimulai.,negative,synthetic,event_execution,formal,neg_c24
+SFB-0294,Panitia baru nyari blender pas acara mulai.,negative,synthetic,event_execution,informal,neg_c24
+SFB-0295,panitia klabakan nyari blender n colokan,negative,synthetic,event_execution,typo_slang,neg_c24
+SFB-0296,Peserta sempat menatap layar mati selama dua belas menit menunggu petugas mencari kabel ekstensi ke lantai bawah.,negative,synthetic,event_execution,implicit,neg_c24
+SFB-0297,Porsi produk cicipan habis sebelum barisan kursi belakang mendapat bagian pada sesi istirahat siang.,negative,synthetic,event_execution,formal,neg_c25
+SFB-0298,Barisan belakang gak kebagian sampel kue cicipan.,negative,synthetic,event_execution,informal,neg_c25
+SFB-0299,jatah cicipan udh ludes dpn sblum giliran baris blkg kebagian,negative,synthetic,event_execution,typo_slang,neg_c25
+SFB-0300,"Ketika nampan sampel penganan akhirnya digeser menuju barisan kursi keempat, isinya tinggal menyisakan remahan biskuit beserta tiga gelas kertas yang sudah kosong.",negative,synthetic,event_execution,implicit,neg_c25
+SFB-0301,Pembagian waktu di penghujung acara terkesan terlalu terburu-buru sehingga sesi menghias hasil karya terpaksa dipangkas habis oleh pembawa acara.,negative,synthetic,event_execution,formal,neg_c26
+SFB-0302,"Sesi penutup dikejar waktu banget, prakteknya kepotong.",negative,synthetic,event_execution,informal,neg_c26
+SFB-0303,akhir acra d kejar wktu jd dskip,negative,synthetic,event_execution,typo_slang,neg_c26
+SFB-0304,"Baru saja panci rebusan mendidih di atas meja, petugas sudah meminta seluruh alat dikembalikan ke boks cucian.",negative,synthetic,event_execution,implicit,neg_c26
+SFB-0305,Petugas pengarah acara tampak kurang sigap menangani kemacetan antrean di meja pembagian suvenir.,negative,synthetic,event_execution,formal,neg_c27
+SFB-0306,Antrean suvenir macet nutupin akses pintu keluar.,negative,synthetic,event_execution,informal,neg_c27
+SFB-0307,antrian goodie bag macet d pntu keluar gk ad staff yg ngratain,negative,synthetic,event_execution,typo_slang,neg_c27
+SFB-0308,"Selama lima belas menit usai penutupan, dua puluh tamu tertahan di anak tangga teratas karena meja pembagian suvenir menutup penuh akses jalan turun.",negative,synthetic,event_execution,implicit,neg_c27
+SFB-0309,Peralatan dapur yang diletakkan di area kerja peserta masih dalam kondisi basah dan menyisakan bekas lengket ketika diterima sebelum praktek dimulai.,negative,synthetic,event_execution,formal,neg_c28
+SFB-0310,Mangkuk di meja kerjaku masih basah kotor.,negative,synthetic,event_execution,informal,neg_c28
+SFB-0311,alat masak d meja msh basah n lengket,negative,synthetic,event_execution,typo_slang,neg_c28
+SFB-0312,"Sebelum menimbang tepung, saya menghabiskan tiga lembar tisu pribadi untuk mengeringkan bagian dalam gelas ukur.",negative,synthetic,event_execution,implicit,neg_c28
+SFB-0313,Ruang kegiatan terasa pengap dan panas akibat pendingin udara tidak berfungsi optimal menampung seluruh hadirin.,negative,synthetic,venue_facilities,formal,neg_c29
+SFB-0314,"Ruangannya gerah banget, AC-nya gak dingin blas.",negative,synthetic,venue_facilities,informal,neg_c29
+SFB-0315,ac ruangn gak dingin blas pengap pol pas peserta udh rme,negative,synthetic,venue_facilities,typo_slang,neg_c29
+SFB-0316,"Baru tiga puluh menit sesi dimulai, lima peserta yang duduk di pojok kanan terus mengipasi wajah menggunakan lembar agenda acara.",negative,synthetic,venue_facilities,implicit,neg_c29
+SFB-0317,Kapasitas tempat duduk tidak mencukupi jumlah pendaftar yang hadir sehingga memaksa sejumlah tamu berdiri sepanjang dua jam paparan materi.,negative,synthetic,venue_facilities,formal,neg_c30
+SFB-0318,"Kursinya kurang, telat dikit langsung berdiri terus.",negative,synthetic,venue_facilities,informal,neg_c30
+SFB-0319,kursiny krg bgt bbrp org trpksa brdiri,negative,synthetic,venue_facilities,typo_slang,neg_c30
+SFB-0320,"Sepanjang dua jam pemaparan materi, empat peserta di sisi jendela menyandar ke dinding karena tidak tersedia bangku tambahan.",negative,synthetic,venue_facilities,implicit,neg_c30
+SFB-0321,Akses lahan parkir pada lokasi acara mitra sangat sempit dan menyulitkan kendaraan keluar masuk.,negative,synthetic,venue_facilities,formal,neg_c31
+SFB-0322,Parkiran di lokasi mitra sempit dan susah.,negative,synthetic,venue_facilities,informal,neg_c31
+SFB-0323,parkir d lokasi mitra susahnya mnta ampun hrus parkir d gang luar,negative,synthetic,venue_facilities,typo_slang,neg_c31
+SFB-0324,Saya menghabiskan waktu dua puluh lima menit berputar mencari celah di jalan sempit perumahan sebelum berhenti tiga ratus meter dari pagar.,negative,synthetic,venue_facilities,implicit,neg_c31
+SFB-0325,Kebisingan suara musik keras dari area kafe di lantai bawah terus menembus sekat ruangan kelas dan mengganggu konsentrasi peserta sepanjang acara.,negative,synthetic,venue_facilities,formal,neg_c32
+SFB-0326,Suara musik dari kafe sebelah berisik banget.,negative,synthetic,venue_facilities,informal,neg_c32
+SFB-0327,bising musik dr lantai bwh knceng bgtt,negative,synthetic,venue_facilities,typo_slang,neg_c32
+SFB-0328,Dentuman bas lagu kafe dari ruangan seberang jauh lebih terdengar di baris belakang dibanding suara narasumber.,negative,synthetic,venue_facilities,implicit,neg_c32
+SFB-0329,Aroma asap dapur dan bau pengap tanpa penyedot udara membuat mata perih saat sesi menumis bersama.,negative,synthetic,venue_facilities,formal,neg_c33
+SFB-0330,Asap masakannya ngumpul bikin mata perih batuk.,negative,synthetic,venue_facilities,informal,neg_c33
+SFB-0331,asap tumisan ngumpul gk ad ventilasi bkin pusing n mata perih,negative,synthetic,venue_facilities,typo_slang,neg_c33
+SFB-0332,Pintu tangga darurat akhirnya terpaksa diganjal tempat sampah agar kepulan asap cabai sangrai dari lima kompor meja bisa keluar dari ruangan.,negative,synthetic,venue_facilities,implicit,neg_c33
+SFB-0333,Kondisi kamar kecil di lokasi kegiatan kurang terpelihara kebersihannya dengan bau menyengat serta persediaan tisu tangan yang kosong sebelum tengah hari.,negative,synthetic,venue_facilities,formal,neg_c34
+SFB-0334,Tisu toiletnya habis sejak pertengahan acara.,negative,synthetic,venue_facilities,informal,neg_c34
+SFB-0335,toilet krg trawat bau n tisuny abis,negative,synthetic,venue_facilities,typo_slang,neg_c34
+SFB-0336,"Setelah mencuci tangan bekas mengolah adonan, saya keluar kamar mandi sambil mengibas tangan basah karena kotak tisu kosong.",negative,synthetic,venue_facilities,implicit,neg_c34
+SFB-0337,Penanda arah menuju ruang workshop di lantai atas tidak terlihat jelas bagi pengunjung yang baru datang.,negative,synthetic,venue_facilities,formal,neg_c35
+SFB-0338,Gak ada papan petunjuk ke lantai atas.,negative,synthetic,venue_facilities,informal,neg_c35
+SFB-0339,plang ptunjuk arah ruang kelasny gk ada bkin nyasar k area staf,negative,synthetic,venue_facilities,typo_slang,neg_c35
+SFB-0340,Tiga peserta baru sampai ke ruang kelas setelah dua kali naik turun anak tangga karena tidak terpampang satu pun papan panah petunjuk.,negative,synthetic,venue_facilities,implicit,neg_c35
+SFB-0341,Situs pendaftaran daring mengalami galat berulang saat tombol kirim ditekan sehingga calon peserta terpaksa mengisi ulang formulir berkali-kali sebelum berhasil.,negative,synthetic,registration_attendance,formal,neg_c36
+SFB-0342,Form daftar error pas diklik tombol submit.,negative,synthetic,registration_attendance,informal,neg_c36
+SFB-0343,web pndftran eror trs ps submit ksel,negative,synthetic,registration_attendance,typo_slang,neg_c36
+SFB-0344,Sesudah mengetik ulang nomor kontak hingga percobaan keempat barulah pesan konfirmasi muncul di layar peramban.,negative,synthetic,registration_attendance,implicit,neg_c36
+SFB-0345,Tidak ada pesan pengingat jadwal sebelum hari pelaksanaan padahal kolom tautan Telegram sudah diisi.,negative,synthetic,registration_attendance,formal,neg_c37
+SFB-0346,Pengingat bot Telegramnya gak masuk sama sekali.,negative,synthetic,registration_attendance,informal,neg_c37
+SFB-0347,sdh cantumin telegram tp gk ad notif pengingat msk sm skali h-1,negative,synthetic,registration_attendance,typo_slang,neg_c37
+SFB-0348,Pagi hari pelaksanaan saya masih harus membuka berulang kotak masuk email dan riwayat Telegram guna memastikan apakah acaranya jadi berlangsung.,negative,synthetic,registration_attendance,implicit,neg_c37
+SFB-0349,Antrean proses daftar ulang di lobi depan berjalan lambat akibat petugas masih mencari daftar nama peserta satu per satu pada lembaran kertas.,negative,synthetic,registration_attendance,formal,neg_c38
+SFB-0350,Antrean meja registrasi numpuk dan lelet banget.,negative,synthetic,registration_attendance,informal,neg_c38
+SFB-0351,antrian registrasi dpn lelet nyari d kertas,negative,synthetic,registration_attendance,typo_slang,neg_c38
+SFB-0352,Garis antrean di depan pintu masuk mengular hingga ke rak display beras padahal jam mulai tinggal tiga menit.,negative,synthetic,registration_attendance,implicit,neg_c38
+SFB-0353,Informasi pembatalan perubahan jam mulai tidak dikirimkan secara merata kepada seluruh peserta terdaftar.,negative,synthetic,registration_attendance,formal,neg_c39
+SFB-0354,Jam mulai dimajuin tapi gak ada kabar.,negative,synthetic,registration_attendance,informal,neg_c39
+SFB-0355,jdwal d majuin sejam tp gk ad kbr msk k hp jdinya dtg ktelat,negative,synthetic,registration_attendance,typo_slang,neg_c39
+SFB-0356,"Begitu melangkah masuk lobi pukul sebelas siang sesuai waktu pada tiket awal, ternyata sesi pembukaan berikut demo utama sudah selesai digelar.",negative,synthetic,registration_attendance,implicit,neg_c39
+SFB-0357,Status daftar tunggu pendaftaran tidak memberikan kepastian waktu konfirmasi slot kosong hingga larut malam menjelang hari pelaksanaan acara berlangsung.,negative,synthetic,registration_attendance,formal,neg_c40
+SFB-0358,Status waiting list digantung sampai malam hari.,negative,synthetic,registration_attendance,informal,neg_c40
+SFB-0359,waiting list d gntung gk jlas slotny,negative,synthetic,registration_attendance,typo_slang,neg_c40
+SFB-0360,Baru pukul tujuh pagi di hari acara pesan pembukaan slot masuk saat rencana perjalanan ke Kemang sudah dibatalkan.,negative,synthetic,registration_attendance,implicit,neg_c40
+SFB-0361,Tautan peta lokasi yang dicantumkan pada pesan konfirmasi mengarahkan pengunjung ke alamat cabang lama.,negative,synthetic,registration_attendance,formal,neg_c41
+SFB-0362,Link maps di tiketnya salah alamat lokasi.,negative,synthetic,registration_attendance,informal,neg_c41
+SFB-0363,link maps d email konfirmasi nyasar k alamat lama bkn venue baru,negative,synthetic,registration_attendance,typo_slang,neg_c41
+SFB-0364,Pengemudi ojek daring berhenti di depan deretan ruko tutup tanpa plang Javara persis pada titik koordinat yang disalin dari surel.,negative,synthetic,registration_attendance,implicit,neg_c41
+SFB-0365,Balasan petugas admin mengenai pertanyaan ketentuan membawa pendamping tiba terlampau lambat jauh melewati waktu dimulainya rangkaian lokakarya akhir pekan.,negative,synthetic,registration_attendance,formal,neg_c42
+SFB-0366,Admin balas chatnya dua hari sesudah acara.,negative,synthetic,registration_attendance,informal,neg_c42
+SFB-0367,tnya k admin blsny lama pas kelar,negative,synthetic,registration_attendance,typo_slang,neg_c42
+SFB-0368,Pesan balasan berbunyi silakan hadir sendiri akhirnya terbaca di layar ponsel saat acara sudah dua jam berakhir.,negative,synthetic,registration_attendance,implicit,neg_c42
+SFB-0369,Secara umum pelaksanaan kegiatan akhir pekan ini masih jauh di bawah ekspektasi yang dibangun materi promosi.,negative,synthetic,overall_experience,formal,neg_c43
+SFB-0370,"Jujur kecewa, acaranya gak sebagus iklan posternya.",negative,synthetic,overall_experience,informal,neg_c43
+SFB-0371,overal acr ny mengecewakan bgt gk ssuai sm janji d poster promo,negative,synthetic,overall_experience,typo_slang,neg_c43
+SFB-0372,"Lima puluh menit sebelum pembacaan penutup resmi dimulai oleh pembawa acara, saya sudah mengemas buku catatan dan memesan ojek pulang.",negative,synthetic,overall_experience,implicit,neg_c43
+SFB-0373,Koordinasi antarpetugas pelaksana di lapangan tampak kacau sehingga mengganggu alur duduk peserta berulang kali sepanjang waktu tunggu sebelum acara dibuka.,negative,synthetic,overall_experience,formal,neg_c44
+SFB-0374,Koordinasi panitianya berantakan dan bikin bingung terus.,negative,synthetic,overall_experience,informal,neg_c44
+SFB-0375,panitia krg kompak koordinasi acak2an bgtt,negative,synthetic,overall_experience,typo_slang,neg_c44
+SFB-0376,Selama acara berlangsung kami harus pindah meja dua kali karena petugas registrasi dan petugas dapur memegang denah berbeda.,negative,synthetic,overall_experience,implicit,neg_c44
+SFB-0377,Waktu luang akhir pekan terasa kurang termanfaatkan dengan baik karena padatnya gangguan teknis di lokasi.,negative,synthetic,overall_experience,formal,neg_c45
+SFB-0378,Minggu pagi habis cuma nungguin alat error.,negative,synthetic,overall_experience,informal,neg_c45
+SFB-0379,rugi bgt buang wktu libur dtg jauh2 tp isinya cm nungguin alat beres,negative,synthetic,overall_experience,typo_slang,neg_c45
+SFB-0380,"Apabila dijumlahkan secara cermat, durasi menunggu perbaikan pengeras suara berikut keterlambatan pembukaan hampir menyamai keseluruhan sesi demo memasak.",negative,synthetic,overall_experience,implicit,neg_c45
+SFB-0381,Kesenjangan antara judul kegiatan bertajuk kelas artisan premium dan kondisi nyata penyelenggaraan di lapangan meninggalkan kesan persiapan yang sangat minimalis.,negative,synthetic,overall_experience,formal,neg_c46
+SFB-0382,"Judulnya doang keren, persiapannya kesannya seadanya.",negative,synthetic,overall_experience,informal,neg_c46
+SFB-0383,judul kls keren tp lapangan asa seadanya,negative,synthetic,overall_experience,typo_slang,neg_c46
+SFB-0384,"Alih-alih mempelajari fermentasi tradisional secara mendalam, kami pulang hanya membawa dua lembar brosur toko.",negative,synthetic,overall_experience,implicit,neg_c46
+SFB-0385,Sikap kurang ramah dari penjaga meja registrasi menciptakan kesan awal yang dingin bagi pengunjung baru.,negative,synthetic,overall_experience,formal,neg_c47
+SFB-0386,Penjaga meja registrasi mukanya ketus bikin males.,negative,synthetic,overall_experience,informal,neg_c47
+SFB-0387,penjaga meja dpn jutek bgt pas nyapa jd ilfil dr awal msk,negative,synthetic,overall_experience,typo_slang,neg_c47
+SFB-0388,Pertanyaan saya soal letak ruang kelas dijawab petugas depan hanya lewat anggukan dingin tanpa menoleh sedikit pun dari layar ponselnya.,negative,synthetic,overall_experience,implicit,neg_c47
+SFB-0389,Peserta merasa ragu menghadiri edisi lokakarya berikutnya apabila aspek manajemen waktu serta kelengkapan alat kerja belum mengalami pembenahan menyeluruh.,negative,synthetic,overall_experience,formal,neg_c48
+SFB-0390,Mikir dua kali buat daftar acara lagi.,negative,synthetic,overall_experience,informal,neg_c48
+SFB-0391,kapok sih kl blm dbenahin manajemen wktu n alatny mls ikut lg,negative,synthetic,overall_experience,typo_slang,neg_c48
+SFB-0392,Brosur jadwal kegiatan bulan depan yang diletakkan di meja suvenir akhirnya saya tinggalkan di bangku sebelum keluar.,negative,synthetic,overall_experience,implicit,neg_c48
+SFB-0393,Ketidakteraturan jadwal dan kurangnya komunikasi panitia mengurangi nilai pengalaman wisata kuliner yang diharapkan.,negative,synthetic,overall_experience,formal,neg_c49
+SFB-0394,Niat cari wisata kuliner malah bikin stres.,negative,synthetic,overall_experience,informal,neg_c49
+SFB-0395,niat refreshing kuliner malah ksel gara2 jadwalny amburadul bgt,negative,synthetic,overall_experience,typo_slang,neg_c49
+SFB-0396,"Alih-alih bersantai menikmati akhir pekan bersama teman, sore hari saya habis dipakai berdiri kepanasan sambil menebak-nebak urutan sesi.",negative,synthetic,overall_experience,implicit,neg_c49
+SFB-0397,Pengalaman mengikuti edisi perdana kegiatan ini belum cukup meyakinkan untuk saya rekomendasikan kepada kenalan kerja maupun komunitas hobi memasak di sekitar.,negative,synthetic,overall_experience,formal,neg_c50
+SFB-0398,Belum berani ngajak teman buat ikut lagi.,negative,synthetic,overall_experience,informal,neg_c50
+SFB-0399,blm rekomen ajak tmn sblum prbaikin kslhn,negative,synthetic,overall_experience,typo_slang,neg_c50
+SFB-0400,"Ketika rekan kerja menanyakan bagaimana acara Sabtu tadi di grup kantor, saya memilih hanya mengirim pesan singkat sudah selesai.",negative,synthetic,overall_experience,implicit,neg_c50
