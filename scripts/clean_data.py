@@ -2,15 +2,18 @@
 Script Pembersihan Data (Data Cleaning) dan Pencatatan Log - WBS 5.2.2
 Proyek: Javara Event Management & AI-Powered Promotional Content
 Tim: A26-CS286
-Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898) – Data Science Specialist
+Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898) - Data Science Specialist
 Versi Kontrak: v1.2.0 (Selaras Kontrak API v1.2-draft & Prisma ORM)
 """
 
-import os
+import argparse
 import csv
+import os
 import re
 import statistics
-from datetime import datetime, timezone
+from datetime import UTC, datetime
+
+DEFAULT_LOG_TIMESTAMP = "2026-11-28T02:11:12Z"
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW_DIR = os.path.join(BASE_DIR, "data", "raw")
@@ -32,14 +35,14 @@ THEME_CANONICAL_MAP = {
 
 def load_csv(filename):
     filepath = os.path.join(RAW_DIR, filename)
-    with open(filepath, mode="r", encoding="utf-8") as f:
+    with open(filepath, encoding="utf-8") as f:
         reader = csv.DictReader(f)
         return reader.fieldnames, list(reader)
 
 
 def save_csv(filepath, fieldnames, data):
     with open(filepath, mode="w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer = csv.DictWriter(f, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader()
         writer.writerows(data)
     print(f"   -> Berhasil menyimpan {len(data):>6} baris ke {os.path.basename(filepath)}")
@@ -57,7 +60,11 @@ def normalize_location_type(loc_raw, loc_name):
     low = loc_raw.strip().lower()
     if low in ("javara_store_kemang", "javara store kemang", "javara kemang") or "kemang" in low:
         return "javara_store_kemang"
-    if low in ("partner_location", "lokasi_mitra", "lokasi mitra", "mitra cafe") or "mitra" in low or "partner" in low:
+    if (
+        low in ("partner_location", "lokasi_mitra", "lokasi mitra", "mitra cafe")
+        or "mitra" in low
+        or "partner" in low
+    ):
         return "partner_location"
     if "flagship store" in loc_name.lower() or "kemang raya no. 55" in loc_name.lower():
         return "javara_store_kemang"
@@ -75,7 +82,14 @@ def normalize_sentiment(sent_raw):
     return None
 
 
-def run_cleaning_pipeline():
+def resolve_log_timestamp(timestamp_arg: str) -> str:
+    """Resolve deterministic log timestamp by default, or live UTC time if 'now' is requested."""
+    if timestamp_arg == "now":
+        return datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return timestamp_arg
+
+
+def run_cleaning_pipeline(log_timestamp: str = DEFAULT_LOG_TIMESTAMP):
     print("=" * 78)
     print("MENJALANKAN PIPELINE PEMBERSIHAN DATA (DATA CLEANING) - WBS 5.2.2")
     print("Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898)")
@@ -84,23 +98,35 @@ def run_cleaning_pipeline():
 
     cleaning_logs = []
     log_counter = 1
-    current_timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    current_timestamp = resolve_log_timestamp(log_timestamp)
 
-    def add_log(table_name, record_id, column_name, anomaly_type, action_taken, affected_rows, justification, old_val, new_val):
+    def add_log(
+        table_name,
+        record_id,
+        column_name,
+        anomaly_type,
+        action_taken,
+        affected_rows,
+        justification,
+        old_val,
+        new_val,
+    ):
         nonlocal log_counter
-        cleaning_logs.append({
-            "log_id": f"LOG-{log_counter:04d}",
-            "timestamp": current_timestamp,
-            "table_name": table_name,
-            "record_id": record_id,
-            "column_name": column_name,
-            "anomaly_type": anomaly_type,
-            "action_taken": action_taken,
-            "affected_rows": str(affected_rows),
-            "business_justification": justification,
-            "old_value": str(old_val),
-            "new_value": str(new_val),
-        })
+        cleaning_logs.append(
+            {
+                "log_id": f"LOG-{log_counter:04d}",
+                "timestamp": current_timestamp,
+                "table_name": table_name,
+                "record_id": record_id,
+                "column_name": column_name,
+                "anomaly_type": anomaly_type,
+                "action_taken": action_taken,
+                "affected_rows": str(affected_rows),
+                "business_justification": justification,
+                "old_value": str(old_val),
+                "new_value": str(new_val),
+            }
+        )
         log_counter += 1
 
     # ---------------------------------------------------------
@@ -114,14 +140,13 @@ def run_cleaning_pipeline():
     # Hitung median target_participants per theme (dari baris valid) secara deterministik
     theme_targets = {}
     for ev in raw_events:
-        raw_t = THEME_CANONICAL_MAP.get(ev["theme"].strip().lower().replace("_", " "), ev["theme"].strip().lower())
+        raw_t = THEME_CANONICAL_MAP.get(
+            ev["theme"].strip().lower().replace("_", " "), ev["theme"].strip().lower()
+        )
         raw_tp = ev["target_participants"].strip()
         if raw_tp.isdigit() and int(raw_tp) >= 1 and raw_t in THEME_CANONICAL_MAP.values():
             theme_targets.setdefault(raw_t, []).append(int(raw_tp))
-    theme_medians = {
-        t: max(1, int(round(statistics.median(vals))))
-        for t, vals in theme_targets.items()
-    }
+    theme_medians = {t: max(1, round(statistics.median(vals))) for t, vals in theme_targets.items()}
     global_median = 30
 
     for ev in raw_events:
@@ -164,7 +189,9 @@ def run_cleaning_pipeline():
 
         # Guard 3: Standardisasi theme
         theme_key = raw_theme_orig.strip().lower()
-        norm_theme = THEME_CANONICAL_MAP.get(theme_key, THEME_CANONICAL_MAP.get(theme_key.replace("_", " "), theme_key))
+        norm_theme = THEME_CANONICAL_MAP.get(
+            theme_key, THEME_CANONICAL_MAP.get(theme_key.replace("_", " "), theme_key)
+        )
         if raw_theme_orig != norm_theme:
             add_log(
                 table_name="events",
@@ -181,7 +208,11 @@ def run_cleaning_pipeline():
 
         # Guard 4: Imputasi location_name kosong
         if not ev["location_name"]:
-            imputed_name = KEMANG_DEFAULT_NAME if ev["location_type"] == "javara_store_kemang" else "Lokasi Mitra Terverifikasi Javara"
+            imputed_name = (
+                KEMANG_DEFAULT_NAME
+                if ev["location_type"] == "javara_store_kemang"
+                else "Lokasi Mitra Terverifikasi Javara"
+            )
             add_log(
                 table_name="events",
                 record_id=eid,
@@ -207,7 +238,7 @@ def run_cleaning_pipeline():
                 action_taken="Impute with median target_participants per theme",
                 affected_rows=1,
                 justification="Menjaga target kapasitas >= 1 tanpa menghilangkan event historis",
-                old_val="NULL" if not tp_raw else tp_raw,
+                old_val=tp_raw or "NULL",
                 new_val=imputed_tp,
             )
             ev["target_participants"] = imputed_tp
@@ -357,7 +388,9 @@ def run_cleaning_pipeline():
                 justif = "Menghapus presensi yang tiket pendaftarannya tereliminasi saat cleaning"
             else:
                 atype = "Orphan Attendance (Hadir > Pendaftar)"
-                justif = "Menghilangkan presensi tanpa tiket sah yang memicu anomali hadir > pendaftar"
+                justif = (
+                    "Menghilangkan presensi tanpa tiket sah yang memicu anomali hadir > pendaftar"
+                )
             add_log(
                 table_name="attendances",
                 record_id=aid,
@@ -476,7 +509,9 @@ def run_cleaning_pipeline():
     clean_fdbs = []
     seen_fdb_ids = set()
     seen_fdb_reg_ids = set()
-    attended_registration_ids = {a["registration_id"] for a in clean_atts if a["is_attended"] == "true"}
+    attended_registration_ids = {
+        a["registration_id"] for a in clean_atts if a["is_attended"] == "true"
+    }
 
     for fdb in raw_fdbs:
         raw_sent_orig = fdb["sentiment"]
@@ -501,7 +536,10 @@ def run_cleaning_pipeline():
             continue
 
         # Guard 2: Hanya peserta hadir pada event completed
-        if rid not in attended_registration_ids or event_status_map.get(reg_event_map.get(rid, eid)) != "completed":
+        if (
+            rid not in attended_registration_ids
+            or event_status_map.get(reg_event_map.get(rid, eid)) != "completed"
+        ):
             if rid in dropped_reg_ids:
                 atype = "Cascade Orphan Feedback (Parent Registration Dropped)"
                 justif = "Menghapus ulasan dari pendaftaran yang tereliminasi saat cleaning"
@@ -620,9 +658,17 @@ def run_cleaning_pipeline():
     save_csv(os.path.join(CLEAN_DIR, "feedbacks_clean.csv"), headers_fdb, clean_fdbs)
 
     log_headers = [
-        "log_id", "timestamp", "table_name", "record_id", "column_name",
-        "anomaly_type", "action_taken", "affected_rows", "business_justification",
-        "old_value", "new_value",
+        "log_id",
+        "timestamp",
+        "table_name",
+        "record_id",
+        "column_name",
+        "anomaly_type",
+        "action_taken",
+        "affected_rows",
+        "business_justification",
+        "old_value",
+        "new_value",
     ]
     save_csv(os.path.join(CLEAN_DIR, "cleaning_log.csv"), log_headers, cleaning_logs)
 
@@ -635,7 +681,9 @@ def run_cleaning_pipeline():
     total_att_clean = sum(1 for a in clean_atts if a["is_attended"] == "true")
 
     non_cancelled_reg = sum(1 for r in clean_regs if r["event_id"] not in cancelled_eids)
-    non_cancelled_att = sum(1 for a in clean_atts if a["event_id"] not in cancelled_eids and a["is_attended"] == "true")
+    non_cancelled_att = sum(
+        1 for a in clean_atts if a["event_id"] not in cancelled_eids and a["is_attended"] == "true"
+    )
 
     total_fdb_clean = len(clean_fdbs)
     pos_fdb = sum(1 for f in clean_fdbs if f["sentiment"] == "positive")
@@ -654,7 +702,9 @@ def run_cleaning_pipeline():
     print(f"- Events Bersih        : {len(clean_events)} baris (dari {len(raw_events)})")
     print(f"- Registrations Bersih : {len(clean_regs)} baris (dari {len(raw_regs)})")
     print(f"- Attendances Bersih   : {len(clean_atts)} baris (dari {len(raw_atts)})")
-    print(f"- Feedbacks Bersih     : {len(clean_fdbs)} baris (dari {len(raw_fdbs)}) [pos={pos_fdb}, neg={neg_fdb}, unclassified={unc_fdb}]")
+    print(
+        f"- Feedbacks Bersih     : {len(clean_fdbs)} baris (dari {len(raw_fdbs)}) [pos={pos_fdb}, neg={neg_fdb}, unclassified={unc_fdb}]"
+    )
     print("\nRingkasan 5 Metrik Bisnis (Rasio 0-1, 4 Desimal):")
     print(f"  * fill_rate              : {fill_rate:.4f}")
     print(f"  * attendance_rate        : {att_rate:.4f}")
@@ -665,4 +715,11 @@ def run_cleaning_pipeline():
 
 
 if __name__ == "__main__":
-    run_cleaning_pipeline()
+    parser = argparse.ArgumentParser(description="Clean raw Javara events CSVs deterministically.")
+    parser.add_argument(
+        "--timestamp",
+        default=DEFAULT_LOG_TIMESTAMP,
+        help="ISO 8601 UTC timestamp for cleaning_log.csv, or 'now' for runtime UTC clock.",
+    )
+    args = parser.parse_args()
+    run_cleaning_pipeline(log_timestamp=args.timestamp)

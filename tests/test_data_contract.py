@@ -1,0 +1,72 @@
+"""Tests validating clean datasets against contracts/data_contract.json."""
+
+from __future__ import annotations
+
+import csv
+import importlib.util
+import json
+import shutil
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+CONTRACT_PATH = REPO_ROOT / "contracts" / "data_contract.json"
+CLEAN_DIR = REPO_ROOT / "data" / "clean"
+
+
+def _load_validator():
+    spec = importlib.util.spec_from_file_location(
+        "validate_data_contract", REPO_ROOT / "scripts" / "validate_data_contract.py"
+    )
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_contract_manifest_has_28_columns():
+    contract = json.loads(CONTRACT_PATH.read_text(encoding="utf-8"))
+    assert contract["version"] == "1.2.0"
+    entities = contract["entities"]
+    assert set(entities) == {"events", "registrations", "attendances", "feedbacks"}
+    assert sum(len(spec["columns"]) for spec in entities.values()) == 28
+
+
+def test_clean_csv_row_counts_and_headers():
+    expected_counts = {
+        "events_clean.csv": ("events", 320),
+        "registrations_clean.csv": ("registrations", 11042),
+        "attendances_clean.csv": ("attendances", 10664),
+        "feedbacks_clean.csv": ("feedbacks", 5162),
+    }
+    contract = json.loads(CONTRACT_PATH.read_text(encoding="utf-8"))
+    for fname, (entity, exp_rows) in expected_counts.items():
+        with (CLEAN_DIR / fname).open("r", encoding="utf-8", newline="") as f:
+            reader = csv.reader(f)
+            headers = next(reader)
+            rows = list(reader)
+        exp_headers = [c["name"] for c in contract["entities"][entity]["columns"]]
+        assert headers == exp_headers
+        assert len(rows) == exp_rows
+
+
+def test_validator_passes_clean_data():
+    v = _load_validator()
+    errors, summary = v.validate_all()
+    assert errors == []
+    assert summary["error_count"] == 0
+    assert v.main([]) == 0
+
+
+def test_validator_rejects_orphan_and_invalid_enum(tmp_path: Path):
+    v = _load_validator()
+    tmp_clean = tmp_path / "clean"
+    shutil.copytree(CLEAN_DIR, tmp_clean)
+
+    # Corrupt one enum in events_clean.csv and force CLI failure
+    ev_path = tmp_clean / "events_clean.csv"
+    txt = ev_path.read_text(encoding="utf-8").replace(",shop,", ",invalid_theme,", 1)
+    ev_path.write_text(txt, encoding="utf-8")
+
+    errors, _ = v.validate_all(data_dir=tmp_clean, check_expected_metrics=False)
+    assert any("invalid enum theme='invalid_theme'" in e for e in errors)
+    assert v.main(["--data-dir", str(tmp_clean)]) == 1

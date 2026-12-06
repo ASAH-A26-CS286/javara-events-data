@@ -14,11 +14,10 @@ from __future__ import annotations
 
 import argparse
 import json
-from pathlib import Path
 import re
+from pathlib import Path
 
 import pandas as pd
-
 
 STANDALONE_LABEL = "Mandiri (Tanpa Kolaborator)"
 THEME_LABELS = {
@@ -40,11 +39,7 @@ def resolve_default_data_dir(base_dir: Path) -> Path:
     if (repo_clean / "events_clean.csv").is_file():
         return repo_clean
     snapshot_clean = (
-        base_dir.parent.parent
-        / "00_raw_sources"
-        / "javara-events-data-snapshot"
-        / "data"
-        / "clean"
+        base_dir.parent.parent / "00_raw_sources" / "javara-events-data-snapshot" / "data" / "clean"
     )
     if (snapshot_clean / "events_clean.csv").is_file():
         return snapshot_clean
@@ -57,7 +52,12 @@ def resolve_default_eda_summary(base_dir: Path) -> Path | None:
     """Locate WBS 5.3.2 overall_metrics_summary.csv if present."""
     candidates = [
         base_dir / "outputs" / "eda" / "tables" / "overall_metrics_summary.csv",
-        base_dir.parent / "wbs_5.3.2_eda" / "outputs" / "eda" / "tables" / "overall_metrics_summary.csv",
+        base_dir.parent
+        / "wbs_5.3.2_eda"
+        / "outputs"
+        / "eda"
+        / "tables"
+        / "overall_metrics_summary.csv",
     ]
     for p in candidates:
         if p.is_file():
@@ -87,10 +87,8 @@ def build_dashboard_payload(data_dir: Path) -> dict[str, object]:
         total_registrations=("registration_id", "count")
     )
     atts_w = atts.copy()
-    atts_w["att_true"] = (atts_w["is_attended"] == True).astype(int)  # noqa: E712
-    att_agg = atts_w.groupby("event_id", as_index=False).agg(
-        attended_count=("att_true", "sum")
-    )
+    atts_w["att_true"] = atts_w["is_attended"].eq(True).astype(int)
+    att_agg = atts_w.groupby("event_id", as_index=False).agg(attended_count=("att_true", "sum"))
     fdbs_w = fdbs.copy()
     fdbs_w["pos"] = (fdbs_w["sentiment"] == "positive").astype(int)
     fdbs_w["neg"] = (fdbs_w["sentiment"] == "negative").astype(int)
@@ -176,9 +174,7 @@ def build_dashboard_payload(data_dir: Path) -> dict[str, object]:
     non_cancel_reg = sum(
         e["total_registrations"] for e in event_records if e["status"] != "cancelled"
     )
-    non_cancel_att = sum(
-        e["attended_count"] for e in event_records if e["status"] != "cancelled"
-    )
+    non_cancel_att = sum(e["attended_count"] for e in event_records if e["status"] != "cancelled")
     fdb_total = sum(e["feedback_total"] for e in event_records)
     cls_total = sum(e["classified_feedbacks"] for e in event_records)
     pos_total = sum(e["positive_feedbacks"] for e in event_records)
@@ -191,9 +187,7 @@ def build_dashboard_payload(data_dir: Path) -> dict[str, object]:
     noshow_all = round(1.0 - att_all, 4) if att_all is not None else None
     pos_all = safe_ratio(pos_total, cls_total)
 
-    collabs_named = sorted(
-        c for c in df["collaborator_label"].unique() if c != STANDALONE_LABEL
-    )
+    collabs_named = sorted(c for c in df["collaborator_label"].unique() if c != STANDALONE_LABEL)
     collaborators = [STANDALONE_LABEL, *collabs_named]
 
     return {
@@ -207,9 +201,7 @@ def build_dashboard_payload(data_dir: Path) -> dict[str, object]:
                 {"value": "javara_store_kemang", "label": "Javara Store Kemang"},
                 {"value": "partner_location", "label": "Lokasi Mitra"},
             ],
-            "themes": [
-                {"value": k, "label": v} for k, v in THEME_LABELS.items()
-            ],
+            "themes": [{"value": k, "label": v} for k, v in THEME_LABELS.items()],
             "collaborators": collaborators,
         },
         "overall_unfiltered": {
@@ -240,7 +232,7 @@ def verify_against_eda_summary(payload: dict[str, object], eda_summary_path: Pat
     if eda_summary_path is None or not eda_summary_path.is_file():
         return
     eda_df = pd.read_csv(eda_summary_path, encoding="utf-8")
-    eda_map = dict(zip(eda_df["metric_name"], eda_df["pooled_aggregate_ratio"]))
+    eda_map = dict(zip(eda_df["metric_name"], eda_df["pooled_aggregate_ratio"], strict=True))
     for key in (
         "fill_rate",
         "attendance_rate",
@@ -267,11 +259,18 @@ def main() -> int:
         default=base_dir / "outputs" / "dashboard-prototype",
         help="Output directory for dashboard_data.json",
     )
-    parser.add_argument("--eda-summary", type=Path, default=None, help="Optional WBS 5.3.2 overall_metrics_summary.csv")
+    parser.add_argument(
+        "--eda-summary",
+        type=Path,
+        default=None,
+        help="Optional WBS 5.3.2 overall_metrics_summary.csv",
+    )
     args = parser.parse_args()
 
     data_dir = args.data_dir if args.data_dir is not None else resolve_default_data_dir(base_dir)
-    eda_summary = args.eda_summary if args.eda_summary is not None else resolve_default_eda_summary(base_dir)
+    eda_summary = (
+        args.eda_summary if args.eda_summary is not None else resolve_default_eda_summary(base_dir)
+    )
     payload = build_dashboard_payload(data_dir)
     verify_against_eda_summary(payload, eda_summary)
 
@@ -282,7 +281,9 @@ def main() -> int:
 
     html_path = args.out_dir / "index.html"
     if html_path.is_file():
-        compact_json = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        compact_json = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace(
+            "</", "<\\/"
+        )
         html_src = html_path.read_text(encoding="utf-8")
         pattern = re.compile(
             r'(<script\s+id="dashboard-data-json"\s+type="application/json">).*?(</script>)',
@@ -290,14 +291,18 @@ def main() -> int:
         )
         if not pattern.search(html_src):
             raise AssertionError(f"Placeholder script tag not found in {html_path}")
-        html_updated = pattern.sub(lambda m: f"{m.group(1)}{compact_json}{m.group(2)}", html_src, count=1)
+        html_updated = pattern.sub(
+            lambda m: f"{m.group(1)}{compact_json}{m.group(2)}", html_src, count=1
+        )
         html_path.write_text(html_updated, encoding="utf-8", newline="\n")
         print(f"Synced HTML : {html_path}")
 
     ov = payload["overall_unfiltered"]
     print("=== WBS 5.4.1 DASHBOARD PROTOTYPE DATA BUILDER ===")
     print(f"Saved JSON  : {out_json}")
-    print(f"Events      : {ov['total_events']} | Target: {ov['total_target_participants']} | Reg: {ov['total_registrations']} | Attended: {ov['total_attended']} | Fdb: {ov['feedback_total']} (cls={ov['classified_feedbacks']}, pos={ov['positive_feedbacks']})")
+    print(
+        f"Events      : {ov['total_events']} | Target: {ov['total_target_participants']} | Reg: {ov['total_registrations']} | Attended: {ov['total_attended']} | Fdb: {ov['feedback_total']} (cls={ov['classified_feedbacks']}, pos={ov['positive_feedbacks']})"
+    )
     print(
         f"KPI Ratios  : fill={ov['fill_rate']:.4f}, att={ov['attendance_rate']:.4f}, "
         f"ach={ov['achievement_rate']:.4f}, noshow={ov['no_show_rate']:.4f}, pos_fb={ov['positive_feedback_rate']:.4f}"
