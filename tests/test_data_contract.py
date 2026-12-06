@@ -62,11 +62,24 @@ def test_validator_rejects_orphan_and_invalid_enum(tmp_path: Path):
     tmp_clean = tmp_path / "clean"
     shutil.copytree(CLEAN_DIR, tmp_clean)
 
-    # Corrupt one enum in events_clean.csv and force CLI failure
+    # Corrupt one enum in events_clean.csv
     ev_path = tmp_clean / "events_clean.csv"
     txt = ev_path.read_text(encoding="utf-8").replace(",shop,", ",invalid_theme,", 1)
     ev_path.write_text(txt, encoding="utf-8")
 
+    # Inject one orphan foreign key in registrations_clean.csv
+    reg_path = tmp_clean / "registrations_clean.csv"
+    with reg_path.open("r", encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        fieldnames = list(reader.fieldnames or [])
+        reg_rows = list(reader)
+    reg_rows[0]["event_id"] = "EVT-99999999-999"
+    with reg_path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(reg_rows)
+
     errors, _ = v.validate_all(data_dir=tmp_clean, check_expected_metrics=False)
     assert any("invalid enum theme='invalid_theme'" in e for e in errors)
+    assert any("orphan event_id 'EVT-99999999-999'" in e for e in errors)
     assert v.main(["--data-dir", str(tmp_clean)]) == 1
