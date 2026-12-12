@@ -1,0 +1,12 @@
+{
+  "id": "wordchar_s0.1_df2",
+  "kind": "wordchar",
+  "strength": 0.1,
+  "min_df": 2,
+  "mean_macro_f1": 0.6678361158423973,
+  "std_macro_f1": 0.03594858631204114,
+  "oof_accuracy": 0.66875,
+  "oof_macro_f1": 0.6687370600414079,
+  "min_class_recall": 0.6625,
+  "complexity": 5
+}

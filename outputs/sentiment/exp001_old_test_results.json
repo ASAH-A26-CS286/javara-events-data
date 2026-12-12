@@ -1,0 +1,68 @@
+{
+  "selection_frozen": {
+    "id": "wordchar_s0.1_df2",
+    "kind": "wordchar",
+    "strength": 0.1,
+    "min_df": 2,
+    "mean_macro_f1": 0.6678361158423973,
+    "std_macro_f1": 0.03594858631204114,
+    "oof_accuracy": 0.66875,
+    "oof_macro_f1": 0.6687370600414079,
+    "min_class_recall": 0.6625,
+    "complexity": 5
+  },
+  "test_sha256": "3965b131496f9804d5d652d47d0f6eb46a02c9edc18e2652290deb47570f8e94",
+  "selected": {
+    "accuracy": 0.7125,
+    "macro_f1": 0.7113725490196079,
+    "negative": {
+      "precision": 0.6888888888888889,
+      "recall": 0.775,
+      "f1-score": 0.7294117647058823,
+      "support": 40.0
+    },
+    "positive": {
+      "precision": 0.7428571428571429,
+      "recall": 0.65,
+      "f1-score": 0.6933333333333334,
+      "support": 40.0
+    },
+    "confusion_matrix": [
+      [
+        31,
+        9
+      ],
+      [
+        14,
+        26
+      ]
+    ]
+  },
+  "baseline_tuned": {
+    "accuracy": 0.7125,
+    "macro_f1": 0.7102818453786806,
+    "negative": {
+      "precision": 0.6808510638297872,
+      "recall": 0.8,
+      "f1-score": 0.735632183908046,
+      "support": 40.0
+    },
+    "positive": {
+      "precision": 0.7575757575757576,
+      "recall": 0.625,
+      "f1-score": 0.684931506849315,
+      "support": 40.0
+    },
+    "confusion_matrix": [
+      [
+        32,
+        8
+      ],
+      [
+        15,
+        25
+      ]
+    ]
+  },
+  "note": "Test lama sudah dilihat sebelumnya; bukan holdout baru independen."
+}
