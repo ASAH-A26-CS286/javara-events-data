@@ -331,7 +331,7 @@ def validate_all(
     if len(schema_ready) == 4:
         _validate_relational_integrity(events, regs, atts, fdbs, errors)
 
-    if all((events, regs, atts, fdbs)):
+    if len(schema_ready) == 4 and not errors and all((events, regs, atts, fdbs)):
         metrics = compute_contract_metrics(events, regs, atts, fdbs)
         if check_expected_metrics:
             for k, expected_val in EXPECTED_METRICS.items():

@@ -100,3 +100,37 @@ def test_validator_rejects_empty_csv_and_still_checks_relations(tmp_path: Path):
     assert any("events_clean.csv: dataset is empty (0 rows)" in e for e in errors)
     assert any("orphan event_id" in e for e in errors)
     assert v.main(["--data-dir", str(tmp_clean)]) == 1
+
+
+def test_validator_handles_header_mismatch_with_rows_without_crash(tmp_path: Path):
+    v = _load_validator()
+    tmp_clean = tmp_path / "clean"
+    shutil.copytree(CLEAN_DIR, tmp_clean)
+
+    # Header mismatch with >= 1 data row must not raise KeyError during metric computation
+    (tmp_clean / "events_clean.csv").write_text("bad_col1,bad_col2\n1,2\n", encoding="utf-8")
+
+    errors, _ = v.validate_all(data_dir=tmp_clean)
+    assert any("header mismatch" in e for e in errors)
+    assert v.main(["--data-dir", str(tmp_clean)]) == 1
+
+
+def test_validator_handles_non_integer_target_participants_without_crash(tmp_path: Path):
+    v = _load_validator()
+    tmp_clean = tmp_path / "clean"
+    shutil.copytree(CLEAN_DIR, tmp_clean)
+
+    ev_path = tmp_clean / "events_clean.csv"
+    with ev_path.open("r", encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        fieldnames = list(reader.fieldnames or [])
+        rows = list(reader)
+    rows[0]["target_participants"] = "bukan_angka"
+    with ev_path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+    errors, _ = v.validate_all(data_dir=tmp_clean)
+    assert any("non-integer target_participants='bukan_angka'" in e for e in errors)
+    assert v.main(["--data-dir", str(tmp_clean)]) == 1
