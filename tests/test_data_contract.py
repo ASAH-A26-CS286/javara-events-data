@@ -83,3 +83,20 @@ def test_validator_rejects_orphan_and_invalid_enum(tmp_path: Path):
     assert any("invalid enum theme='invalid_theme'" in e for e in errors)
     assert any("orphan event_id 'EVT-99999999-999'" in e for e in errors)
     assert v.main(["--data-dir", str(tmp_clean)]) == 1
+
+
+def test_validator_rejects_empty_csv_and_still_checks_relations(tmp_path: Path):
+    v = _load_validator()
+    tmp_clean = tmp_path / "clean"
+    shutil.copytree(CLEAN_DIR, tmp_clean)
+
+    # Keep valid header on events_clean.csv but drop all data rows (0 rows)
+    ev_path = tmp_clean / "events_clean.csv"
+    header_line = ev_path.read_text(encoding="utf-8").splitlines()[0]
+    ev_path.write_text(header_line + "\n", encoding="utf-8")
+
+    errors, _ = v.validate_all(data_dir=tmp_clean, check_expected_metrics=False)
+    assert errors
+    assert any("events_clean.csv: dataset is empty (0 rows)" in e for e in errors)
+    assert any("orphan event_id" in e for e in errors)
+    assert v.main(["--data-dir", str(tmp_clean)]) == 1

@@ -1,4 +1,9 @@
-"""Tests for the 5 business metrics formulas, guard clauses, and clean dataset parity."""
+"""Tests for the 5 business metrics formulas, guard clauses, and EDA v1.2.0 snapshot baseline.
+
+Catatan: nilai parity 5 metrik pada test ini adalah baseline regression check untuk
+snapshot EDA sintetis kontrak v1.2.0 (pengecualian event `cancelled`), terpisah dari
+rumus dashboard live backend terbaru yang memfilter event berstatus `completed`.
+"""
 
 from __future__ import annotations
 
@@ -70,6 +75,7 @@ def test_cancelled_and_unclassified_exclusions_on_synthetic_sample():
 
 
 def test_clean_dataset_exact_5_metrics_parity():
+    """Verify regression baseline against synthetic EDA v1.2.0 snapshot (excludes cancelled)."""
     v = _load_validator()
     errors, summary = v.validate_all()
     assert errors == []

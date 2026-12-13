@@ -3,6 +3,11 @@
 Memvalidasi header, jumlah kolom (28), tipe/format, nilai enum, keunikan Primary Key,
 konsistensi relasi Foreign Key (0 orphan, 0 event hadir > pendaftar), dan akurasi
 5 metrik bisnis rasio 0-1 (4 desimal) berdasarkan contracts/data_contract.json.
+
+Catatan baseline metrik: `EXPECTED_METRICS` adalah baseline regression check untuk
+snapshot EDA sintetis kontrak v1.2.0 (mengecualikan event berstatus `cancelled` pada
+attendance/no-show rate), terpisah dari rumus dashboard live backend yang memfilter
+event berstatus `completed`.
 """
 
 from __future__ import annotations
@@ -25,6 +30,9 @@ REGEX_PATTERNS = {
     "FDB-YYYYMMDD-XXXX": re.compile(r"^FDB-\d{8}-\d{4}$"),
 }
 
+# Baseline regression check untuk snapshot EDA sintetis kontrak v1.2.0
+# (attendance/no-show rate mengecualikan event `cancelled`).
+# Berbeda dari rumus dashboard live backend terbaru yang memfilter `status == completed`.
 EXPECTED_METRICS = {
     "fill_rate": 0.9186,
     "attendance_rate": 0.8086,
@@ -126,12 +134,12 @@ def _validate_entity_schema(
     headers: list[str],
     rows: list[dict[str, str]],
     errors: list[str],
-) -> None:
+) -> bool:
     cols: list[dict[str, object]] = spec["columns"]  # type: ignore[assignment]
     expected_headers = [str(c["name"]) for c in cols]
     if headers != expected_headers:
         errors.append(f"{entity_name}: header mismatch: {headers} != {expected_headers}")
-        return
+        return False
 
     pk_col = str(spec["primary_key"])
     seen_pk: set[str] = set()
@@ -196,6 +204,8 @@ def _validate_entity_schema(
                     errors.append(f"{entity_name} row {idx}: {cname} shorter than min_length")
                 if "max_length" in col_spec and len(val) > int(col_spec["max_length"]):  # type: ignore[arg-type]
                     errors.append(f"{entity_name} row {idx}: {cname} exceeds max_length")
+
+    return True
 
 
 def _validate_relational_integrity(
@@ -294,6 +304,7 @@ def validate_all(
         errors.append(f"contract total columns must be 28, found {total_cols}")
 
     loaded: dict[str, list[dict[str, str]]] = {}
+    schema_ready: set[str] = set()
     for entity_name, filename in (
         ("events", "events_clean.csv"),
         ("registrations", "registrations_clean.csv"),
@@ -307,15 +318,20 @@ def validate_all(
             continue
         headers, rows = _load_clean_csv(csv_path)
         loaded[entity_name] = rows
-        _validate_entity_schema(entity_name, entities[entity_name], headers, rows, errors)
+        if _validate_entity_schema(entity_name, entities[entity_name], headers, rows, errors):
+            schema_ready.add(entity_name)
+            if len(rows) == 0:
+                errors.append(f"{filename}: dataset is empty (0 rows)")
 
     events = loaded["events"]
     regs = loaded["registrations"]
     atts = loaded["attendances"]
     fdbs = loaded["feedbacks"]
 
-    if all((events, regs, atts, fdbs)):
+    if len(schema_ready) == 4:
         _validate_relational_integrity(events, regs, atts, fdbs, errors)
+
+    if all((events, regs, atts, fdbs)):
         metrics = compute_contract_metrics(events, regs, atts, fdbs)
         if check_expected_metrics:
             for k, expected_val in EXPECTED_METRICS.items():
