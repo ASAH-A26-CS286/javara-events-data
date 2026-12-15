@@ -1,0 +1,13 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'classifier__C': 0.1, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6578372421496452,0.05565186406819588,4
+"{'classifier__C': 0.1, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.6416408279011773,0.043473690080857524,8
+"{'classifier__C': 0.1, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6649650347717904,0.0471540010077275,1
+"{'classifier__C': 0.1, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.6586386684857466,0.04142748194832054,3
+"{'classifier__C': 1, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6606376760746845,0.042154538854645825,2
+"{'classifier__C': 1, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.6473954384501954,0.03435438642847063,7
+"{'classifier__C': 1, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6521279982944893,0.047842354055451494,6
+"{'classifier__C': 1, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.655199865544428,0.04326105281190395,5
+"{'classifier__C': 10, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6291771708683473,0.06106963307853965,11
+"{'classifier__C': 10, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.6414514872930613,0.04217243595915798,9
+"{'classifier__C': 10, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6301625586021646,0.041497089382146364,10
+"{'classifier__C': 10, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.6176356962077221,0.04454607227088477,12
