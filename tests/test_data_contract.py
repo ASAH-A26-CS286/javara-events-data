@@ -134,3 +134,72 @@ def test_validator_handles_non_integer_target_participants_without_crash(tmp_pat
     errors, _ = v.validate_all(data_dir=tmp_clean)
     assert any("non-integer target_participants='bukan_angka'" in e for e in errors)
     assert v.main(["--data-dir", str(tmp_clean)]) == 1
+
+
+def test_validator_rejects_missing_trailing_column_without_crash(tmp_path: Path):
+    v = _load_validator()
+    tmp_clean = tmp_path / "clean"
+    shutil.copytree(CLEAN_DIR, tmp_clean)
+
+    ev_path = tmp_clean / "events_clean.csv"
+    lines = ev_path.read_text(encoding="utf-8").splitlines()
+    # Drop trailing created_at value on data row 1 so DictReader yields row["created_at"] = None
+    lines[1] = lines[1].rsplit(",", 1)[0]
+    ev_path.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+
+    contract = json.loads(CONTRACT_PATH.read_text(encoding="utf-8"))
+    headers, rows = v._load_clean_csv(ev_path)
+    direct_errors: list[str] = []
+    assert (
+        v._validate_entity_schema(
+            "events", contract["entities"]["events"], headers, rows, direct_errors
+        )
+        is False
+    )
+    assert any("row 1: missing column created_at" in e for e in direct_errors)
+
+    errors, _ = v.validate_all(data_dir=tmp_clean)
+    assert any("row 1: missing column created_at" in e for e in errors)
+    assert v.main(["--data-dir", str(tmp_clean)]) == 1
+
+
+def test_validator_rejects_extra_columns_without_crash(tmp_path: Path):
+    v = _load_validator()
+    tmp_clean = tmp_path / "clean"
+    shutil.copytree(CLEAN_DIR, tmp_clean)
+
+    ev_path = tmp_clean / "events_clean.csv"
+    lines = ev_path.read_text(encoding="utf-8").splitlines()
+    lines[1] = lines[1] + ",unexpected_extra"
+    ev_path.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+
+    contract = json.loads(CONTRACT_PATH.read_text(encoding="utf-8"))
+    headers, rows = v._load_clean_csv(ev_path)
+    direct_errors: list[str] = []
+    assert (
+        v._validate_entity_schema(
+            "events", contract["entities"]["events"], headers, rows, direct_errors
+        )
+        is False
+    )
+    assert any("row 1: extra column(s) exceeding header" in e for e in direct_errors)
+
+    errors, _ = v.validate_all(data_dir=tmp_clean)
+    assert any("row 1: extra column(s) exceeding header" in e for e in errors)
+    assert v.main(["--data-dir", str(tmp_clean)]) == 1
+
+
+def test_validator_rejects_multiple_missing_columns_without_crash(tmp_path: Path):
+    v = _load_validator()
+    tmp_clean = tmp_path / "clean"
+    shutil.copytree(CLEAN_DIR, tmp_clean)
+
+    ev_path = tmp_clean / "events_clean.csv"
+    lines = ev_path.read_text(encoding="utf-8").splitlines()
+    lines[1] = ",".join(lines[1].split(",")[:3])
+    ev_path.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+
+    errors, _ = v.validate_all(data_dir=tmp_clean)
+    for missing_col in ("scheduled_at", "target_participants", "status", "created_at"):
+        assert any(f"row 1: missing column {missing_col}" in e for e in errors)
+    assert v.main(["--data-dir", str(tmp_clean)]) == 1

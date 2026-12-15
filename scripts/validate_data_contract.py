@@ -143,16 +143,28 @@ def _validate_entity_schema(
 
     pk_col = str(spec["primary_key"])
     seen_pk: set[str] = set()
+    has_row_shape_error = False
 
     for idx, row in enumerate(rows, start=1):
-        pk_val = row[pk_col]
-        if pk_val in seen_pk:
-            errors.append(f"{entity_name}: duplicate PK {pk_val!r} at row {idx}")
-        seen_pk.add(pk_val)
+        if None in row and row.get(None) is not None:  # type: ignore[call-overload]
+            errors.append(
+                f"{entity_name} row {idx}: extra column(s) exceeding header ({row.get(None)!r})"  # type: ignore[call-overload]
+            )
+            has_row_shape_error = True
+
+        pk_val = row.get(pk_col)
+        if pk_val is not None:
+            if pk_val in seen_pk:
+                errors.append(f"{entity_name}: duplicate PK {pk_val!r} at row {idx}")
+            seen_pk.add(pk_val)
 
         for col_spec in cols:
             cname = str(col_spec["name"])
-            val = row[cname]
+            val = row.get(cname)
+            if val is None:
+                errors.append(f"{entity_name} row {idx}: missing column {cname}")
+                has_row_shape_error = True
+                continue
             nullable = bool(col_spec.get("nullable", False))
             if val == "":
                 if not nullable:
@@ -205,7 +217,7 @@ def _validate_entity_schema(
                 if "max_length" in col_spec and len(val) > int(col_spec["max_length"]):  # type: ignore[arg-type]
                     errors.append(f"{entity_name} row {idx}: {cname} exceeds max_length")
 
-    return True
+    return not has_row_shape_error
 
 
 def _validate_relational_integrity(
