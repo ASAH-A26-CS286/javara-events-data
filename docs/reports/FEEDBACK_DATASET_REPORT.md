@@ -1,21 +1,21 @@
 # LAPORAN VALIDASI DATASET FEEDBACK SENTIMEN SINTETIS (WBS 5.5.2)
 
-**WBS:** 5.5.2 · Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran  
-**Proyek:** Javara - Event Management & AI-Powered Promotional Content  
-**Tim Capstone:** A26-CS286 (Asah 2026 led by Dicoding supported by GoTo)  
-**Penanggung Jawab:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist  
-**Branch Aktif:** `feat/wbs-5.5.2-feedback-dataset`  
-**Tanggal Validasi:** 5 Desember 2026  
+**WBS:** 5.5.2 · Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran<br>
+**Proyek:** Javara - Event Management & AI-Powered Promotional Content<br>
+**Tim Capstone:** A26-CS286 (Asah 2026 led by Dicoding supported by GoTo)<br>
+**Penanggung Jawab:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist<br>
+**Status Integrasi:** `main` (digabungkan melalui PR #4 dari `feat/wbs-5.5.2-feedback-dataset`)<br>
+**Tanggal Validasi:** 5 Desember 2026<br>
 **Status Validasi:** **`VALIDATED (ALL CHECKS PASSED)`**
 
 > [!NOTE]
-> Laporan ini menyajikan metrik aktual hasil eksekusi deterministik skrip `scripts/generate_feedback_dataset.py` (`seed=42`) dan verifikasi terprogram `verify_phase1_wbs552.py`. Tidak ada proses pelatihan model sentimen maupun klaim akurasi model di dalam laporan ini.
+> Laporan ini menyajikan metrik aktual hasil eksekusi deterministik skrip `scripts/generate_feedback_dataset.py` (`seed=42`) dan suite uji terprogram [`tests/test_feedback_dataset.py`](../../tests/test_feedback_dataset.py). Tidak ada proses pelatihan model sentimen maupun klaim akurasi model di dalam laporan ini.
 
 ---
 
 ## 1. Daftar Berkas Deliverable & Pemetaan Struktur Repositori
 
-Seluruh artefak WBS 5.5.2 ditempatkan mengikuti struktur resmi `javara-events-data` v1.2.0 (PR #2), sedangkan berkas placeholder `data/sentiment/.gitkeep` telah dihapus:
+Seluruh artefak WBS 5.5.2 ditempatkan mengikuti struktur resmi `javara-events-data` v1.2.0 (`main`, PR #4), sedangkan berkas placeholder `data/sentiment/.gitkeep` telah dihapus:
 
 | No | Berkas Deliverable | Lokasi Spesifikasi Generik (`5.5.2.md`) | Ukuran / Volume | Status |
 |:--:|---|---|---:|---|

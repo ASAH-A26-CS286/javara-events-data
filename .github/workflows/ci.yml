@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Lint with ruff
+        run: ruff check .
+      - name: Check formatting with ruff
+        run: ruff format --check .
+      - name: Run pytest suite
+        run: pytest -q
+      - name: Validate data contract
+        run: python scripts/validate_data_contract.py
+      - name: Reproducibility check
+        run: |
+          python scripts/generate_synthetic_data.py
+          python scripts/assess_data.py
+          python scripts/clean_data.py
+          python scripts/generate_intent_dataset.py
+          python scripts/generate_feedback_dataset.py
+          git diff --exit-code -- data/

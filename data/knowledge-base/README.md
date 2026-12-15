@@ -13,11 +13,10 @@ Berdasarkan `DATA_CONTRACT.md` v1.2.0 dan `INTENT_DATA_DICTIONARY.md` v1.2.0, ch
 
 ---
 
-## 2. Struktur Direktori & Pemetaan Path Repo `javara-events-data` v1.2.0
+## 2. Struktur Direktori & Sinkronisasi ke Repositori AI (`javara-events-data` v1.2.0)
 
-* **Path Aktual pada Repo (`javara-events-data` v1.2.0):** `data/knowledge-base/`
-* **Catatan Sinkronisasi Spesifikasi (`5.5.3.md`):** Dokumen tugas awal `5.5.3.md` menyebut folder generik `knowledge-base/`, sedangkan struktur standar repositori data v1.2.0 menempatkan folder placeholder `data/knowledge-base/.gitkeep`. Oleh karena itu, seluruh artefak WBS 5.5.3 menggunakan path aktual **`data/knowledge-base/`**.
-* **Prosedur *Drop-In* saat Penggabungan Akhir:** Saat berkas rekan digabungkan ke `javara-events-data`, hapus berkas placeholder `data/knowledge-base/.gitkeep` dan salin ke-7 berkas di direktori ini dengan mempertahankan struktur relatifnya.
+* **Status di `javara-events-data` (`main`):** Seluruh korpus WBS 5.5.3 sudah terintegrasi penuh di path **`data/knowledge-base/`** (PR #3); berkas placeholder `.gitkeep` telah dihapus.
+* **Sinkronisasi ke Repo AI (`javara-events-ai`):** Salin konten dari subdirektori `public/` dan `dummy/` ke repositori `javara-events-ai` sesuai path builder indeks RAG aktif di `javara-events-ai`, dengan **tetap mengecualikan** `README.md` dan `sources/source-register.md` dari indeks pencarian percakapan pengguna.
 
 ```text
 data/knowledge-base/

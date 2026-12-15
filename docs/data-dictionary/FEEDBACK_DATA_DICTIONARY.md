@@ -1,17 +1,17 @@
 # KAMUS DATA DATASET FEEDBACK SENTIMEN SINTETIS (WBS 5.5.2)
 
-**WBS:** 5.5.2 · Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran  
-**Proyek:** Javara - Event Management & AI-Powered Promotional Content  
-**Tim Capstone:** A26-CS286 (Program Asah 2026 led by Dicoding supported by GoTo)  
-**Mitra UMKM:** Javara (Food and Beverage / Artisan Pangan Lokal Indonesia)  
-**Penyusun:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist  
-**Referensi Kontrak & Tugas:** `contracts/DATA_CONTRACT.md` (v1.2.0), `api-contract.md` (v1.2-draft), & Spesifikasi WBS `5.5.2`  
-**Tanggal Rilis:** 5 Desember 2026  
-**Versi Dokumen:** 1.0.0  
+**WBS:** 5.5.2 · Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran<br>
+**Proyek:** Javara - Event Management & AI-Powered Promotional Content<br>
+**Tim Capstone:** A26-CS286 (Program Asah 2026 led by Dicoding supported by GoTo)<br>
+**Mitra UMKM:** Javara (Food and Beverage / Artisan Pangan Lokal Indonesia)<br>
+**Penyusun:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist<br>
+**Referensi Kontrak & Tugas:** `contracts/DATA_CONTRACT.md` (v1.2.0), `api-contract.md` (v1.2-draft), & Spesifikasi WBS `5.5.2`<br>
+**Tanggal Rilis:** 5 Desember 2026<br>
+**Versi Dokumen:** 1.0.0<br>
 **Klasifikasi:** Data Sintetis (*Synthetic Sentiment Dataset for Model Training & Evaluation*)
 
 > [!IMPORTANT]
-> **Pernyataan Keterbatasan & Pelabelan Data Sintetis (WBS 12.2.3):**  
+> **Pernyataan Keterbatasan & Pelabelan Data Sintetis (WBS 12.2.3):**<br>
 > Seluruh 400 baris ulasan peserta pada dataset WBS 5.5.2 ini merupakan **data sintetis (*synthetic*)** yang disusun secara terprogram (`seed=42`) untuk kebutuhan pelatihan, eksperimen, dan pengujian model klasifikasi sentimen biner (`positive` / `negative`). Dataset ini **bukan** ulasan aktual peserta kegiatan UMKM Javara, tidak memuat informasi pribadi nyata, serta **terpisah secara tegas** dari `data/clean/feedbacks_clean.csv` (artefak Sprint 1 untuk *database seeding* Back-End dan simulasi dashboard).
 
 ---
