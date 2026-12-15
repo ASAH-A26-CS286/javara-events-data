@@ -1,6 +1,6 @@
-# Javara Event Management & AI-Powered Promotional Content — Data Science Repository
+# javara-events-data
 
-Repositori pusat artefak Data Science (**Tim A26-CS286**, Program **Asah 2026 led by Dicoding supported by GoTo**) untuk studi kasus mitra UMKM **Javara** (*Food & Beverage / Artisan Pangan Lokal Indonesia*, *Flagship Store* Kemang, Jakarta Selatan).
+Repositori pusat artefak Data Science untuk **Javara Events** (**Tim A26-CS286**, Program **Asah 2026 led by Dicoding supported by GoTo**), prototype untuk use case *Event Management & AI-Powered Promotional Content* dari mitra UMKM **Javara** (*Food & Beverage / Artisan Pangan Lokal Indonesia*, *Flagship Store* Kemang, Jakarta Selatan).
 
 - **Penanggung Jawab Data & Wrangling:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`)
 - **Penanggung Jawab Analisis & Dashboard:** Ahmad Zaky Alfuady (`DS355B6Y0109`)
