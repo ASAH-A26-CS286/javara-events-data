@@ -38,11 +38,11 @@ Seluruh metrik disimpan dalam **skala rasio `0–1` (4 desimal)** pada lapisan d
 
 | Metrik | Rumus & Guard Clause | Nilai Aktual (`data/clean/`) | Tampilan UI (%) |
 | --- | --- | :---: | :---: |
-| `fill_rate` | `round(total_registrations / target_participants, 4)` (`null` jika target `<= 0`) | `0.9186` | 91.86% |
-| `attendance_rate` | `round(total_attendances / total_registrations, 4)` (mengecualikan `cancelled`) | `0.8086` | 80.86% |
-| `achievement_rate` | `round(total_attendances / target_participants, 4)` (`null` jika target `<= 0`) | `0.7340` | 73.40% |
-| `no_show_rate` | `round(1.0 - attendance_rate, 4)` (mengecualikan `cancelled`) | `0.1914` | 19.14% |
-| `positive_feedback_rate` | `round(positive / (total_feedbacks - unclassified), 4)` | `0.8284` | 82.84% |
+| `fill_rate` | `round(total_registrations / target_participants, 4)` (`null` jika target `<= 0`) | `0.9186` | 91,86% |
+| `attendance_rate` | `round(total_attendances / total_registrations, 4)` (mengecualikan `cancelled`) | `0.8086` | 80,86% |
+| `achievement_rate` | `round(total_attendances / target_participants, 4)` (`null` jika target `<= 0`) | `0.7340` | 73,40% |
+| `no_show_rate` | `round(1.0 - attendance_rate, 4)` (mengecualikan `cancelled`) | `0.1914` | 19,14% |
+| `positive_feedback_rate` | `round(positive / (total_feedbacks - unclassified), 4)` | `0.8284` | 82,84% |
 
 ---
 
@@ -51,14 +51,14 @@ Seluruh metrik disimpan dalam **skala rasio `0–1` (4 desimal)** pada lapisan d
 1. **Pembangkitan & Kontrak (`WBS 5.1.1` & `5.1.2`):** [scripts/generate_synthetic_data.py](scripts/generate_synthetic_data.py) membangkitkan 4 tabel mentah pada rentang Januari 2025–Desember 2026 (tanggal acuan 28 November 2026) dengan injeksi anomali terencana 1–3% per jenis (`28.188` baris total). Spesifikasi tipe, enum `snake_case`, dan kardinalitas dikunci di [contracts/data_contract.json](contracts/data_contract.json), [contracts/DATA_CONTRACT.md](contracts/DATA_CONTRACT.md), dan [docs/data-dictionary/DATA_DICTIONARY.md](docs/data-dictionary/DATA_DICTIONARY.md).
 2. **Audit Kualitas (`WBS 5.2.1`):** [scripts/assess_data.py](scripts/assess_data.py) memeriksa 5 dimensi kualitas (kelengkapan, keunikan, integritas relasional, validitas skema, serta akurasi batas bisnis) dan mendeteksi `1.869` temuan anomali, terdokumentasi di [docs/reports/DATA_ASSESSMENT_REPORT.md](docs/reports/DATA_ASSESSMENT_REPORT.md).
 3. **Pembersihan Deterministik (`WBS 5.2.2`):** [scripts/clean_data.py](scripts/clean_data.py) membersihkan seluruh anomali secara idempoten dari **`28.188` baris mentah menjadi `27.188` baris bersih** (`-1.000` baris dihapus; `events`: `327 -> 320`, `registrations`: `11.433 -> 11.042`, `attendances`: `11.028 -> 10.664`, `feedbacks`: `5.400 -> 5.162`) dan mencatat **`1.914` tindakan pembersihan** ke [data/clean/cleaning_log.csv](data/clean/cleaning_log.csv) dengan `0` error integritas relasional. Rincian lengkap tersedia di [docs/reports/DATA_CLEANING_REPORT.md](docs/reports/DATA_CLEANING_REPORT.md).
-4. **Penjagaan Kualitas Otomatis (`WBS 12.1.4`):** Seluruh kontrak skema, keunikan PK/FK, paritas 5 metrik, determinisme cleaning, dataset intent/sentiment, dan struktur knowledge base diverifikasi otomatis oleh [scripts/validate_data_contract.py](scripts/validate_data_contract.py) dan `7` suite `pytest` (`30` tes) di [tests/](tests/) melalui GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) bersama linter `ruff`.
+4. **Penjagaan Kualitas Otomatis (`WBS 12.1.4`):** Seluruh kontrak skema, keunikan PK/FK, paritas 5 metrik, determinisme cleaning, dataset intent/sentiment, dan struktur knowledge base diverifikasi otomatis oleh [scripts/validate_data_contract.py](scripts/validate_data_contract.py) dan `7` suite `pytest` (`30` tes) di [tests/](tests/) melalui GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) bersama linter `ruff`. CI juga menjalankan ulang 5 skrip generator dan gagal bila isi `data/` berubah, sehingga reproducibility dataset terjaga di setiap PR.
 
 ---
 
 ## 4. Hasil Analisis EDA dan Prototipe Dashboard
 
 Analisis eksplorasi (`WBS 5.3.2`) dijalankan pada [notebooks/5.3.2-eda-business-analysis.ipynb](notebooks/5.3.2-eda-business-analysis.ipynb) dan [scripts/run_eda_analysis.py](scripts/run_eda_analysis.py), menghasilkan `8` grafik dan `6` tabel agregasi di [outputs/eda/](outputs/eda/) serta laporan [docs/reports/5.3.2-eda-business-analysis.md](docs/reports/5.3.2-eda-business-analysis.md):
-- **Performa Keseluruhan:** Dari **`320` event** (`12.020` target kapasitas, `11.042` pendaftar, `8.823` peserta hadir), terdapat **`115` event (`35,9%`)** dengan kondisi *overbooking* (`fill_rate > 1.0`), namun hanya **`19` event** yang mencapai `achievement_rate >= 1.0` karena rata-rata `no_show_rate` mencapai `19.14%`.
+- **Performa Keseluruhan:** Dari **`320` event** (`12.020` target kapasitas, `11.042` pendaftar, `8.823` peserta hadir), terdapat **`115` event (`35,9%`)** dengan kondisi *overbooking* (`fill_rate > 1.0`), namun hanya **`19` event** yang mencapai `achievement_rate >= 1.0` karena rata-rata `no_show_rate` mencapai `19,14%`.
 - **Perbandingan Lokasi:** **`214` event (`66,9%`)** berlangsung di `javara_store_kemang` dengan `fill_rate` lebih tinggi (`0.9239` vs `0.9079`), sedangkan **`106` event (`33,1%`)** di `partner_location` unggul pada `attendance_rate` (`0.8364` vs `0.7950`) dan `achievement_rate` (`0.7594` vs `0.7215`).
 - **Tema & Kolaborator:** Tema `workshop_tasting` memimpin `fill_rate` (`0.9513`) dan `achievement_rate` (`0.7968`), sedangkan `shop` memimpin `positive_feedback_rate` (`0.8423`). Antar-kolaborator berada pada rentang sempit `80,40%–85,40%`.
 - **Prototipe Dashboard (`WBS 5.4.1`):** [outputs/dashboard-prototype/index.html](outputs/dashboard-prototype/index.html) (bersama [outputs/dashboard-prototype/dashboard_data.json](outputs/dashboard-prototype/dashboard_data.json) dan spesifikasi [docs/data-science/5.4.1-dashboard-prototype-spec.md](docs/data-science/5.4.1-dashboard-prototype-spec.md)) menyajikan `4` filter sinkron, `9` kartu KPI, `7` visualisasi, dan fungsi `safeRatio` (`N/A` bila penyebut `<= 0`). Spesifikasi ini diintegrasikan ke antarmuka web (`React + Vite 8 + TypeScript`) melalui endpoint Back-End `GET /api/v1/dashboard/summary` $\rightarrow$ `/admin/dashboard` sesuai definisi rumus KPI DS, sedangkan uji pencocokan angka live terhadap notebook masih menunggu sinkronisasi kredensial admin dari tim BE/FE.
@@ -85,8 +85,13 @@ Untuk mengevaluasi kesiapan model sentimen secara adil dan bebas kebocoran data,
 | Zero-shot `0xrsydn/nuansa-base` | `cc-by-sa-4.0` | `0.8806` ± `0.0346` | `0.8812` | `422.48` | `111.68` | `117/320` jatuh ke `neutral` pada mode 3-kelas (belum live) |
 | Zero-shot `0xrsydn/nuansa-large` | `cc-by-sa-4.0` | `0.9312` ± `0.0377` | `0.9313` | `1279.20` | `464.46` | `rss_after_mb = 3552.87`, `115/320` `neutral` top-1 (belum live) |
 
+> **Catatan perbandingan dengan README `javara-events-ai`:** model yang live adalah varian PR #20 (`tfidf-logreg-sentiment-v1`). README `javara-events-ai` mencatat CV Macro F1 model yang sama sebesar `0.714`, sedangkan tabel di atas `0.6865`. Selisihnya berasal dari pembagian fold: `javara-events-ai` memakai `StratifiedGroupKFold(n_splits=5)` tanpa *shuffle*, sedangkan benchmark ini memakai `shuffle=True, random_state=42` agar kelima kandidat diuji pada fold yang sama. Rincian ada di [docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md](docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md).
+
 **Status Operasional & Validasi Terkini:**
-- **Status Integrasi Repo AI & Cloud Run:** Branch `main` pada `javara-events-ai` (`9df17aa`) sudah menggabungkan PR `#20` (`FeatureUnion + LogReg C=0.5`, CV Macro F1 `0.6865`, `scikit-learn>=1.9.1,<1.10`, `uv.lock=1.9.1`, serta startup `lifespan` aktif untuk `/health`). Layanan Cloud Run saat ini dikonfigurasi pada **`1 vCPU (1000m)`, `512 MiB` RAM, `concurrency 80` request per instance, `timeout 300 detik`** — cukup untuk model TF-IDF ringan, sementara model transformer (`IndoBERT` / `Nuansa`) baru pada tahap benchmark eksperimental (**belum live di Cloud Run**) dan membutuhkan upgrade kapasitas memori ke `2–4 GiB` bila diadopsi di masa depan.
+- **Status Integrasi Repo AI & Cloud Run:**
+  - Varian PR #20 (`FeatureUnion` + `LogReg C=0.5`) sudah ada di `main` `javara-events-ai` dan live di Cloud Run. Model dimuat saat startup, dan `/health` melaporkan `sentiment: true`.
+  - Service AI di Cloud Run berjalan dengan **1 vCPU, 512 MiB RAM**, concurrency 80, dan timeout 300 detik. Kapasitas ini cukup untuk model TF-IDF.
+  - Model transformer (IndoBERT / Nuansa) unggul pada benchmark, tapi **belum live**: model ini butuh RAM 2–4 GiB, sehingga baru menjadi opsi pengembangan lanjutan.
 - **Status Validasi Manual (`WBS 9.1.1` — Selesai):** Evaluasi `40` sampel sintetis terstratifikasi (`20` positif / `20` negatif sumber) oleh 2 penilai independen (`Krisna` dan `Zaky`) telah **selesai**: kesepakatan antarpenilai mencapai **`40/40` (`kappa = 1.0000`)**, kecocokan konsensus terhadap label sumber pada subset biner mencapai **`39/39` (`100%`, `kappa = 1.0000`)**, dan `1` sampel (`MV-012`, sumber `negative` / `implicit` / `overall_experience`) disepakati sebagai `needs_review` (`ambiguous`). Catatan jujur: penilai `Zaky` memiliki *partial prior exposure* terhadap beberapa contoh teks saat pembahasan dataset sebelumnya, dan hasil ini hanya mencakup data sintetis (`n=40`, belum validasi peserta nyata). Lihat laporan lengkap di [docs/reports/wbs-9-1-1-manual-validation-report.md](docs/reports/wbs-9-1-1-manual-validation-report.md).
 
 ---
@@ -95,7 +100,7 @@ Untuk mengevaluasi kesiapan model sentimen secara adil dan bebas kebocoran data,
 
 ```text
 javara-events-data/
-├── .github/workflows/ci.yml               # CI quality gate: ruff check, ruff format, contract validator, pytest
+├── .github/workflows/ci.yml               # CI quality gate: ruff, pytest, validasi kontrak, cek reproducibility
 ├── contracts/                             # Kontrak skema & formula metrik v1.2.0
 ├── data/
 │   ├── raw/                               # 4 CSV mentah (28.188 baris, arsip anomali)
@@ -121,8 +126,11 @@ javara-events-data/
 
 ### Menjalankan Pipeline & Pengujian Lokal
 
+Prasyarat: **Python 3.12** (sesuai [.python-version](.python-version) yang juga dipakai CI).
+
 ```bash
 python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt -r requirements-dev.txt
 python scripts/validate_data_contract.py
 ruff check .
