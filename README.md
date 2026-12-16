@@ -7,7 +7,7 @@ Repositori pusat artefak Data Science untuk **Javara Events** (**Tim A26-CS286**
 > Bagian dari **Javara Events** (Capstone Asah 2026, Tim **A26-CS286**):
 > [web](https://github.com/ASAH-A26-CS286/javara-events-web) · [api](https://github.com/ASAH-A26-CS286/javara-events-api) · [ai](https://github.com/ASAH-A26-CS286/javara-events-ai) · [data](https://github.com/ASAH-A26-CS286/javara-events-data) · Live: [asah-a26-cs286.web.app](https://asah-a26-cs286.web.app) (dashboard di `/admin/dashboard`, perlu login admin) · PIC: **Krisna Indra Sakti Wibowo Nugroho** (Data & Wrangling, `DS002B6Y1898`) · **Ahmad Zaky Alfuady** (Analisis & Dashboard, `DS355B6Y0109`)
 
-**Kontrak Acuan:** Kontrak Data & Kamus Data **v1.2.0** (28 November 2026), selaras dengan Kontrak API **v1.2-draft** dan WBS **v3.2**.
+**Kontrak Acuan:** Kontrak Data & Kamus Data **v1.2.0** (28 November 2026), selaras dengan Kontrak API **v1.2** dan WBS **v3.2**.
 
 > [!IMPORTANT]
 > Seluruh data event, pendaftaran, kehadiran, feedback peserta, dataset intent (`600` baris), dan dataset sentimen (`400` baris) di repositori ini merupakan **data sintetis (*synthetic*)** yang dibangkitkan secara deterministik (`seed=42`) untuk pengembangan, pengujian, dan simulasi sistem. Angka metrik dashboard, performa model, dan temuan analitik **belum menggambarkan kinerja operasional nyata UMKM Javara** sebelum divalidasi dengan data lapangan.
