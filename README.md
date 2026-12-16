@@ -2,213 +2,168 @@
 
 Repositori pusat artefak Data Science (**Tim A26-CS286**, Program **Asah 2026 led by Dicoding supported by GoTo**) untuk studi kasus mitra UMKM **Javara** (*Food & Beverage / Artisan Pangan Lokal Indonesia*, *Flagship Store* Kemang, Jakarta Selatan).
 
-* **Penanggung Jawab Data & Wrangling:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`)
-* **Penanggung Jawab Analisis & Dashboard:** Ahmad Zaky Alfuady (`DS355B6Y0109`)
-* **Spesifikasi Kontrak Acuan:** Kontrak Data & Kamus Data **v1.2.0** (28 November 2026), disinkronkan dengan Kontrak API **v1.2-draft** (26 November 2026) dan WBS **v3.2**.
+- **Penanggung Jawab Data & Wrangling:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`)
+- **Penanggung Jawab Analisis & Dashboard:** Ahmad Zaky Alfuady (`DS355B6Y0109`)
+- **Kontrak Acuan:** Kontrak Data & Kamus Data **v1.2.0** (28 November 2026), selaras dengan Kontrak API **v1.2-draft** dan WBS **v3.2**.
 
 > [!IMPORTANT]
-> **Pernyataan Keterbatasan & Pelabelan Data Sintetis (WBS 12.2.3):**  
-> Seluruh data event, pendaftaran, kehadiran, feedback peserta, serta dataset klasifikasi intent di dalam repositori ini merupakan **data sintetis (*synthetic*)** yang dibangkitkan secara deterministik dari asumsi internal tim untuk kebutuhan pengembangan, pengujian, dan simulasi sistem. Seluruh angka metrik dashboard, performa model, dan temuan analitik yang diturunkan dari data ini **belum menggambarkan perilaku aktual peserta maupun hasil operasional nyata UMKM Javara**, dan wajib divalidasi kembali menggunakan data produksi lapangan.
+> Seluruh data event, pendaftaran, kehadiran, feedback peserta, dataset intent (`600` baris), dan dataset sentimen (`400` baris) di repositori ini merupakan **data sintetis (*synthetic*)** yang dibangkitkan secara deterministik (`seed=42`) untuk pengembangan, pengujian, dan simulasi sistem. Angka metrik dashboard, performa model, dan temuan analitik **belum menggambarkan kinerja operasional nyata UMKM Javara** sebelum divalidasi dengan data lapangan.
 
 ---
 
-## 1. Peran Data, Sumber & Asumsi Pembangkitan
+## 1. Masalah UMKM dan Peran Data
 
-### 1.1. Peran Lintas Divisi Tim A26-CS286
-* **Back-End (`javara-events-api` — Bardana Eka Nugraha):** Memanfaatkan Kontrak Data [contracts/data_contract.json](contracts/data_contract.json) dan dataset bersih [data/clean/](data/clean/) untuk skema Prisma ORM/PostgreSQL, validasi skema Joi, *database seeding* (`prisma db seed`), serta endpoint agregasi metrik dashboard dan antrean backfill sentimen (`/predict-sentiment/batch`).
-* **Next-Gen AI (`javara-events-ai` — Aminadab Yunus & Naufal Falah):** Memanfaatkan dataset berlabel [data/intent/](data/intent/) dan kamus [docs/data-dictionary/INTENT_DATA_DICTIONARY.md](docs/data-dictionary/INTENT_DATA_DICTIONARY.md) untuk melatih model klasifikasi intent 5 kelas (*Main Quest*, WBS 6) serta memvalidasi *routing* chatbot "Tanya Javara".
-* **Front-End (`javara-events-web` — Farrel Danendra Rifqi):** Mengonsumsi nilai enum `snake_case` serta rasio metrik `0–1` untuk tampilan katalog event, kalender kegiatan, grafik dashboard performa, dan panel sentimen peserta.
-* **Data Science (`javara-events-data` — Krisna & Zaky):** Mengelola kontrak & kamus data, pembangkitan data sintetis, audit kualitas 5 dimensi, pipeline pembersihan deterministik, eksplorasi analitik (EDA), dan penyediaan dataset latih AI.
+Javara menyelenggarakan kegiatan edukasi pangan, lokakarya (*workshop*), dan kolaborasi artisan di *Flagship Store* Kemang maupun lokasi mitra. Pengelolaan event menghadapi empat kendala utama: pencatatan pendaftaran dan kehadiran yang masih terpisah, belum tersedianya metrik baku untuk mengevaluasi keterisian dan ketidakhadiran (*no-show*), kesulitan menelaah ratusan ulasan peserta pasca-acara, serta kebutuhan basis pengetahuan terstruktur untuk menjawab pertanyaan calon peserta melalui chatbot.
 
-### 1.2. Sumber & Asumsi Pembangkitan Data Sintetis
-Seluruh dataset dibangkitkan secara terprogram dengan **`random.seed(42)`** dan format karakter **UTF-8** tanpa baris komentar `#` di baris awal CSV agar kompatibel langsung dengan `pandas.read_csv()` dan seeder basis data:
-* **Rentang Waktu & Jam Operasional:** Periode pelaksanaan kegiatan membentang dari **Januari 2025 hingga Desember 2026** (tanggal referensi status: **28 November 2026**), berlangsung pada jam operasional wajar **09.00–19.00 WIB (`02:00–12:00 UTC`)**. Seluruh timestamp disimpan dalam format **ISO 8601 UTC (`Z`)**, mendukung variasi milidetik opsional `.sssZ` dari `Date.toISOString()`, sementara tampilan antarmuka pengguna menggunakan **WIB (`Asia/Jakarta`, UTC+7)**.
-* **Skema Relasional 4 Entitas (28 Kolom Total):**
-  * `events` (10 kolom): PK `event_id` (`EVT-YYYYMMDD-XXX`), mencakup 5 tema pilar (`shop`, `eat`, `learn`, `artisan_collab`, `workshop_tasting`), 2 tipe lokasi (`javara_store_kemang` 65% vs `partner_location` 35%), serta 5 siklus status (`draft`, `published`, `ongoing`, `completed`, `cancelled`).
-  * `registrations` (6 kolom): PK `registration_id` (`REG-YYYYMMDD-XXXX`), batasan unik `(event_id, user_contact)`, dan `telegram_chat_id` *nullable* (~45% *opt-in*).
-  * `attendances` (5 kolom): PK `attendance_id` (`ATT-YYYYMMDD-XXXX`), relasi unik 1:1 terhadap `registration_id` pada event `completed` dan `ongoing`.
-  * `feedbacks` (7 kolom): PK `feedback_id` (`FDB-YYYYMMDD-XXXX`), relasi unik 1:1 untuk peserta hadir (`is_attended = true`) pada event `completed`, dilengkapi kolom `sentiment` (`positive`, `negative`, atau kosong/`unclassified`) dan `confidence` (`[0.0, 1.0]`). Menyisakan ~1,5% baris `unclassified` sah (`null`, `null`) untuk menguji antrean backfill, dengan catatan 18 template teks pada `feedbacks_raw.csv` **khusus untuk simulasi dashboard & seeding**, bukan untuk melatih model sentimen NLP.
-* **Dataset Intent Chatbot (`WBS 5.5.1`):** **600 ujaran** bahasa Indonesia (3 gaya bahasa merata: `formal`, `informal`, `typo_slang`) dalam 200 cluster semantik (40 cluster per kelas) dengan 5 label baku sesuai Kontrak API v1.2-draft: `tanya_event`, `cara_daftar`, `info_javara`, `hubungi_admin`, dan `di_luar_konteks`.
+Peran Data Science dalam solusi tim A26-CS286 mencakup empat pilar:
+1. **Standardisasi Skema & Kualitas Data:** Menyusun kontrak data 4 entitas (`events`, `registrations`, `attendances`, `feedbacks`), kamus data, audit kualitas 5 dimensi, dan pipeline pembersihan deterministik.
+2. **Analitik Bisnis & Dashboard KPI:** Menjawab pertanyaan bisnis operasional melalui EDA dan menyediakan prototipe dashboard interaktif untuk menyelaraskan integrasi Back-End (`/api/v1/dashboard/summary`) dan Front-End (`/admin/dashboard`).
+3. **Dataset & Evaluasi Model NLP:** Menyediakan dataset klasifikasi intent 5 kelas (`WBS 5.5.1`) dan dataset sentimen biner (`WBS 5.5.2`) bebas kebocoran klaster, serta menyusun benchmark objektif model sentimen (`WBS 9`).
+4. **Korpus Pengetahuan RAG (`WBS 5.5.3`):** Menyusun basis pengetahuan informasi publik resmi Javara yang dipisahkan tegas dari FAQ simulasi untuk layanan tanya-jawab chatbot.
 
 ---
 
-## 2. Struktur Direktori Repositori
+## 2. Pertanyaan Bisnis dan Definisi Metrik
+
+Analisis Data Science diarahkan untuk menjawab **7 pertanyaan bisnis** utama pada [docs/data-science/business-questions-and-metrics.md](docs/data-science/business-questions-and-metrics.md):
+1. Bagaimana tingkat keterisian pendaftaran setiap event (`fill_rate`)?
+2. Bagaimana tingkat kehadiran peserta dari total pendaftar (`attendance_rate`)?
+3. Apakah jumlah peserta hadir sudah mencapai target kapasitas event (`achievement_rate`)?
+4. Berapa proporsi pendaftar yang tidak hadir setelah mendaftar (`no_show_rate`)?
+5. Bagaimana tanggapan peserta terhadap pelaksanaan event (`positive_feedback_rate`)?
+6. Bagaimana perbandingan performa antara `javara_store_kemang` dan `partner_location`?
+7. Tema event dan kolaborator mana yang memperoleh tanggapan peserta lebih tinggi?
+
+Seluruh metrik disimpan dalam **skala rasio `0–1` (4 desimal)** pada lapisan data dan API, lalu dikonversi ke persentase (`%`) hanya pada antarmuka pengguna:
+
+| Metrik | Rumus & Guard Clause | Nilai Aktual (`data/clean/`) | Tampilan UI (%) |
+| --- | --- | :---: | :---: |
+| `fill_rate` | `round(total_registrations / target_participants, 4)` (`null` jika target `<= 0`) | `0.9186` | 91,86% |
+| `attendance_rate` | `round(total_attendances / total_registrations, 4)` (mengecualikan `cancelled`) | `0.8086` | 80,86% |
+| `achievement_rate` | `round(total_attendances / target_participants, 4)` (`null` jika target `<= 0`) | `0.7340` | 73,40% |
+| `no_show_rate` | `round(1.0 - attendance_rate, 4)` (mengecualikan `cancelled`) | `0.1914` | 19,14% |
+| `positive_feedback_rate` | `round(positive / (total_feedbacks - unclassified), 4)` | `0.8284` | 82,84% |
+
+---
+
+## 3. Data Wrangling dan Jaminan Kualitas Data
+
+1. **Pembangkitan & Kontrak (`WBS 5.1.1` & `5.1.2`):** [scripts/generate_synthetic_data.py](scripts/generate_synthetic_data.py) membangkitkan 4 tabel mentah pada rentang Januari 2025–Desember 2026 (tanggal acuan 28 November 2026) dengan injeksi anomali terencana 1–3% per jenis (`28.188` baris total). Spesifikasi tipe, enum `snake_case`, dan kardinalitas dikunci di [contracts/data_contract.json](contracts/data_contract.json), [contracts/DATA_CONTRACT.md](contracts/DATA_CONTRACT.md), dan [docs/data-dictionary/DATA_DICTIONARY.md](docs/data-dictionary/DATA_DICTIONARY.md).
+2. **Audit Kualitas (`WBS 5.2.1`):** [scripts/assess_data.py](scripts/assess_data.py) memeriksa 5 dimensi kualitas (kelengkapan, keunikan, integritas relasional, validitas skema, serta akurasi batas bisnis) dan mendeteksi `1.869` temuan anomali, terdokumentasi di [docs/reports/DATA_ASSESSMENT_REPORT.md](docs/reports/DATA_ASSESSMENT_REPORT.md).
+3. **Pembersihan Deterministik (`WBS 5.2.2`):** [scripts/clean_data.py](scripts/clean_data.py) membersihkan seluruh anomali secara idempoten dari **`28.188` baris mentah menjadi `27.188` baris bersih** (`-1.000` baris dihapus; `events`: `327 -> 320`, `registrations`: `11.433 -> 11.042`, `attendances`: `11.028 -> 10.664`, `feedbacks`: `5.400 -> 5.162`) dan mencatat **`1.914` tindakan pembersihan** ke [data/clean/cleaning_log.csv](data/clean/cleaning_log.csv) dengan `0` error integritas relasional. Rincian lengkap tersedia di [docs/reports/DATA_CLEANING_REPORT.md](docs/reports/DATA_CLEANING_REPORT.md).
+4. **Penjagaan Kualitas Otomatis (`WBS 12.1.4`):** Seluruh kontrak skema, keunikan PK/FK, paritas 5 metrik, determinisme cleaning, dataset intent/sentiment, dan struktur knowledge base diverifikasi otomatis oleh [scripts/validate_data_contract.py](scripts/validate_data_contract.py) dan `7` suite `pytest` (`30` tes) di [tests/](tests/) melalui GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) bersama linter `ruff`. CI juga menjalankan ulang 5 skrip generator dan gagal bila isi `data/` berubah, sehingga reproducibility dataset terjaga di setiap PR.
+
+---
+
+## 4. Hasil Analisis EDA dan Prototipe Dashboard
+
+Analisis eksplorasi (`WBS 5.3.2`) dijalankan pada [notebooks/5.3.2-eda-business-analysis.ipynb](notebooks/5.3.2-eda-business-analysis.ipynb) dan [scripts/run_eda_analysis.py](scripts/run_eda_analysis.py), menghasilkan `8` grafik dan `6` tabel agregasi di [outputs/eda/](outputs/eda/) serta laporan [docs/reports/5.3.2-eda-business-analysis.md](docs/reports/5.3.2-eda-business-analysis.md):
+- **Performa Keseluruhan:** Dari **`320` event** (`12.020` target kapasitas, `11.042` pendaftar, `8.823` peserta hadir), terdapat **`115` event (`35,9%`)** dengan kondisi *overbooking* (`fill_rate > 1.0`), namun hanya **`19` event** yang mencapai `achievement_rate >= 1.0` karena rata-rata `no_show_rate` mencapai `19,14%`.
+- **Perbandingan Lokasi:** **`214` event (`66,9%`)** berlangsung di `javara_store_kemang` dengan `fill_rate` lebih tinggi (`0.9239` vs `0.9079`), sedangkan **`106` event (`33,1%`)** di `partner_location` unggul pada `attendance_rate` (`0.8364` vs `0.7950`) dan `achievement_rate` (`0.7594` vs `0.7215`).
+- **Tema & Kolaborator:** Tema `workshop_tasting` memimpin `fill_rate` (`0.9513`) dan `achievement_rate` (`0.7968`), sedangkan `shop` memimpin `positive_feedback_rate` (`0.8423`). Antar-kolaborator berada pada rentang sempit `80,40%–85,40%`.
+- **Prototipe Dashboard (`WBS 5.4.1`):** [outputs/dashboard-prototype/index.html](outputs/dashboard-prototype/index.html) (bersama [outputs/dashboard-prototype/dashboard_data.json](outputs/dashboard-prototype/dashboard_data.json) dan spesifikasi [docs/data-science/5.4.1-dashboard-prototype-spec.md](docs/data-science/5.4.1-dashboard-prototype-spec.md)) menyajikan `4` filter sinkron, `9` kartu KPI, `7` visualisasi, dan fungsi `safeRatio` (`N/A` bila penyebut `<= 0`). Spesifikasi ini diintegrasikan ke antarmuka web (`React + Vite 8 + TypeScript`) melalui endpoint Back-End `GET /api/v1/dashboard/summary` $\rightarrow$ `/admin/dashboard` sesuai definisi rumus KPI DS, sedangkan uji pencocokan angka live terhadap notebook masih menunggu sinkronisasi kredensial admin dari tim BE/FE.
+
+---
+
+## 5. Penyediaan Dataset untuk Tim Gen AI
+
+1. **Dataset Intent Chatbot (`WBS 5.5.1`):** `600` ujaran Bahasa Indonesia (`450` latih di [data/intent/intent_train.csv](data/intent/intent_train.csv) dan `150` uji di [data/intent/intent_test.csv](data/intent/intent_test.csv)) terbagi merata ke dalam 5 kelas baku (`tanya_event`, `cara_daftar`, `info_javara`, `hubungi_admin`, `di_luar_konteks`) dengan `0` kebocoran `cluster_id`. Dokumentasi lengkap: [docs/data-dictionary/INTENT_DATA_DICTIONARY.md](docs/data-dictionary/INTENT_DATA_DICTIONARY.md).
+2. **Dataset Feedback Sentimen (`WBS 5.5.2`):** `400` ulasan sintetis seimbang (`200` `positive`, `200` `negative`, `100` klaster semantik unik) yang dipecah 80:20 berbasis klaster menjadi `320` baris latih (`80` klaster) di [data/sentiment/feedback_train.csv](data/sentiment/feedback_train.csv) dan `80` baris uji (`20` klaster) di [data/sentiment/feedback_test.csv](data/sentiment/feedback_test.csv) dengan `0` overlap klaster maupun teks. Rincian skema & validasi tersedia di [docs/data-dictionary/FEEDBACK_DATA_DICTIONARY.md](docs/data-dictionary/FEEDBACK_DATA_DICTIONARY.md) dan [docs/reports/FEEDBACK_DATASET_REPORT.md](docs/reports/FEEDBACK_DATASET_REPORT.md).
+3. **Knowledge Base RAG (`WBS 5.5.3`):** Korpus informasi publik resmi Javara (`public/`) dipisahkan secara ketat dari FAQ simulasi event (`dummy/`) di [data/knowledge-base/](data/knowledge-base/) beserta register verifikasi sumber URL pada [data/knowledge-base/sources/source-register.md](data/knowledge-base/sources/source-register.md).
+
+---
+
+## 6. Pemodelan dan Benchmark Sentimen (WBS 9)
+
+Untuk mengevaluasi kesiapan model sentimen secara adil dan bebas kebocoran data, dilakukan benchmark 5 kandidat pada `feedback_train.csv` (`n = 320`, `80` klaster) menggunakan **5-fold `StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)`** tanpa pernah menyentuh `feedback_test.csv` untuk pelatihan maupun pemilihan kandidat:
+
+| Kandidat Model | Lisensi | Fold Macro F1 (Mean ± Std) | OOF Accuracy | Disk (MB) | CPU Batch=1 p50 (ms) | Catatan Teknis |
+| --- | --- | :---: | :---: | :---: | :---: | --- |
+| Baseline PR #6 (`TF-IDF` + `LogReg C=0.1`) | Internal | `0.6650` ± `0.0527` | `0.6656` | `0.0191` | `1.566` | Skrip pelatihan utama di [scripts/sentiment/train.py](scripts/sentiment/train.py) |
+| Varian PR #20 (`FeatureUnion` + `LogReg C=0.5`) | Internal | `0.6865` ± `0.0518` | `0.6875` | `0.1917` | `3.763` | Ter-merge di `javara-events-ai:main`; McNemar vs PR #6 `p = 0.2649` |
+| Fine-tuned `indobenchmark/indobert-base-p1` | `mit` | `0.8806` ± `0.0693` | `0.8812` | `475.41` | `261.11` | `rss_after_mb = 2218.12`, eksperimental (belum live di Cloud Run) |
+| Zero-shot `0xrsydn/nuansa-base` | `cc-by-sa-4.0` | `0.8806` ± `0.0346` | `0.8812` | `422.48` | `111.68` | `117/320` jatuh ke `neutral` pada mode 3-kelas (belum live) |
+| Zero-shot `0xrsydn/nuansa-large` | `cc-by-sa-4.0` | `0.9312` ± `0.0377` | `0.9313` | `1279.20` | `464.46` | `rss_after_mb = 3552.87`, `115/320` `neutral` top-1 (belum live) |
+
+> **Catatan perbandingan dengan README `javara-events-ai`:** model yang live adalah varian PR #20 (`tfidf-logreg-sentiment-v1`). README `javara-events-ai` mencatat CV Macro F1 model yang sama sebesar `0.714`, sedangkan tabel di atas `0.6865`. Selisihnya berasal dari pembagian fold: `javara-events-ai` memakai `StratifiedGroupKFold(n_splits=5)` tanpa *shuffle*, sedangkan benchmark ini memakai `shuffle=True, random_state=42` agar kelima kandidat diuji pada fold yang sama. Rincian ada di [docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md](docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md).
+
+**Status Operasional & Validasi Terkini:**
+- **Status Integrasi Repo AI & Cloud Run:**
+  - Varian PR #20 (`FeatureUnion` + `LogReg C=0.5`) sudah ada di `main` `javara-events-ai` dan live di Cloud Run. Model dimuat saat startup, dan `/health` melaporkan `sentiment: true`.
+  - Service AI di Cloud Run berjalan dengan **1 vCPU, 512 MiB RAM**, concurrency 80, dan timeout 300 detik. Kapasitas ini cukup untuk model TF-IDF.
+  - Model transformer (IndoBERT / Nuansa) unggul pada benchmark, tapi **belum live**: model ini butuh RAM 2–4 GiB, sehingga baru menjadi opsi pengembangan lanjutan.
+- **Status Validasi Manual (`WBS 9.1.1` — Selesai):** Evaluasi `40` sampel sintetis terstratifikasi (`20` positif / `20` negatif sumber) oleh 2 penilai independen (`Krisna` dan `Zaky`) telah **selesai**: kesepakatan antarpenilai mencapai **`40/40` (`kappa = 1.0000`)**, kecocokan konsensus terhadap label sumber pada subset biner mencapai **`39/39` (`100%`, `kappa = 1.0000`)**, dan `1` sampel (`MV-012`, sumber `negative` / `implicit` / `overall_experience`) disepakati sebagai `needs_review` (`ambiguous`). Catatan jujur: penilai `Zaky` memiliki *partial prior exposure* terhadap beberapa contoh teks saat pembahasan dataset sebelumnya, dan hasil ini hanya mencakup data sintetis (`n=40`, belum validasi peserta nyata). Lihat laporan lengkap di [docs/reports/wbs-9-1-1-manual-validation-report.md](docs/reports/wbs-9-1-1-manual-validation-report.md).
+
+---
+
+## 7. Struktur Direktori dan Panduan Penggunaan
 
 ```text
 javara-events-data/
-├── .gitignore                                     # Aturan pengabaian cache & berkas state pribadi
-├── README.md                                      # Dokumentasi utama repositori (WBS 12.1.4 & 12.2.3)
-├── requirements.txt                               # Daftar dependensi Python (EDA & validasi ML)
-├── contracts/
-│   ├── DATA_CONTRACT.md                           # Spesifikasi kontrak data v1.2.0 (28 kolom, 5 metrik)
-│   └── data_contract.json                         # Manifest skema & formula metrik terstruktur v1.2.0
+├── .github/workflows/ci.yml               # CI quality gate: ruff, pytest, validasi kontrak, cek reproducibility
+├── contracts/                             # Kontrak skema & formula metrik v1.2.0
 ├── data/
-│   ├── raw/                                       # Dataset sintetis mentah dengan injeksi anomali 1–3%
-│   │   ├── events_raw.csv                         # 327 baris x 10 kolom
-│   │   ├── registrations_raw.csv                  # 11.433 baris x 6 kolom
-│   │   ├── attendances_raw.csv                    # 11.028 baris x 5 kolom
-│   │   └── feedbacks_raw.csv                      # 5.400 baris x 7 kolom
-│   ├── clean/                                     # Dataset bersih siap seeder & analisis
-│   │   ├── events_clean.csv                       # 320 baris x 10 kolom (0 duplikat PK)
-│   │   ├── registrations_clean.csv                # 11.042 baris x 6 kolom
-│   │   ├── attendances_clean.csv                  # 10.664 baris x 5 kolom (completed: 10.515, ongoing: 149)
-│   │   ├── feedbacks_clean.csv                    # 5.162 baris x 7 kolom
-│   │   └── cleaning_log.csv                       # Log audit 1.914 baris tindakan pembersihan
-│   ├── intent/                                    # Dataset klasifikasi intent bebas kebocoran (WBS 5.5.1)
-│   │   ├── intent_dataset_full.csv                # 600 baris x 5 kolom (120 per kelas)
-│   │   ├── intent_train.csv                       # 450 baris x 5 kolom (90 per kelas, 30 cluster/kelas)
-│   │   └── intent_test.csv                        # 150 baris x 5 kolom (30 per kelas, 10 cluster unik/kelas)
-│   ├── sentiment/                                 # Placeholder Sprint 2: Dataset sentimen (WBS 5.5.2)
-│   └── knowledge-base/                            # Placeholder Sprint 2: Korpus RAG Javara (WBS 5.5.3)
+│   ├── raw/                               # 4 CSV mentah (28.188 baris, arsip anomali)
+│   ├── clean/                             # 4 CSV bersih (27.188 baris) + cleaning_log.csv (1.914 baris)
+│   ├── intent/                            # Dataset intent 5 kelas (600 baris: 450 train / 150 test)
+│   ├── sentiment/                         # Dataset sentimen biner (400 baris: 320 train / 80 test)
+│   └── knowledge-base/                    # Korpus RAG publik vs FAQ dummy + source-register.md
 ├── docs/
-│   ├── data-dictionary/
-│   │   ├── DATA_DICTIONARY.md                     # Kamus data 4 entitas v1.2.0
-│   │   ├── data_dictionary.csv                    # Kamus data tabular terstruktur (28 baris x 11 kolom)
-│   │   └── INTENT_DATA_DICTIONARY.md              # Kamus dataset intent & aturan routing v1.2.0
-│   ├── reports/
-│   │   ├── DATA_ASSESSMENT_REPORT.md              # Laporan audit 5 dimensi data mentah (WBS 5.2.1)
-│   │   └── DATA_CLEANING_REPORT.md                # Laporan hasil pembersihan & log agregat (WBS 5.2.2)
-│   └── data-science/                              # Placeholder Sprint 2: Laporan analisis bisnis (WBS 5.3)
-├── notebooks/                                     # Placeholder Sprint 2: Notebook eksplorasi & EDA
-├── outputs/                                       # Placeholder Sprint 2: Artefak grafik & tabel analitik
-└── scripts/
-    ├── generate_synthetic_data.py                 # Generator dataset event mentah v1.2.0 (WBS 5.1.1)
-    ├── assess_data.py                             # Audit kualitas 5 dimensi data mentah (WBS 5.2.1)
-    ├── clean_data.py                              # Pipeline cleaning idempotent & audit log (WBS 5.2.2)
-    └── generate_intent_dataset.py                 # Generator & splitter intent anti-leakage (WBS 5.5.1)
+│   ├── data-dictionary/                   # Kamus data entitas, intent, dan feedback sentimen
+│   ├── data-science/                      # Pertanyaan bisnis, spesifikasi dashboard, dan panduan admin
+│   └── reports/                           # Laporan assessment, cleaning, EDA, WBS 9, 9.1.1, dan 12.2.3
+├── notebooks/                             # Notebook EDA (5.3.2) & benchmark 5 model sentimen (WBS 9)
+├── outputs/
+│   ├── eda/                               # 8 grafik PNG dan 6 tabel CSV agregat
+│   ├── dashboard-prototype/               # Prototipe HTML offline-ready + dashboard_data.json
+│   └── sentiment/                         # Output tuning eksperimen & artefak validasi manual (manual_validation/)
+├── scripts/                               # Pipeline generator, audit, cleaning, EDA, dan validasi kontrak
+├── tests/                                 # 7 suite pytest (clean_data, data_contract, feedback, intent, kb, metrics, sentiment_pipeline)
+├── pyproject.toml                         # Konfigurasi ruff dan pytest
+├── requirements.txt                       # Dependensi runtime Python 3.12
+└── requirements-dev.txt                   # Dependensi tooling pengujian dan linting
 ```
 
----
+### Menjalankan Pipeline & Pengujian Lokal
 
-## 3. Ringkasan Data Wrangling & 5 Metrik Bisnis
-
-### 3.1. Perbandingan Volume Mentah (`data/raw/`) vs Bersih (`data/clean/`)
-Skrip [scripts/generate_synthetic_data.py](scripts/generate_synthetic_data.py) menyuntikkan **20 kategori anomali terencana** pada rentang **1,07% – 2,75% per jenis** (terdeteksi **1.869 temuan** di `scripts/assess_data.py`), meliputi duplikat PK/1:1/double RSVP, enum `theme`/`location_type`/`sentiment` non-baku, kontak belum ternormalisasi, *missing value* multi-kolom (`location_name`, `target_participants`, `user_name`, `user_contact`, `attended_at`, `feedback_text`), *orphan attendance* pemicu **8 event dengan kondisi `hadir > pendaftar`**, feedback *unauthorized*, serta pasangan `(sentiment, confidence)` rusak/di luar `[0.0, 1.0]`.
-
-Pipeline [scripts/clean_data.py](scripts/clean_data.py) membersihkan seluruh anomali secara **idempotent** dan mencatat **1.914 tindakan** (1.000 penghapusan baris + 914 aksi normalisasi/imputasi/reset) ke [data/clean/cleaning_log.csv](data/clean/cleaning_log.csv):
-
-| Entitas / Berkas | Raw (Before) | Clean (After) | Selisih | Rincian Status Bersih |
-|---|---:|---:|---:|---|
-| `events` | 327 | **320** | -7 | `completed`: 295, `cancelled`: 9, `published`: 7, `draft`: 5, `ongoing`: 4 (`javara_store_kemang`: 214, `partner_location`: 106) |
-| `registrations` | 11.433 | **11.042** | -391 | 0 kontak kosong, 0 duplikat PK/RSVP, kontak 100% trim + lowercase |
-| `attendances` | 11.028 | **10.664** | -364 | `completed`: 10.515, `ongoing`: 149; **0** event `hadir > pendaftar` |
-| `feedbacks` | 5.400 | **5.162** | -238 | `positive`: 4.127, `negative`: 855, `unclassified`: 180 (`sentiment` & `confidence` null) |
-| **Total** | **28.188** | **27.188** | **-1.000** | **0 error integritas relasional, 0 pelanggaran skema v1.2.0** |
-
-### 3.2. Definisi & Nilai Aktual 5 Metrik Bisnis (Skala Rasio `0–1`, 4 Desimal)
-Selaras Kontrak API v1.2-draft §3.1 dan WBS 5.3.1, lapisan data dan API menyimpan metrik sebagai **rasio pada rentang `0–1`** (pembulatan 4 desimal); konversi ke persentase hanya dilakukan pada antarmuka Front-End:
-
-| Metrik | Formula & Guard Clause | Nilai Aktual (`data/clean/`) | Tampilan UI (%) | Catatan Aturan |
-|---|---|:---:|:---:|---|
-| `fill_rate` | `round(total_registrations / target_participants, 4)` | **`0.9186`** | 91,86% | `11.042 / 12.020`; boleh `> 1.0` saat overbooking; `null` jika target `<= 0` |
-| `attendance_rate` | `round(total_attendances / total_registrations, 4)` | **`0.8086`** | 80,86% | `8.823 / 10.911`; mengecualikan 9 event `cancelled` (131 registrasi) |
-| `achievement_rate` | `round(total_attendances / target_participants, 4)` | **`0.7340`** | 73,40% | `8.823 / 12.020`; boleh `> 1.0`; `null` jika target `<= 0` |
-| `no_show_rate` | `round(1.0 - attendance_rate, 4)` | **`0.1914`** | 19,14% | Mengecualikan `cancelled`; `null` (bukan `1.0`) bila pendaftar `0` |
-| `positive_feedback_rate` | `round(total_positive_feedbacks / (total_feedbacks - unclassified_feedbacks), 4)` | **`0.8284`** | 82,84% | `4.127 / 4.982`; mengecualikan `180` `unclassified` dari penyebut |
-
----
-
-## 4. Katalog & Cara Memakai Dataset dan File Output (WBS 12.1.4)
-
-### 4.1. Daftar File, Lokasi, Format, Kolom Penting & Pemakai
-
-| Kategori | Nama & Lokasi File | Format | Volume / Shape | Kolom Penting | Pemakai | Status |
-|---|---|---|---|---|---|---|
-| Kontrak Skema | [contracts/data_contract.json](contracts/data_contract.json) | JSON | 4 entitas, 28 kolom | `entities`, `metrics_definitions`, `status_rules` | BE, DS, AE | Tersedia — Sprint 1 |
-| Kontrak Dokumen | [contracts/DATA_CONTRACT.md](contracts/DATA_CONTRACT.md) | Markdown | v1.2.0 | Spesifikasi tipe, enum `snake_case`, 5 metrik rasio | BE, DS, AE, FE | Tersedia — Sprint 1 |
-| Kamus Data | [docs/data-dictionary/data_dictionary.csv](docs/data-dictionary/data_dictionary.csv) | CSV | 28 baris x 11 kolom | `table_name`, `column_name`, `allowed_values_or_range` | BE, DS, AE, FE | Tersedia — Sprint 1 |
-| Kamus Dokumen | [docs/data-dictionary/DATA_DICTIONARY.md](docs/data-dictionary/DATA_DICTIONARY.md) | Markdown | v1.2.0 | Detail atribut, ERD relasi 1:1/1:N, disclaimer metrik | BE, DS, AE, FE | Tersedia — Sprint 1 |
-| Data Bersih (Events) | [data/clean/events_clean.csv](data/clean/events_clean.csv) | CSV | 320 baris x 10 kolom | `event_id`, `theme`, `scheduled_at`, `location_type`, `status` | BE, DS, FE | Tersedia — Sprint 1 |
-| Data Bersih (Registrations) | [data/clean/registrations_clean.csv](data/clean/registrations_clean.csv) | CSV | 11.042 baris x 6 kolom | `registration_id`, `event_id`, `user_contact`, `registered_at` | BE, DS | Tersedia — Sprint 1 |
-| Data Bersih (Attendances) | [data/clean/attendances_clean.csv](data/clean/attendances_clean.csv) | CSV | 10.664 baris x 5 kolom | `attendance_id`, `registration_id`, `is_attended`, `attended_at` | BE, DS | Tersedia — Sprint 1 |
-| Data Bersih (Feedbacks) | [data/clean/feedbacks_clean.csv](data/clean/feedbacks_clean.csv) | CSV | 5.162 baris x 7 kolom | `feedback_id`, `feedback_text`, `sentiment`, `confidence` | BE, DS, AE | Tersedia — Sprint 1 |
-| Log Cleaning | [data/clean/cleaning_log.csv](data/clean/cleaning_log.csv) | CSV | 1.914 baris x 11 kolom | `log_id`, `table_name`, `anomaly_type`, `action_taken` | DS, Asesor | Tersedia — Sprint 1 |
-| Data Mentah (Raw) | [data/raw/](data/raw/) (4 CSV) | CSV | 28.188 baris total | Skema identik v1.2.0 + injeksi anomali 1–3% | DS | Tersedia — Sprint 1 |
-| Laporan Audit & Cleaning | [docs/reports/DATA_ASSESSMENT_REPORT.md](docs/reports/DATA_ASSESSMENT_REPORT.md) & [docs/reports/DATA_CLEANING_REPORT.md](docs/reports/DATA_CLEANING_REPORT.md) | Markdown | WBS 5.2.1 & 5.2.2 | Matriks 22 temuan, agregat log, rasio metrik | DS, Lead, Asesor | Tersedia — Sprint 1 |
-| Dataset Intent Penuh | [data/intent/intent_dataset_full.csv](data/intent/intent_dataset_full.csv) | CSV | 600 baris x 5 kolom | `id`, `text`, `intent`, `style`, `cluster_id` | AE, DS | Tersedia — Sprint 1 |
-| Split Latih/Uji Intent | [data/intent/intent_train.csv](data/intent/intent_train.csv) & [data/intent/intent_test.csv](data/intent/intent_test.csv) | CSV | 450 & 150 baris | `text`, `intent`, `cluster_id` (0 overlap cluster) | AE | Tersedia — Sprint 1 |
-| Kamus Data Intent | [docs/data-dictionary/INTENT_DATA_DICTIONARY.md](docs/data-dictionary/INTENT_DATA_DICTIONARY.md) | Markdown | v1.2.0 | 5 label intent baku, `route` `/chat`, Boundary Rules | AE, BE, DS | Tersedia — Sprint 1 |
-| Analisis & EDA Bisnis | [docs/data-science/](docs/data-science/), [notebooks/](notebooks/), [outputs/](outputs/) | Placeholder | — | Perbandingan lokasi, tema, kolaborator (`WBS 5.3`) | Zaky (DS) | Direncanakan — Sprint 2 |
-| Dataset Feedback Sentimen | [data/sentiment/](data/sentiment/) | Placeholder | — | ≥150/kelas sentimen + split (`WBS 5.5.2`) | Krisna (DS) | Direncanakan — Sprint 2 |
-| Knowledge Base RAG | [data/knowledge-base/](data/knowledge-base/) | Placeholder | — | Info publik Javara & FAQ dummy (`WBS 5.5.3`) | Zaky (DS) | Direncanakan — Sprint 2 |
-
-### 4.2. Instalasi & Menjalankan Pipeline Secara Berurutan
-Keempat skrip pada `scripts/` hanya memakai Python 3.10+ *standard library*. Untuk analisis data dan validasi baseline ML, pasang dependensi melalui [requirements.txt](requirements.txt):
+Prasyarat: **Python 3.12** (sesuai [.python-version](.python-version) yang juga dipakai CI).
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt -r requirements-dev.txt
+python scripts/validate_data_contract.py
+ruff check .
+ruff format --check .
+pytest -v
 ```
 
-Jalankan keempat skrip dari root repositori (`javara-events-data/`) dalam urutan berikut:
+Untuk meregenerasi seluruh dataset sintetis, laporan pembersihan, artefak EDA, dan data prototipe dashboard secara berurutan:
 
 ```bash
 python scripts/generate_synthetic_data.py
 python scripts/assess_data.py
 python scripts/clean_data.py
 python scripts/generate_intent_dataset.py
+python scripts/generate_feedback_dataset.py
+python scripts/run_eda_analysis.py
+python scripts/build_dashboard_prototype_data.py
 ```
-
-### 4.3. Contoh Kode Memuat Dataset (Siap Jalankan — Read-Only)
-
-```python
-import json
-import pandas as pd
-
-with open("contracts/data_contract.json", "r", encoding="utf-8") as f:
-    contract = json.load(f)
-
-events = pd.read_csv(
-    "data/clean/events_clean.csv",
-    parse_dates=["scheduled_at", "created_at"],
-)
-registrations = pd.read_csv(
-    "data/clean/registrations_clean.csv",
-    parse_dates=["registered_at"],
-)
-attendances = pd.read_csv(
-    "data/clean/attendances_clean.csv",
-    parse_dates=["attended_at"],
-)
-feedbacks = pd.read_csv(
-    "data/clean/feedbacks_clean.csv",
-    parse_dates=["submitted_at"],
-)
-
-intent_train = pd.read_csv("data/intent/intent_train.csv")
-intent_test = pd.read_csv("data/intent/intent_test.csv")
-
-assert len(events) == 320
-assert len(intent_train) + len(intent_test) == 600
-assert set(intent_train["cluster_id"]).isdisjoint(set(intent_test["cluster_id"]))
-
-unclassified_count = int(feedbacks["sentiment"].isna().sum())
-print(f"Contract v{contract['version']} | Events: {len(events)} | Registrations: {len(registrations)}")
-print(f"Attendances: {len(attendances)} | Feedbacks: {len(feedbacks)} (unclassified={unclassified_count})")
-print(f"Intent Train: {len(intent_train)} | Intent Test: {len(intent_test)}")
-```
-
-### 4.4. Catatan Integrasi Seeding Database (Back-End — Prisma ORM & PostgreSQL)
-1. **Urutan *Seeding* Wajib:** Muat CSV bersih dari [data/clean/](data/clean/) berurutan sesuai dependensi *Foreign Key*: `events_clean.csv` $\rightarrow$ `registrations_clean.csv` $\rightarrow$ `attendances_clean.csv` $\rightarrow$ `feedbacks_clean.csv`.
-2. **Pemetaan Nilai Null:** String kosong `""` pada CSV (mis. `collaborator`, `telegram_chat_id`, `attended_at` saat `is_attended = false`, serta `sentiment` dan `confidence` pada 180 baris `unclassified`) wajib dikonversi menjadi `NULL` saat memasukkan baris ke PostgreSQL.
-3. **Backfill Sentimen Otomatis:** Baris pada `feedbacks` dengan `sentiment IS NULL` diproses melalui endpoint AI `/predict-sentiment/batch` (maksimum 100 item per *request*, sesuai Kontrak API v1.2-draft §2.3 & WBS 4.4.1).
 
 ---
 
-## 5. Peta Pekerjaan Lanjutan (Sprint 2 — Belum Tersedia Saat Ini)
+## 8. Keterbatasan dan Tautan Dokumen Utama
 
-Berdasarkan `wbs.md` (v3.2), paket kerja Data Science berikut dijadwalkan untuk Sprint 2 dan direkam transparan pada folder placeholder:
-* **WBS 5.3.2 & 5.3.3 — EDA, Analisis Bisnis & Temuan (`docs/data-science/`, `notebooks/`, `outputs/`):** Perbandingan performa *Javara Store Kemang* vs *Lokasi Mitra*, analisis berdasarkan tema/kolaborator, serta dokumentasi keterbatasan data sintetis (PJ: Ahmad Zaky Alfuady).
-* **WBS 5.5.2 — Dataset Feedback Sentimen Berlabel (`data/sentiment/`):** Penyusunan $\ge 150$ sampel per kelas (`positive`/`negative`) beserta split train/test bebas kebocoran dan kamus data untuk pelatihan model sentimen WBS 9 (PJ: Krisna Indra Sakti).
-* **WBS 5.5.3 — Knowledge Base Publik Javara (`data/knowledge-base/`):** Korpus pengetahuan profil Javara, filosofi *Javara Culture*, produk pangan lokal, dan FAQ event dummy berlabel sumber untuk indeks ChromaDB RAG (PJ: Ahmad Zaky Alfuady).
+Seluruh angka di repositori ini berbasis data sintetis sehingga wajib divalidasi ulang dengan data peserta Javara nyata; skema sentimen biner belum mengakomodasi kelas `neutral`, probabilitas model belum terkalibrasi, dan model transformer belum layak dijalankan pada kontainer `512 MiB` RAM. Pembahasan rinci serta rekomendasi bertahap tersedia pada dokumen [docs/reports/12.2.3-limitations-and-recommendations.md](docs/reports/12.2.3-limitations-and-recommendations.md).
 
----
-
-## 6. Tautan Dokumen Teknis Utama
-
-* [contracts/DATA_CONTRACT.md](contracts/DATA_CONTRACT.md) — Kontrak Data v1.2.0 (28 kolom, 5 status, 5 metrik rasio `0–1`)
-* [contracts/data_contract.json](contracts/data_contract.json) — Skema JSON tervalidasi v1.2.0
-* [docs/data-dictionary/DATA_DICTIONARY.md](docs/data-dictionary/DATA_DICTIONARY.md) — Kamus Data 4 Entitas & ERD Relasi
-* [docs/data-dictionary/data_dictionary.csv](docs/data-dictionary/data_dictionary.csv) — Kamus Data Tabular (28 baris x 11 kolom)
-* [docs/data-dictionary/INTENT_DATA_DICTIONARY.md](docs/data-dictionary/INTENT_DATA_DICTIONARY.md) — Kamus Dataset Intent 5 Kelas & Alur Routing `/chat`
-* [docs/reports/DATA_ASSESSMENT_REPORT.md](docs/reports/DATA_ASSESSMENT_REPORT.md) — Laporan Audit Kualitas Data 5 Dimensi
-* [docs/reports/DATA_CLEANING_REPORT.md](docs/reports/DATA_CLEANING_REPORT.md) — Laporan Hasil Pembersihan, Log Agregat & Metrik Rasio
+| Topik | Dokumen |
+| --- | --- |
+| Kontrak Data & Skema JSON | [contracts/DATA_CONTRACT.md](contracts/DATA_CONTRACT.md) · [contracts/data_contract.json](contracts/data_contract.json) |
+| Kamus Data Entitas, Intent, & Sentimen | [docs/data-dictionary/DATA_DICTIONARY.md](docs/data-dictionary/DATA_DICTIONARY.md) · [docs/data-dictionary/INTENT_DATA_DICTIONARY.md](docs/data-dictionary/INTENT_DATA_DICTIONARY.md) · [docs/data-dictionary/FEEDBACK_DATA_DICTIONARY.md](docs/data-dictionary/FEEDBACK_DATA_DICTIONARY.md) |
+| Laporan Audit & Pembersihan Data | [docs/reports/DATA_ASSESSMENT_REPORT.md](docs/reports/DATA_ASSESSMENT_REPORT.md) · [docs/reports/DATA_CLEANING_REPORT.md](docs/reports/DATA_CLEANING_REPORT.md) |
+| Pertanyaan Bisnis, EDA, & Temuan `5.3.3` | [docs/data-science/business-questions-and-metrics.md](docs/data-science/business-questions-and-metrics.md) · [docs/reports/5.3.2-eda-business-analysis.md](docs/reports/5.3.2-eda-business-analysis.md) · [docs/reports/5.3.3-temuan-rekomendasi-batasan.md](docs/reports/5.3.3-temuan-rekomendasi-batasan.md) · [docs/data-science/5.4.1-dashboard-prototype-spec.md](docs/data-science/5.4.1-dashboard-prototype-spec.md) |
+| Pemodelan Sentimen (`WBS 9`) & Benchmark 5 Model | [docs/reports/wbs-9-preprocessing-report.md](docs/reports/wbs-9-preprocessing-report.md) · [docs/reports/wbs-9-model-comparison.md](docs/reports/wbs-9-model-comparison.md) · [docs/reports/wbs-9-sentiment-tuning.md](docs/reports/wbs-9-sentiment-tuning.md) · [docs/reports/wbs-9-bert-benchmark-report.md](docs/reports/wbs-9-bert-benchmark-report.md) · [docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md](docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md) · [notebooks/wbs-9-model-benchmark-colab.ipynb](notebooks/wbs-9-model-benchmark-colab.ipynb) |
+| Validasi Manual (`WBS 9.1.1`) | [docs/reports/wbs-9-1-1-manual-validation-report.md](docs/reports/wbs-9-1-1-manual-validation-report.md) · [outputs/sentiment/manual_validation/adjudication_consensus.csv](outputs/sentiment/manual_validation/adjudication_consensus.csv) |
+| Panduan Admin Dashboard & Sentimen (`12.2.2`) | [docs/data-science/12.2.2-admin-dashboard-guide.md](docs/data-science/12.2.2-admin-dashboard-guide.md) |
+| Keterbatasan & Rekomendasi (`12.2.3`) | [docs/reports/12.2.3-limitations-and-recommendations.md](docs/reports/12.2.3-limitations-and-recommendations.md) |
+| Laporan Dataset Sentimen & Knowledge Base | [docs/reports/FEEDBACK_DATASET_REPORT.md](docs/reports/FEEDBACK_DATASET_REPORT.md) · [data/knowledge-base/README.md](data/knowledge-base/README.md) · [data/knowledge-base/sources/source-register.md](data/knowledge-base/sources/source-register.md) |

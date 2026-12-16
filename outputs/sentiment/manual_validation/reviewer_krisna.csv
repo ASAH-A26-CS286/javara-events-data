@@ -1,0 +1,41 @@
+sample_id,text,reviewer_label,ambiguity_flag,notes
+MV-001,tnya k admin blsny lama pas kelar,negative,,
+MV-002,deskripsi bilng kls lnjutan tp isiny msh pngenalan dsr yg umum bgt,negative,,
+MV-003,wshopny byk teori cramah praktek cm bntr,negative,,kurang porsi praktik
+MV-004,"Begitu tabel derajat keasaman dan standar kebersihan stoples kaca dipaparkan pada salindia ketiga, keraguan saya meracik kombucha sendiri langsung sirna seketika.",positive,,keraguan hilang setelah lihat slide tabel pH
+MV-005,Kebisingan suara musik keras dari area kafe di lantai bawah terus menembus sekat ruangan kelas dan mengganggu konsentrasi peserta sepanjang acara.,negative,,
+MV-006,Parkiran di lokasi mitra sempit dan susah.,negative,,
+MV-007,notif reminder h-1 d telegram ngebantu bgtt,positive,,
+MV-008,"Meskipun tiga kompor induksi di meja depan menyala bersamaan, penjelasan tahap demi tahap tetap terdengar bulat.",positive,,audio pemateri tetap jelas walau ada suara kompor
+MV-009,recommended pol buat tmn2 yg demen eksplor bahan mknan nusantara,positive,,
+MV-010,Ujung pena saya terhenti total sejak menit kelima belas akibat lima istilah biokimia disebutkan dalam satu tarikan napas tanpa penjelasan ulang.,negative,,"penyampaian terlalu teknis dan kecepetan, susah ngikutin"
+MV-011,Kertas resep yang dibagikan masih saya jepit di kulkas karena takaran ragi per kilogram kedelainya tertulis rinci.,positive,,"resep masih disimpan, tanda puas"
+MV-012,"Ketika rekan kerja menanyakan bagaimana acara Sabtu tadi di grup kantor, saya memilih hanya mengirim pesan singkat sudah selesai.",needs_review,ambiguous,"respons singkat datar, ambigu antara netral atau kurang berkesan"
+MV-013,Status waiting list digantung sampai malam hari.,negative,,
+MV-014,Takaran ganti gula kelapa tadi akurat banget!,positive,,
+MV-015,Adminnya sigap bantu pindah jadwal tiketku.,positive,,
+MV-016,"Alih-alih mempelajari fermentasi tradisional secara mendalam, kami pulang hanya membawa dua lembar brosur toko.",negative,,"kritik halus, materi tidak sesuai harapan"
+MV-017,narsum utama d ganti dadakan tnp notif,negative,,
+MV-018,Informasi batas kuota peserta pada halaman event diperbarui secara akurat sehingga mencegah pendaftaran ganda.,positive,,
+MV-019,Penekanan promosi penjualan produk ritel mendominasi setengah bagian akhir acara sehingga mengaburkan tujuan utama pembelajaran yang sebelumnya dijanjikan.,negative,,
+MV-020,Tea master-nya jago banget ngejelasin aroma melati.,positive,,
+MV-021,Seluruh poin di slide tadi sudah pernah saya baca di unggahan blog singkat tanpa penjelasan rasio bakteri dan ragi.,negative,,"isi slide kurang dalem, rasanya kayak baca blog biasa"
+MV-022,Chef tamunya kelihatan kurang siap di meja.,negative,,
+MV-023,Kolaborator lebih banyak berfokus pada pengalamannya di luar negeri ketimbang konteks pangan lokal Javara.,negative,,kritik sopan soal relevansi materi
+MV-024,"Belum juga beranjak dari halaman parkir Kemang, saya sudah menekan tombol notifikasi untuk agenda edisi Mei.",positive,,"antusias, langsung nyalain notif buat edisi Mei"
+MV-025,Kehadiran petani mitra penghasil beras organik memberikan perspektif autentik tentang perjuangan menjaga kesuburan lahan pertanian dari kebun hingga ke meja makan.,positive,,
+MV-026,Koordinasi antara pemateri utama di depan dan petugas pendamping meja tidak sinkron ketika memberi instruksi penambahan air ke dalam mangkuk adonan.,negative,,
+MV-027,Tips nyimpen bumbu dasar merah kepake banget!,positive,,
+MV-028,pndftran online d web lsg jdi gmpg bgt gak muter2 isi formny,positive,,"form pendaftaran simpel, gak ribet"
+MV-029,Persediaan bahan demo dan mesin penghalus tidak disiapkan sebelum pintu dibuka sehingga membuang banyak waktu peserta saat acara sudah dimulai.,negative,,
+MV-030,demo bolu mokaf td empuk bgt hasilnya,positive,,
+MV-031,Penataan meja kerja kayu panjang serta jarak antar kursi di ruang belajar memudahkan peserta bergerak membawa nampan tanpa khawatir bersenggolan.,positive,,"tanpa khawatir bersenggolan, tata ruang nyaman"
+MV-032,Chef tamunya asyik banget diajak diskusi meja.,positive,,
+MV-033,Takaran di slide beda sama omongan pemateri.,negative,,
+MV-034,Pembagian paket bahan masakan di setiap meja kerja berlangsung tertib tanpa antrean panjang.,positive,,pembagian bahan rapi tanpa antre lama
+MV-035,kursiny krg bgt bbrp org trpksa brdiri,negative,,
+MV-036,Penjelasan mengenai perbedaan garam laut tradisional Kusamba dan garam industri sangat informatif dan aplikatif.,positive,,
+MV-037,Pintu tangga darurat akhirnya terpaksa diganjal tempat sampah agar kepulan asap cabai sangrai dari lima kompor meja bisa keluar dari ruangan.,negative,,"sirkulasi udara parah, asap sampai harus ganjal pintu"
+MV-038,"Jujur kecewa, acaranya gak sebagus iklan posternya.",negative,,
+MV-039,Meja makan Minggu pagi keluarga kami kini menyajikan sarapan granola bumbu rempah hasil catatan kemarin.,positive,,langsung dipraktikkan buat sarapan di rumah
+MV-040,cara kemas budaya pangan lokalny kece bgtt jd bangga sm rempah kita,positive,,
