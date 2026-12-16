@@ -51,8 +51,11 @@ Seluruh kandidat klasik diuji di atas berkas dataset identik:
    - PR `#20` (`origin/feature/9.2.1-predict-sentiment`, berbasis `feature/6.4.1-predict-intent`) dan branch lokal `feat/wbs-9.2.1-predict-sentiment` (`72b98b5`, berbasis `main`) sama-sama mengubah `app/api/routes/sentiment.py`, `app/ml/sentiment_classifier.py`, `models/sentiment/tfidf-logreg-sentiment-v1/*`, dan `tests/test_sentiment.py`. Keduanya **tidak boleh di-merge paralel tanpa konsolidasi**.
 
 ## 6. Protokol Konsolidasi Integrasi `9.2.1`
-1. **Jangan merge PR `#20` (`9043977`) maupun `72b98b5` secara terpisah sebelum keputusan model final dari Gate 4.3.**
-2. **Jika mengintegrasikan model terpilih baru (hasil benchmark Fase 4.2B):**
+
+> **Catatan historis:** Bagian ini mendokumentasikan protokol koordinasi sebelum PR `#20` diselaraskan dan di-merge. Untuk kondisi aktual repositori dan layanan Cloud Run saat ini, lihat [Bagian 7. Catatan Pembaruan Status Merge](#7-catatan-pembaruan-status-merge).
+
+1. **Jangan merge PR `#20` (`9043977`) maupun `72b98b5` secara terpisah sebelum keputusan model final ditetapkan.**
+2. **Jika mengintegrasikan model terpilih baru (hasil benchmark 5 model):**
    - Gunakan **satu PR konsolidasi tunggal** di atas `javara-events-ai:main` (atau setelah `6.4.1` ter-merge ke `main`), dengan `lifespan` startup loading + validasi SHA-256 + status `/health` akurat (mengikuti pola `72b98b5`).
    - Pastikan seluruh artefak model dibangun di versi runtime `uv.lock` yang tepat (`Python 3.12`, `transformers` / `scikit-learn` ter-pin) agar tidak pernah terjadi error serialisasi lintas versi.
    - Pastikan kesepakatan perubahan `requirements` / `Dockerfile` / Cloud Run RAM jika model transformer dipilih menggantikan model TF-IDF klasik.
