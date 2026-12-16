@@ -1,7 +1,7 @@
-# Laporan Validasi Manual & Evaluasi Kesepakatan Penilai (WBS 9.1.1)
+# Laporan Validasi Manual & Evaluasi Kesepakatan Penilai
 
 ## 1. Ringkasan Eksekutif
-Audit validasi manual (`WBS 9.1.1`) dilaksanakan terhadap **40 sampel terstratifikasi *blind*** (`MV-001` s.d. `MV-040`) dari `feedback_train.csv` oleh **2 penilai manusia independen** (Krisna dan Zaky) mengacu pada [`outputs/sentiment/manual_validation/annotation_guideline.md`](../../outputs/sentiment/manual_validation/annotation_guideline.md).
+Audit validasi manual dilaksanakan terhadap **40 sampel terstratifikasi *blind*** (`MV-001` s.d. `MV-040`) dari `feedback_train.csv` oleh **2 penilai manusia independen** (Krisna dan Zaky) mengacu pada [`outputs/sentiment/manual_validation/annotation_guideline.md`](../../outputs/sentiment/manual_validation/annotation_guideline.md).
 
 Temuan utama validasi ini:
 1. **Kesepakatan Antarpenilai (*Inter-Annotator Agreement*):** Kedua penilai mencapai kesepakatan penuh **`40/40` (`p_o = 1.0000`, `p_e = 0.476250`, Cohen's kappa = `1.0000`)** pada skema 3 kelas (`negative`, `positive`, `needs_review`), serta **`39/39` (`p_o = 1.0000`, `p_e = 0.500329`, Cohen's kappa = `1.0000`)** pada subset biner (`n=39`).
@@ -88,6 +88,6 @@ Penggabungan kunci sumber dengan hasil prediksi OOF 5-fold benchmark (`40/40` ba
 ---
 
 ## 6. Kesimpulan dan Implikasi untuk Tahap Produksi
-1. **Validitas Label Sintetis Terkonfirmasi:** Audit manual oleh 2 penilai mengonfirmasi konsistensi semantik label sintetis `WBS 5.5.2` (`39/39` biner cocok `100%`, `kappa = 1.0000`), sekaligus mengidentifikasi `1` kasus implisit ambigu (`MV-012`, `2.5%` sampel) yang wajar ditangani sebagai `needs_review`.
+1. **Validitas Label Sintetis Terkonfirmasi:** Audit manual oleh 2 penilai mengonfirmasi konsistensi semantik label sintetis dataset feedback (`39/39` biner cocok `100%`, `kappa = 1.0000`), sekaligus mengidentifikasi `1` kasus implisit ambigu (`MV-012`, `2.5%` sampel) yang wajar ditangani sebagai `needs_review`.
 2. **Implikasi Kontrak API & Threshold:** Keberadaan kasus seperti `MV-012` menegaskan pentingnya penambahan mekanisme `neutral` / `needs_review` atau kalibrasi *confidence threshold* pada iterasi pasca-capstone, agar ulasan datar tidak dipaksa menjadi sentimen positif atau negatif palsu.
 3. **Prioritas Pasca-Demo:** Tahap produksi berikutnya tetap wajib menggunakan data umpan balik peserta nyata yang telah dianonimkan untuk mengukur ulang kesepakatan penilai manusia serta mengevaluasi peningkatan kapasitas Cloud Run (`2–4 GiB`) jika beralih ke model transformer.

@@ -1,5 +1,5 @@
 # LAPORAN HASIL PEMBERSIHAN DATA (DATA CLEANING REPORT)
-**WBS:** 5.2.2 · Pembersihan Data dan Pencatatan Log Penanganan  
+**Cakupan:** Pembersihan Data dan Pencatatan Log Penanganan  
 **Proyek:** Javara - Event Management & AI-Powered Promotional Content  
 **Kode Tim:** A26-CS286  
 **Penanggung Jawab:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist  
@@ -12,7 +12,7 @@
 
 ## 1. RINGKASAN EKSEKUTIF PEMBERSIHAN DATA
 
-Sesuai dengan temuan pada Laporan Penilaian Kualitas Data (WBS 5.2.1), pipeline pembersihan data otomatis `scripts/clean_data.py` telah dieksekusi untuk membersihkan seluruh anomali berskala 1–3% per jenis pada data mentah.
+Sesuai dengan temuan pada Laporan Penilaian Kualitas Data (`DATA_ASSESSMENT_REPORT.md`), pipeline pembersihan data otomatis `scripts/clean_data.py` telah dieksekusi untuk membersihkan seluruh anomali berskala 1–3% per jenis pada data mentah.
 
 Pipeline bekerja secara **idempotent**, **non-destructive** (membiarkan `data/raw/` utuh sebagai arsip mentah), melakukan pembersihan bertingkat induk ke anak (*cascade referential cleanup*), serta mencatat seluruh **1.914 tindakan pembersihan** secara transparan ke `data/clean/cleaning_log.csv`.
 
@@ -114,7 +114,7 @@ Seluruh **1.914 baris** pada `data/clean/cleaning_log.csv` terbagi ke dalam 26 k
 
 ## 4. RINGKASAN 5 METRIK BISNIS PASCA-CLEANING (RASIO 0–1, 4 DESIMAL)
 
-Selaras dengan `api-contract.md` §3.1, `wbs.md` 5.3.1, dan Kontrak Data v1.2.0 §3.3, berikut ringkasan metrik performa agregat dari `data/clean/*.csv` dalam skala **rasio `0–1` (4 desimal)** *(konversi persentase hanya dilakukan pada tampilan UI Front-End)*:
+Selaras dengan `api-contract.md` §3.1 dan Kontrak Data v1.2.0 §3.3, berikut ringkasan metrik performa agregat dari `data/clean/*.csv` dalam skala **rasio `0–1` (4 desimal)** *(konversi persentase hanya dilakukan pada tampilan UI Front-End)*:
 
 | No | Nama Metrik | Kalkulasi Aktual (`data/clean/`) | Nilai Rasio (4 Desimal) | Tampilan UI (%) | Keterangan Aturan Kontrak v1.2.0 |
 |:--:|---|---|:---:|:---:|---|
@@ -133,4 +133,4 @@ Selaras dengan `api-contract.md` §3.1, `wbs.md` 5.3.1, dan Kontrak Data v1.2.0 
 * **Orphan Foreign Key & Unauthorized Feedback:** 0 kasus.
 * **Anomali Hadir > Pendaftar:** 0 event di seluruh 320 event.
 * **Distribusi Sentimen & `confidence` (`5.162` baris):** `positive` = 4.127, `negative` = 855, `unclassified` (`null`, `null`) = 180; 0 mismatch pasangan `sentiment`/`confidence`; seluruh nilai `confidence` berada di `[0.0, 1.0]`.
-* **Kepatuhan Skema & Idempotency:** 100% sesuai Kontrak Data v1.2.0 (`snake_case` enums, 28 kolom, UTF-8 tanpa baris `#`). Dataset bersih pada `data/clean/` siap digunakan untuk `prisma db seed`, eksplorasi analisis dashboard (WBS 5.3–5.4), serta antrean backfill sentimen.
+* **Kepatuhan Skema & Idempotency:** 100% sesuai Kontrak Data v1.2.0 (`snake_case` enums, 28 kolom, UTF-8 tanpa baris `#`). Dataset bersih pada `data/clean/` siap digunakan untuk `prisma db seed`, eksplorasi analisis dan dashboard, serta antrean backfill sentimen.

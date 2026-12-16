@@ -1,12 +1,12 @@
-# Laporan Rekonsiliasi WBS 9: PR Data #6 vs PR AI #20 vs Branch Lokal 9.2.1
+# Laporan Rekonsiliasi Model Sentimen: PR Data #6 vs PR AI #20 vs Branch Lokal AI
 
 ## 1. Ringkasan Eksekutif
 Audit lintas-repositori (`javara-events-data` dan `javara-events-ai`) dilakukan untuk menyelaraskan perbedaan konfigurasi model klasifikasi sentimen antara:
-1. **PR Data `#6`** (`javara-events-data`, branch `feat/wbs-9-sentiment`, commit `3bb9a17`).
+1. **PR Data `#6`** (`javara-events-data`, commit `3bb9a17`).
 2. **PR AI `#20`** (`javara-events-ai`, branch `origin/feature/9.2.1-predict-sentiment`, commit `9043977`).
-3. **Branch Lokal AI `9.2.1`** (`javara-events-ai`, branch `feat/wbs-9.2.1-predict-sentiment`, commit `72b98b5`).
+3. **Branch Lokal AI** (`javara-events-ai`, branch lokal prediksi sentimen, commit `72b98b5`).
 
-Rekonsiliasi membuktikan bahwa ketiga jalur memakai **dataset dan pembagian train/test yang identik** (`320` latih / `80` uji dari WBS `5.5.2`), sedangkan perbedaan skor CV (`0.6650` vs `0.7143`) dan skor uji historis (`71.25%` vs `72.50%`) berasal dari kombinasi preprocessing, fitur TF-IDF + regularisasi `C`, serta parameter `shuffle` pada `StratifiedGroupKFold`. Pada validasi silang yang seragam dan bebas kebocoran (`shuffle=True, random_state=42`), keunggulan varian PR `#20` atas PR `#6` hanya **`+0.0213`** Macro F1 (`95% CI: [-0.0096, 0.0534]`, McNemar `p = 0.2649`), sehingga tidak signifikan secara statistik.
+Rekonsiliasi membuktikan bahwa ketiga jalur memakai **dataset dan pembagian train/test yang identik** (`320` latih / `80` uji dari dataset feedback sentimen), sedangkan perbedaan skor CV (`0.6650` vs `0.7143`) dan skor uji historis (`71.25%` vs `72.50%`) berasal dari kombinasi preprocessing, fitur TF-IDF + regularisasi `C`, serta parameter `shuffle` pada `StratifiedGroupKFold`. Pada validasi silang yang seragam dan bebas kebocoran (`shuffle=True, random_state=42`), keunggulan varian PR `#20` atas PR `#6` hanya **`+0.0213`** Macro F1 (`95% CI: [-0.0096, 0.0534]`, McNemar `p = 0.2649`), sehingga tidak signifikan secara statistik.
 
 ## 2. Paritas Dataset Sumber (`feedback_*.csv`)
 Seluruh kandidat klasik diuji di atas berkas dataset identik:
@@ -46,17 +46,17 @@ Seluruh kandidat klasik diuji di atas berkas dataset identik:
    - Selain itu, fungsi `_major_minor(metadata["sklearn_version"]) != _major_minor(sklearn.__version__)` di `app/ml/sentiment_classifier.py` menolak pasangan `1.9` vs `1.10` dan melempar `SentimentModelLoadError` (`503 MODEL_NOT_READY`).
 2. **Celah `lifespan` & `/health`:**
    - Pada `app/main.py` di PR `#20` (`9043977`), blok `lifespan` masih memuat `intent_classifier` dan menandai `app.state.models_loaded["sentiment"] = False` dengan komentar `"# Sentiment still runs on mock classifiers until the sentiment model lands."` Model sentimen baru dimuat secara *lazy* melalui `get_sentiment_classifier()` saat request tiba, sehingga `/health` melaporkan status tidak akurat.
-   - Sebaliknya, `feat/wbs-9.2.1-predict-sentiment` (`72b98b5`) memvalidasi serta memuat `SentimentClassifier.load()` langsung di `lifespan` dan menyetel `models_loaded["sentiment"] = True`.
+   - Sebaliknya, branch lokal AI (`72b98b5`) memvalidasi serta memuat `SentimentClassifier.load()` langsung di `lifespan` dan menyetel `models_loaded["sentiment"] = True`.
 3. **Risiko Duplikasi & Konflik Branch:**
-   - PR `#20` (`origin/feature/9.2.1-predict-sentiment`, berbasis `feature/6.4.1-predict-intent`) dan branch lokal `feat/wbs-9.2.1-predict-sentiment` (`72b98b5`, berbasis `main`) sama-sama mengubah `app/api/routes/sentiment.py`, `app/ml/sentiment_classifier.py`, `models/sentiment/tfidf-logreg-sentiment-v1/*`, dan `tests/test_sentiment.py`. Keduanya **tidak boleh di-merge paralel tanpa konsolidasi**.
+   - PR `#20` (berbasis branch fitur prediksi intent) dan branch lokal AI (`72b98b5`, berbasis `main`) sama-sama mengubah `app/api/routes/sentiment.py`, `app/ml/sentiment_classifier.py`, `models/sentiment/tfidf-logreg-sentiment-v1/*`, dan `tests/test_sentiment.py`. Keduanya **tidak boleh di-merge paralel tanpa konsolidasi**.
 
-## 6. Protokol Konsolidasi Integrasi `9.2.1`
+## 6. Protokol Konsolidasi Integrasi Prediksi Sentimen
 
 > **Catatan historis:** Bagian ini mendokumentasikan protokol koordinasi sebelum PR `#20` diselaraskan dan di-merge. Untuk kondisi aktual repositori dan layanan Cloud Run saat ini, lihat [Bagian 7. Catatan Pembaruan Status Merge](#7-catatan-pembaruan-status-merge).
 
 1. **Jangan merge PR `#20` (`9043977`) maupun `72b98b5` secara terpisah sebelum keputusan model final ditetapkan.**
 2. **Jika mengintegrasikan model terpilih baru (hasil benchmark 5 model):**
-   - Gunakan **satu PR konsolidasi tunggal** di atas `javara-events-ai:main` (atau setelah `6.4.1` ter-merge ke `main`), dengan `lifespan` startup loading + validasi SHA-256 + status `/health` akurat (mengikuti pola `72b98b5`).
+   - Gunakan **satu PR konsolidasi tunggal** di atas `javara-events-ai:main` (atau setelah PR prediksi intent ter-merge ke `main`), dengan `lifespan` startup loading + validasi SHA-256 + status `/health` akurat (mengikuti pola `72b98b5`).
    - Pastikan seluruh artefak model dibangun di versi runtime `uv.lock` yang tepat (`Python 3.12`, `transformers` / `scikit-learn` ter-pin) agar tidak pernah terjadi error serialisasi lintas versi.
    - Pastikan kesepakatan perubahan `requirements` / `Dockerfile` / Cloud Run RAM jika model transformer dipilih menggantikan model TF-IDF klasik.
 

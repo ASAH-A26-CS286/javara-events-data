@@ -1,12 +1,12 @@
-"""Script Builder Dataset JSON Prototipe Dashboard - WBS 5.4.1.
+"""Script Builder Dataset JSON Prototipe Dashboard.
 
 Proyek: Javara - Event Management & AI-Powered Promotional Content (Asah 2026)
 Tim: A26-CS286
-Penanggung Jawab WBS 5.4.1: Ahmad Zaky Alfuady (DS355B6Y0109)
-Referensi: Kontrak Data v1.2.0, WBS 5.3.1, & hasil agregasi WBS 5.3.2
+Penanggung Jawab: Ahmad Zaky Alfuady (DS355B6Y0109)
+Referensi: Kontrak Data v1.2.0, definisi metrik bisnis, & hasil agregasi EDA
 
 Mengagregasi 4 CSV bersih per event_id tanpa duplikasi join, memvalidasi paritas angka
-terhadap overall_metrics_summary.csv (WBS 5.3.2), dan menulis dashboard_data.json
+terhadap overall_metrics_summary.csv (hasil EDA), dan menulis dashboard_data.json
 (rasio 0-1, 4 desimal, null untuk pembagi 0 / cancelled / unclassified).
 """
 
@@ -49,15 +49,9 @@ def resolve_default_data_dir(base_dir: Path) -> Path:
 
 
 def resolve_default_eda_summary(base_dir: Path) -> Path | None:
-    """Locate WBS 5.3.2 overall_metrics_summary.csv if present."""
+    """Locate EDA overall_metrics_summary.csv if present."""
     candidates = [
         base_dir / "outputs" / "eda" / "tables" / "overall_metrics_summary.csv",
-        base_dir.parent
-        / "wbs_5.3.2_eda"
-        / "outputs"
-        / "eda"
-        / "tables"
-        / "overall_metrics_summary.csv",
     ]
     for p in candidates:
         if p.is_file():
@@ -73,7 +67,7 @@ def safe_ratio(num: int, denom: int) -> float | None:
 
 
 def build_dashboard_payload(data_dir: Path) -> dict[str, object]:
-    """Aggregate clean CSVs into dashboard JSON payload matching WBS 5.3.2 100%."""
+    """Aggregate clean CSVs into dashboard JSON payload matching the EDA summary 100%."""
     events = pd.read_csv(
         data_dir / "events_clean.csv",
         encoding="utf-8",
@@ -194,7 +188,7 @@ def build_dashboard_payload(data_dir: Path) -> dict[str, object]:
         "metadata": {
             "source_type": "synthetic",
             "contract_version": "1.2.0",
-            "disclaimer": "DATA SIMULASI / SYNTHETIC (WBS 12.2.3) - Bukan data operasional aktual UMKM Javara.",
+            "disclaimer": "DATA SIMULASI / SYNTHETIC - Bukan data operasional aktual UMKM Javara.",
             "date_min": str(df["scheduled_date"].min()),
             "date_max": str(df["scheduled_date"].max()),
             "locations": [
@@ -227,7 +221,7 @@ def build_dashboard_payload(data_dir: Path) -> dict[str, object]:
 
 
 def verify_against_eda_summary(payload: dict[str, object], eda_summary_path: Path | None) -> None:
-    """Assert 100% numeric parity with WBS 5.3.2 overall_metrics_summary.csv if available."""
+    """Assert 100% numeric parity with EDA overall_metrics_summary.csv if available."""
     overall = payload["overall_unfiltered"]
     if eda_summary_path is None or not eda_summary_path.is_file():
         return
@@ -244,14 +238,14 @@ def verify_against_eda_summary(payload: dict[str, object], eda_summary_path: Pat
         actual = overall[key]
         if actual != expected:
             raise AssertionError(
-                f"Mismatch metric {key} vs WBS 5.3.2: dashboard={actual} vs eda={expected}"
+                f"Mismatch metric {key} vs EDA: dashboard={actual} vs eda={expected}"
             )
 
 
 def main() -> int:
     """CLI entrypoint."""
     base_dir = Path(__file__).resolve().parent.parent
-    parser = argparse.ArgumentParser(description="Build WBS 5.4.1 dashboard_data.json")
+    parser = argparse.ArgumentParser(description="Build dashboard_data.json")
     parser.add_argument("--data-dir", type=Path, default=None, help="Path to clean CSV directory")
     parser.add_argument(
         "--out-dir",
@@ -263,7 +257,7 @@ def main() -> int:
         "--eda-summary",
         type=Path,
         default=None,
-        help="Optional WBS 5.3.2 overall_metrics_summary.csv",
+        help="Optional EDA overall_metrics_summary.csv",
     )
     args = parser.parse_args()
 
@@ -298,7 +292,7 @@ def main() -> int:
         print(f"Synced HTML : {html_path}")
 
     ov = payload["overall_unfiltered"]
-    print("=== WBS 5.4.1 DASHBOARD PROTOTYPE DATA BUILDER ===")
+    print("=== DASHBOARD PROTOTYPE DATA BUILDER ===")
     print(f"Saved JSON  : {out_json}")
     print(
         f"Events      : {ov['total_events']} | Target: {ov['total_target_participants']} | Reg: {ov['total_registrations']} | Attended: {ov['total_attended']} | Fdb: {ov['feedback_total']} (cls={ov['classified_feedbacks']}, pos={ov['positive_feedbacks']})"

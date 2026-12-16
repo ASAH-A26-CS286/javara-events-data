@@ -1,5 +1,5 @@
 # LAPORAN PENILAIAN KUALITAS & STRUKTUR DATA (DATA ASSESSMENT REPORT)
-**WBS:** 5.2.1 · Assessing Kualitas dan Struktur Data  
+**Cakupan:** Assessing Kualitas dan Struktur Data  
 **Proyek:** Javara - Event Management & AI-Powered Promotional Content  
 **Kode Tim:** A26-CS286  
 **Penanggung Jawab:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist  
@@ -99,11 +99,11 @@ Audit mengevaluasi dataset berdasarkan **5 (lima) dimensi kualitas data standar*
   * **`unclassified` (null):** 101 baris (**1,87%**)
 * **Catatan Metodologi Data Science:**
   > [!IMPORTANT]
-  > Kardinalitas teks berulang (18 template) pada `feedbacks_raw.csv` menegaskan bahwa berkas ini **hanya ditujukan untuk simulasi analitik dashboard performa event dan database seeding Back-End**, bukan sebagai korpus pelatihan (*training dataset*) model NLP Machine Learning. Korpus sentimen bervariasi disusun terpisah pada WBS 5.5.2.
+  > Kardinalitas teks berulang (18 template) pada `feedbacks_raw.csv` menegaskan bahwa berkas ini **hanya ditujukan untuk simulasi analitik dashboard performa event dan database seeding Back-End**, bukan sebagai korpus pelatihan (*training dataset*) model NLP Machine Learning. Korpus sentimen bervariasi disusun terpisah pada `data/sentiment/`.
 
 ---
 
-## 4. MATRIKS ANOMALI DATA & RENCANA AKSI PEMBERSIHAN (WBS 5.2.2)
+## 4. MATRIKS ANOMALI DATA & RENCANA AKSI PEMBERSIHAN
 
 Audit `scripts/assess_data.py` mengidentifikasi total **1.869 temuan anomali lintas 22 kategori** pada skala **~1–3% per jenis** (beserta dampak turunannya pada saat pembersihan):
 
@@ -136,4 +136,4 @@ Audit `scripts/assess_data.py` mengidentifikasi total **1.869 temuan anomali lin
 
 ## 5. KESIMPULAN & REKOMENDASI
 
-Dataset mentah v1.2.0 telah diaudit secara menyeluruh dan menyertakan tantangan *data wrangling* realistis berskala **1–3% per jenis anomali** lintas keempat entitas. Seluruh temuan anomali siap dieksekusi pembersihannya secara *idempotent* dan transparan melalui `scripts/clean_data.py` (WBS 5.2.2).
+Dataset mentah v1.2.0 telah diaudit secara menyeluruh dan menyertakan tantangan *data wrangling* realistis berskala **1–3% per jenis anomali** lintas keempat entitas. Seluruh temuan anomali siap dieksekusi pembersihannya secara *idempotent* dan transparan melalui `scripts/clean_data.py`.

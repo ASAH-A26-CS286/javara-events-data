@@ -1,4 +1,4 @@
-"""Transformasi fitur teks dan eksperimen pipeline sentimen (WBS 9.1.3)."""
+"""Transformasi fitur teks dan eksperimen pipeline sentimen."""
 
 from __future__ import annotations
 

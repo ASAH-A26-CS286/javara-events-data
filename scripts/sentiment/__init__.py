@@ -1,4 +1,4 @@
-"""Modul preprocessing, feature engineering, training, dan evaluasi sentimen (WBS 9.1.1-9.1.3)."""
+"""Modul preprocessing, feature engineering, training, dan evaluasi sentimen."""
 
 __all__ = [
     "DEFAULT_DATA_DIR",

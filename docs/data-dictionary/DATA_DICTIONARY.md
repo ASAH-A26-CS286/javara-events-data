@@ -115,7 +115,7 @@ Dataset ini dirancang untuk mendukung operasional pengelolaan kegiatan promosi p
 ## 4. KAMUS FITUR PERHITUNGAN METRIK BISNIS (BUSINESS METRICS)
 
 > [!NOTE]
-> **Disclaimer Metrik:** Kolom *Target Ideal* di bawah ini merupakan **asumsi benchmark internal untuk simulasi dashboard analitik data sintetis**, bukan target resmi dari manajemen UMKM Javara. Seluruh metrik dihitung dan disimpan dalam skala **rasio `0–1` (4 desimal)** selaras `api-contract.md` §3.1 dan `wbs.md` 5.3.1, dengan *guard clause* pencegah error *division by zero*. Tampilan persentase hanya dikonversi pada lapisan UI Front-End.
+> **Disclaimer Metrik:** Kolom *Target Ideal* di bawah ini merupakan **asumsi benchmark internal untuk simulasi dashboard analitik data sintetis**, bukan target resmi dari manajemen UMKM Javara. Seluruh metrik dihitung dan disimpan dalam skala **rasio `0–1` (4 desimal)** selaras `api-contract.md` §3.1, dengan *guard clause* pencegah error *division by zero*. Tampilan persentase hanya dikonversi pada lapisan UI Front-End.
 
 | Nama Metrik | Formula Matematis & Guard Clause | Tipe Output | Interpretasi Bisnis Javara | Target Ideal (Simulasi) |
 |---|---|:---:|---|:---:|

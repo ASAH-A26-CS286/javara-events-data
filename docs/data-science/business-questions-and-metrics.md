@@ -4,7 +4,6 @@
 Javara\
 **Tim:** A26-CS286\
 **Area:** Data Science\
-**ID WBS:** 5.3.1\
 **Penanggung Jawab:** Ahmad Zaky Alfuady
 
 ## 1. Pendahuluan

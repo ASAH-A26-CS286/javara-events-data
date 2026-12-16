@@ -1,27 +1,27 @@
-﻿# LAPORAN ANALISIS EDA & PERTANYAAN BISNIS EVENT JAVARA â€” WBS 5.3.2
+﻿# LAPORAN ANALISIS EDA & PERTANYAAN BISNIS EVENT JAVARA
 
 **Proyek:** Javara - Event Management & AI-Powered Promotional Content (Tim A26-CS286, Asah 2026)
-**Penanggung Jawab WBS 5.3.2:** Ahmad Zaky Alfuady (`DS355B6Y0109`) â€“ Data Science Specialist
-**Acuan Utama:** `contracts/DATA_CONTRACT.md` (v1.2.0), `docs/data-science/business-questions-and-metrics.md` (WBS 5.3.1), & `docs/reports/DATA_CLEANING_REPORT.md`
+**Penanggung Jawab:** Ahmad Zaky Alfuady (`DS355B6Y0109`) â€“ Data Science Specialist
+**Acuan Utama:** `contracts/DATA_CONTRACT.md` (v1.2.0), `docs/data-science/business-questions-and-metrics.md`, & `docs/reports/DATA_CLEANING_REPORT.md`
 **Tanggal Rilis:** 5 Desember 2026
 **Status Dokumen:** **`VALIDATED (MATCHES SPRINT 1 METRICS 100%)`**
 
 > [!IMPORTANT]
-> **Pernyataan Data Sintetis & Keterbatasan (WBS 12.2.3):**
+> **Pernyataan Data Sintetis & Keterbatasan:**
 > Seluruh hasil eksplorasi, angka metrik, dan temuan pada laporan ini dihitung dari **dataset bersih sintetis** (`data/clean/*.csv`). Hasil ini **tidak** menggambarkan performa operasional aktual UMKM Javara di dunia nyata. Khusus untuk ulasan peserta (`feedbacks_clean.csv`), seluruh 5.162 baris berasal dari **18 template kalimat simulasi yang diulang**, sehingga analisis sentimen hanya merepresentasikan skenario prototipe.
 
 ---
 
 ## 1. Tujuan Analisis & Pemetaan Path Repositori
 
-Analisis ini bertujuan mengevaluasi performa kegiatan promosi UMKM Javara secara terukur melalui 4 kelompok pertanyaan bisnis (`WBS 5.3.1`), memvalidasi integritas data bersih pasca-cleaning, serta menyiapkan dasar statistik yang sinkron untuk prototipe dashboard (`WBS 5.4.1`).
+Analisis ini bertujuan mengevaluasi performa kegiatan promosi UMKM Javara secara terukur melalui 4 kelompok pertanyaan bisnis, memvalidasi integritas data bersih pasca-cleaning, serta menyiapkan dasar statistik yang sinkron untuk prototipe dashboard.
 
 * **Pemetaan Struktur Resmi `javara-events-data` v1.2.0:**
   * Skrip analisis: [`scripts/run_eda_analysis.py`](../../scripts/run_eda_analysis.py)
-  * Notebook tereksekusi: [`notebooks/5.3.2-eda-business-analysis.ipynb`](../../notebooks/5.3.2-eda-business-analysis.ipynb)
+  * Notebook tereksekusi: [`notebooks/eda-business-analysis.ipynb`](../../notebooks/eda-business-analysis.ipynb)
   * Tabel agregasi (`UTF-8`, rasio `0â€“1` 4 desimal): [`outputs/eda/tables/`](../../outputs/eda/tables/) (6 berkas CSV)
   * Grafik visualisasi (`180 DPI`): [`outputs/eda/figures/`](../../outputs/eda/figures/) (8 berkas PNG)
-  * Laporan analisis: `docs/reports/5.3.2-eda-business-analysis.md` (menempati `docs/reports/` sesuai konvensi v1.2.0).
+  * Laporan analisis: `docs/reports/eda-business-analysis.md` (menempati `docs/reports/` sesuai konvensi v1.2.0).
 
 ---
 
@@ -126,10 +126,10 @@ Sesuai `DATA_CONTRACT.md` Â§3.3, `clean_data.py`, dan `business-questions-and-
 
 ---
 
-## 6. Batasan Data & Catatan Teknis (WBS 12.2.3)
+## 6. Batasan Data & Catatan Teknis
 
 1. Seluruh angka berasal dari **data sintetis** (`seed=42`) periode Jan 2025 â€“ Des 2026 (`320` event).
-2. 18 template teks berulang di `feedbacks_clean.csv` bersifat simulasi dashboard/seeding, **bukan** korpus pelatihan NLP produksi (`WBS 5.5.2` disediakan terpisah).
+2. 18 template teks berulang di `feedbacks_clean.csv` bersifat simulasi dashboard/seeding, **bukan** korpus pelatihan NLP produksi (dataset feedback sentimen `data/sentiment/` disediakan terpisah).
 3. Tidak ada uji kausalitas dunia nyata; selisih kecil antar-tema (`2,65 pp`) dan antar-kolaborator (`5,00 pp`) dipengaruhi variasi acak generator sintetis.
 
 ---
@@ -148,7 +148,7 @@ Sesuai `DATA_CONTRACT.md` Â§3.3, `clean_data.py`, dan `business-questions-and-
 | 8 | Analisis komparasi `javara_store_kemang` vs `partner_location` lengkap | Tersimpan di `location_comparison.csv` & Grafik 01/05 | PASS |
 | 9 | Analisis sentimen per `theme` & `collaborator` (termasuk kecukupan sampel `n`) | Tersimpan di `feedback_by_theme.csv` & `feedback_by_collaborator.csv` | PASS |
 | 10 | Menghasilkan minimal 8 visualisasi PNG berkualitas & terbaca jelas | 8 file PNG (`180 DPI`, ukuran >10 KB, judul + `n` + label jelas) | PASS |
-| 11 | Notebook `.ipynb` valid dan benar-benar tereksekusi dengan output nyata | 7 sel kode `5.3.2-eda-business-analysis.ipynb` tereksekusi nyata (`exit 0`) | PASS |
+| 11 | Notebook `.ipynb` valid dan benar-benar tereksekusi dengan output nyata | 7 sel kode `eda-business-analysis.ipynb` tereksekusi nyata (`exit 0`) | PASS |
 | 12 | Skrip `scripts/run_eda_analysis.py` deterministik & mendukung mode drop-in/argumen | Mendukung `data/clean/` & `--data-dir` / `--out-dir` | PASS |
 | 13 | Transparansi penuh batasan data sintetis & 18 template teks feedback | Dicantumkan di banner, Â§2, Â§4.D, Â§6, & notebook | PASS |
 | 14 | Penyelarasan struktur path v1.2.0 (`scripts/`, `notebooks/`, `outputs/eda/`, `docs/reports/`) | 100% mengikuti konvensi repositori `javara-events-data` | PASS |

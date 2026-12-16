@@ -1,5 +1,5 @@
 """
-Script Audit Kualitas dan Struktur Data (Assessing Data) - WBS 5.2.1
+Script Audit Kualitas dan Struktur Data (Assessing Data)
 Proyek: Javara Event Management & AI-Powered Promotional Content
 Tim: A26-CS286
 Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898) - Data Science Specialist
@@ -55,7 +55,7 @@ def pct(count, total):
 
 def run_assessment():
     print("=" * 78)
-    print("LAPORAN AUDIT PENILAIAN KUALITAS & STRUKTUR DATA (WBS 5.2.1)")
+    print("LAPORAN AUDIT PENILAIAN KUALITAS & STRUKTUR DATA")
     print("Auditor: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898)")
     print("Versi Kontrak Acuan: Kontrak Data v1.2.0 & Kontrak API v1.2-draft")
     print("=" * 78)

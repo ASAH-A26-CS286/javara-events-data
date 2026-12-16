@@ -1,4 +1,4 @@
-"""Preprocessing teks dan audit dataset sentimen bebas kebocoran data (WBS 9.1.1)."""
+"""Preprocessing teks dan audit dataset sentimen bebas kebocoran data."""
 
 from __future__ import annotations
 

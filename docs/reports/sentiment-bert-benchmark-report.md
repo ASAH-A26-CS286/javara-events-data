@@ -1,4 +1,4 @@
-# Laporan Benchmark 5 Kandidat Model Sentimen (WBS 9.1.2 & 9.1.3)
+# Laporan Benchmark 5 Kandidat Model Sentimen
 
 ## 1. Ringkasan Eksekutif & Protokol Eksperimen
 Eksperimen ini membandingkan **5 kandidat model klasifikasi sentimen** Bahasa Indonesia secara adil dan bebas kebocoran data di atas **`feedback_train.csv`** (`320` baris, `80` klaster `cluster_id` unik, seimbang `160` `positive` / `160` `negative`, `0` missing values, `0` duplikat teks, `0` baris emoji).

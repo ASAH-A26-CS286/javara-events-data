@@ -1,11 +1,11 @@
-# KONTRAK DATA DATASET SYNTHETIC (WBS 1.1.4)
+# KONTRAK DATA DATASET SYNTHETIC
 **Program:** Asah 2026 led by Dicoding supported by GoTo  
 **Tim Capstone:** A26-CS286  
 **Mitra UMKM:** Javara (Food and Beverage / Artisan Pangan Indonesia)  
 **Judul Proyek:** Javara - Event Management & AI-Powered Promotional Content  
 **Penyusun:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist  
 **Peninjau / Kolaborator:** Naufal Falah Abdurrazaq (`AE005B6Y1952` - Next-Gen AI Lead), Bardana Eka Nugraha (`FS009B6Y1854` - Back-End Lead), Aminadab Yunus (`AE355B6Y0166` - Next-Gen AI Engineer)  
-**Referensi Penyelarasan:** `api-contract.md` (v1.2-draft, 26 November 2026) & `wbs.md` (v3.2)  
+**Referensi Penyelarasan:** `api-contract.md` (v1.2-draft, 26 November 2026)  
 **Tanggal Efektif:** 28 November 2026  
 **Versi Dokumen:** 1.2.0  
 **Status Dokumen:** Disepakati & Disinkronkan dengan Kontrak API v1.2-draft
@@ -118,7 +118,7 @@ Menyimpan teks ulasan dari peserta yang terbukti hadir, dikumpulkan H+1 pasca-ac
 Seluruh timestamp pada dataset, database, dan payload API disimpan dalam format ISO 8601 **UTC berakhiran `Z`** (`YYYY-MM-DDTHH:mm:ssZ`), dengan dukungan opsional milidetik (`YYYY-MM-DDTHH:mm:ss.sssZ`, format standar keluaran `Date.toISOString()` pada Node.js/BE). Offset selain `Z` (seperti `+07:00`) tidak digunakan pada payload data maupun API. Untuk teks yang dibaca manusia pada antarmuka web (FE), caption promosi, teks tempel gambar, dan balasan bot Telegram, waktu dikonversi ke Waktu Indonesia Barat (**WIB / `Asia/Jakarta`**, UTC+7).
 
 ### 3.3. Rumus 5 Metrik Bisnis Utama (Skala Rasio `0–1`, 4 Desimal — Persentase Hanya untuk Tampilan UI)
-Selaras dengan `api-contract.md` §3.1 dan `wbs.md` 5.3.1, seluruh nilai metrik di lapisan penyimpanan data, perhitungan Data Science, dan payload API disimpan sebagai **rasio pada skala `0–1`** dengan pembulatan **4 angka di belakang koma (`decimal_places: 4`)**. Konversi ke tampilan persentase hanya dilakukan di lapisan antarmuka pengguna (Front-End UI).
+Selaras dengan `api-contract.md` §3.1, seluruh nilai metrik di lapisan penyimpanan data, perhitungan Data Science, dan payload API disimpan sebagai **rasio pada skala `0–1`** dengan pembulatan **4 angka di belakang koma (`decimal_places: 4`)**. Konversi ke tampilan persentase hanya dilakukan di lapisan antarmuka pengguna (Front-End UI).
 
 1. **`fill_rate` (Rasio Keterisian Kuota):**
    $$\text{fill\_rate} = \begin{cases} \text{round}\left(\frac{\text{total\_registrations}}{\text{target\_participants}}, 4\right) & \text{jika } \text{target\_participants} > 0 \\ \text{null} & \text{jika } \text{target\_participants} \le 0 \end{cases}$$

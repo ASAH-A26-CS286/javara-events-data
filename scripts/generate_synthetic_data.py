@@ -8,7 +8,7 @@ Versi Kontrak: v1.2.0 (Selaras Kontrak API v1.2-draft & Prisma ORM)
 
 Catatan Teknis:
 - Berkas feedbacks_raw.csv di sini khusus untuk simulasi metrik bisnis dashboard dan database seeder.
-- Dataset pelatihan model klasifikasi NLP sentimen disediakan secara khusus dan independen pada WBS 5.5.2.
+- Dataset pelatihan model klasifikasi NLP sentimen disediakan secara khusus dan independen oleh scripts/generate_feedback_dataset.py (data/sentiment/).
 """
 
 import csv

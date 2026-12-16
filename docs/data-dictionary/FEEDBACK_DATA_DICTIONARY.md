@@ -1,26 +1,26 @@
-# KAMUS DATA DATASET FEEDBACK SENTIMEN SINTETIS (WBS 5.5.2)
+# KAMUS DATA DATASET FEEDBACK SENTIMEN SINTETIS
 
-**WBS:** 5.5.2 · Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran<br>
+**Cakupan:** Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran<br>
 **Proyek:** Javara - Event Management & AI-Powered Promotional Content<br>
 **Tim Capstone:** A26-CS286 (Program Asah 2026 led by Dicoding supported by GoTo)<br>
 **Mitra UMKM:** Javara (Food and Beverage / Artisan Pangan Lokal Indonesia)<br>
 **Penyusun:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist<br>
-**Referensi Kontrak & Tugas:** `contracts/DATA_CONTRACT.md` (v1.2.0), `api-contract.md` (v1.2-draft), & Spesifikasi WBS `5.5.2`<br>
+**Referensi Kontrak:** `contracts/DATA_CONTRACT.md` (v1.2.0) & `api-contract.md` (v1.2-draft)<br>
 **Tanggal Rilis:** 5 Desember 2026<br>
 **Versi Dokumen:** 1.0.0<br>
 **Klasifikasi:** Data Sintetis (*Synthetic Sentiment Dataset for Model Training & Evaluation*)
 
 > [!IMPORTANT]
-> **Pernyataan Keterbatasan & Pelabelan Data Sintetis (WBS 12.2.3):**<br>
-> Seluruh 400 baris ulasan peserta pada dataset WBS 5.5.2 ini merupakan **data sintetis (*synthetic*)** yang disusun secara terprogram (`seed=42`) untuk kebutuhan pelatihan, eksperimen, dan pengujian model klasifikasi sentimen biner (`positive` / `negative`). Dataset ini **bukan** ulasan aktual peserta kegiatan UMKM Javara, tidak memuat informasi pribadi nyata, serta **terpisah secara tegas** dari `data/clean/feedbacks_clean.csv` (artefak Sprint 1 untuk *database seeding* Back-End dan simulasi dashboard).
+> **Pernyataan Keterbatasan & Pelabelan Data Sintetis:**<br>
+> Seluruh 400 baris ulasan peserta pada dataset ini merupakan **data sintetis (*synthetic*)** yang disusun secara terprogram (`seed=42`) untuk kebutuhan pelatihan, eksperimen, dan pengujian model klasifikasi sentimen biner (`positive` / `negative`). Dataset ini **bukan** ulasan aktual peserta kegiatan UMKM Javara, tidak memuat informasi pribadi nyata, serta **terpisah secara tegas** dari `data/clean/feedbacks_clean.csv` (artefak Sprint 1 untuk *database seeding* Back-End dan simulasi dashboard).
 
 ---
 
 ## 1. Pemetaan Path Repositori & Pemisahan Entitas
 
-Sesuai struktur resmi repositori `javara-events-data` v1.2.0 yang disetujui pada PR #2, penempatan berkas deliverable WBS 5.5.2 diselaraskan dari usulan folder generik dokumen spesifikasi tugas `5.5.2.md` sebagai berikut:
+Sesuai struktur resmi repositori `javara-events-data` v1.2.0 yang disetujui pada PR #2, penempatan berkas dataset feedback sentimen diselaraskan dari usulan path awal sebagai berikut:
 
-| Komponen pada Spesifikasi `5.5.2.md` | Path Aktual di `javara-events-data` | Keterangan Penyelarasan |
+| Usulan Path Awal | Path Aktual di `javara-events-data` | Keterangan Penyelarasan |
 |---|---|---|
 | `data/synthetic/feedback_full.csv` | `data/sentiment/feedback_full.csv` | Menempati folder khusus dataset sentimen Sprint 2 (`data/sentiment/`) sesuai `README.md` v1.2.0 |
 | `data/synthetic/feedback_train.csv` | `data/sentiment/feedback_train.csv` | Subset pelatihan 80% (320 baris / 80 klaster) |
@@ -31,7 +31,7 @@ Sesuai struktur resmi repositori `javara-events-data` v1.2.0 yang disetujui pada
 
 ### Perbedaan dengan `data/clean/feedbacks_clean.csv`
 * **`data/clean/feedbacks_clean.csv` (Sprint 1):** Dataset relasional berisi 5.162 baris (berasal dari 18 template teks berulang + 3,49% (180 baris) dengan sentimen kosong/unclassified) khusus untuk simulasi metrik dashboard (`positive_feedback_rate`) dan *database seeding* Back-End (`FDB-YYYYMMDD-XXXX`).
-* **`data/sentiment/feedback_*.csv` (WBS 5.5.2 — Sprint 2):** Dataset korpus teks beragam berisi 400 ujaran unik bebas duplikasi (format ID `SFB-0001` s/d `SFB-0400`) khusus untuk pelatihan dan evaluasi model NLP klasifikasi sentimen biner.
+* **`data/sentiment/feedback_*.csv` (Sprint 2):** Dataset korpus teks beragam berisi 400 ujaran unik bebas duplikasi (format ID `SFB-0001` s/d `SFB-0400`) khusus untuk pelatihan dan evaluasi model NLP klasifikasi sentimen biner.
 
 ---
 
@@ -44,7 +44,7 @@ Seluruh tiga berkas CSV (`feedback_full.csv`, `feedback_train.csv`, `feedback_te
 | 1 | `feedback_id` | String | NO | `SFB-0001` s/d `SFB-0400` | Primary Key unik (prefix `SFB` membedakannya dari entitas relasional `FDB-*`) | `SFB-0001` |
 | 2 | `text` | String | NO | 15–300 karakter (aktual: 32–169), sudah di-*trim* | Ujaran opini peserta bahasa Indonesia terkait pengalaman event Javara | `Seru banget ngeracik teh rempah sendiri!` |
 | 3 | `sentiment` | Enum String | NO | `positive` atau `negative` (`snake_case`) | Label target klasifikasi sentimen biner (selaras Kontrak Data v1.2.0) | `positive` |
-| 4 | `source_type` | Enum String | NO | Selalu `"synthetic"` | Penanda eksplisit sumber pembangkitan data fiktif (WBS 12.2.3) | `synthetic` |
+| 4 | `source_type` | Enum String | NO | Selalu `"synthetic"` | Penanda eksplisit sumber pembangkitan data fiktif | `synthetic` |
 | 5 | `aspect` | Enum String | NO | Salah satu dari 7 aspek domain event Javara (`snake_case`) | Kategori aspek utama yang dibahas dalam komentar peserta | `event_experience` |
 | 6 | `style` | Enum String | NO | `formal`, `informal`, `typo_slang`, `implicit` | Ragam gaya bahasa penulisan komentar | `informal` |
 | 7 | `cluster_id` | String | NO | `pos_c01`..`pos_c50` atau `neg_c01`..`neg_c50` | Penanda kelompok skenario semantik (4 variasi gaya/klaster) untuk isolasi split | `pos_c01` |

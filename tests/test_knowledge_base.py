@@ -1,4 +1,4 @@
-"""Tests for WBS 5.5.3 knowledge base structure, status markers, and source register."""
+"""Tests for the knowledge base structure, status markers, and source register."""
 
 from __future__ import annotations
 

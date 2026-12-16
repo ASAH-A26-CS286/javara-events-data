@@ -1,5 +1,5 @@
 """
-Script Generator & Splitter Dataset Intent Berlabel - WBS 5.5.1
+Script Generator & Splitter Dataset Intent Berlabel
 Proyek: Javara Event Management & AI-Powered Promotional Content
 Tim: A26-CS286
 Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898) - Data Science Specialist
@@ -2417,7 +2417,7 @@ RAW_CLUSTERS = {
 
 def generate_and_split():
     print("=" * 70)
-    print("GENERATOR & ANTI-LEAKAGE SPLITTER DATASET INTENT (WBS 5.5.1)")
+    print("GENERATOR & ANTI-LEAKAGE SPLITTER DATASET INTENT")
     print("Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898)")
     print("=" * 70)
 

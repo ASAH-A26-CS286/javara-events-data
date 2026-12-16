@@ -1,4 +1,4 @@
-"""Pengujian unit dan integrasi untuk pipeline sentimen WBS 9.1.1-9.1.3."""
+"""Pengujian unit dan integrasi untuk pipeline sentimen."""
 
 from __future__ import annotations
 

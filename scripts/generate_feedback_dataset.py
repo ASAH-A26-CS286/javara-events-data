@@ -1,4 +1,4 @@
-"""Script Generator & Splitter Dataset Feedback Sentimen Sintetis - WBS 5.5.2.
+"""Script Generator & Splitter Dataset Feedback Sentimen Sintetis.
 
 Proyek: Javara Event Management & AI-Powered Promotional Content (Asah 2026)
 Tim: A26-CS286
@@ -1801,7 +1801,7 @@ def main() -> int:
     write_csv(SENTIMENT_DIR / "feedback_test.csv", test_rows)
 
     print("=" * 72)
-    print("GENERATOR & SPLITTER DATASET FEEDBACK SENTIMEN SINTETIS (WBS 5.5.2)")
+    print("GENERATOR & SPLITTER DATASET FEEDBACK SENTIMEN SINTETIS")
     print("Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898)")
     print("=" * 72)
     print(

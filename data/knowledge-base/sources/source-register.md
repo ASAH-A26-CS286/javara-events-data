@@ -1,6 +1,6 @@
 # Register Sumber Pengetahuan Javara (Source Register)
 
-Dokumen ini mencatat seluruh sumber publik nyata yang diakses pada **`2026-12-05`**, referensi internal proyek (`read-only`), serta daftar eksplisit sumber/informasi yang gagal diakses atau belum dapat diverifikasi untuk menyusun **Knowledge Base WBS 5.5.3**. Bukti mentah respons HTTP tercatat pada berkas audit `fetched_sources_log.json`.
+Dokumen ini mencatat seluruh sumber publik nyata yang diakses pada **`2026-12-05`**, referensi internal proyek (`read-only`), serta daftar eksplisit sumber/informasi yang gagal diakses atau belum dapat diverifikasi untuk menyusun **Knowledge Base**. Bukti mentah respons HTTP tercatat pada berkas audit `fetched_sources_log.json`.
 
 ---
 
