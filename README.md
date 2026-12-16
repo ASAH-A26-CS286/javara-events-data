@@ -209,7 +209,7 @@ javara-events-data/
 │   └── knowledge-base/                    # Korpus RAG publik vs FAQ dummy + source-register.md
 ├── docs/
 │   ├── data-dictionary/                   # Kamus data entitas, intent, dan feedback sentimen
-│   ├── data-science/                      # Pertanyaan bisnis, spesifikasi dashboard, dan panduan admin
+│   ├── data-science/                      # Pertanyaan bisnis dan spesifikasi dashboard
 │   └── reports/                           # Laporan assessment, cleaning, EDA, WBS 9, 9.1.1, dan 12.2.3
 ├── notebooks/                             # Notebook EDA (5.3.2) & benchmark 5 model sentimen (WBS 9)
 ├── outputs/
@@ -233,7 +233,6 @@ javara-events-data/
 | Pertanyaan Bisnis, EDA, & Temuan `5.3.3` | [docs/data-science/business-questions-and-metrics.md](docs/data-science/business-questions-and-metrics.md) · [docs/reports/5.3.2-eda-business-analysis.md](docs/reports/5.3.2-eda-business-analysis.md) · [docs/reports/5.3.3-temuan-rekomendasi-batasan.md](docs/reports/5.3.3-temuan-rekomendasi-batasan.md) · [docs/data-science/5.4.1-dashboard-prototype-spec.md](docs/data-science/5.4.1-dashboard-prototype-spec.md) |
 | Pemodelan Sentimen (`WBS 9`) & Benchmark 5 Model | [docs/reports/wbs-9-preprocessing-report.md](docs/reports/wbs-9-preprocessing-report.md) · [docs/reports/wbs-9-model-comparison.md](docs/reports/wbs-9-model-comparison.md) · [docs/reports/wbs-9-sentiment-tuning.md](docs/reports/wbs-9-sentiment-tuning.md) · [docs/reports/wbs-9-bert-benchmark-report.md](docs/reports/wbs-9-bert-benchmark-report.md) · [docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md](docs/reports/wbs-9-reconciliation-pr6-vs-pr20.md) · [notebooks/wbs-9-model-benchmark-colab.ipynb](notebooks/wbs-9-model-benchmark-colab.ipynb) |
 | Validasi Manual (`WBS 9.1.1`) | [docs/reports/wbs-9-1-1-manual-validation-report.md](docs/reports/wbs-9-1-1-manual-validation-report.md) · [outputs/sentiment/manual_validation/adjudication_consensus.csv](outputs/sentiment/manual_validation/adjudication_consensus.csv) |
-| Panduan Admin Dashboard & Sentimen (`12.2.2`) | [docs/data-science/12.2.2-admin-dashboard-guide.md](docs/data-science/12.2.2-admin-dashboard-guide.md) |
 | Keterbatasan & Rekomendasi (`12.2.3`) | [docs/reports/12.2.3-limitations-and-recommendations.md](docs/reports/12.2.3-limitations-and-recommendations.md) |
 | Laporan Dataset Sentimen & Knowledge Base | [docs/reports/FEEDBACK_DATASET_REPORT.md](docs/reports/FEEDBACK_DATASET_REPORT.md) · [data/knowledge-base/README.md](data/knowledge-base/README.md) · [data/knowledge-base/sources/source-register.md](data/knowledge-base/sources/source-register.md) |
 
