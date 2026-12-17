@@ -1,6 +1,6 @@
-# Laporan Hyperparameter Tuning & Eksperimen Fitur Sentimen (WBS 9.1.3)
+# Laporan Hyperparameter Tuning & Eksperimen Fitur Sentimen
 
-**WBS:** 9.1.3 — Hyperparameter Tuning (`GridSearchCV`) & Eksperimen Feature Engineering (`exp_001`)
+**Cakupan:** Hyperparameter Tuning (`GridSearchCV`) & Eksperimen Feature Engineering (`exp_001`)
 **Repositori:** `javara-events-data` (`ASAH-A26-CS286`)
 **Modul & Artefak Terkait:** `scripts/sentiment/train.py`, `scripts/sentiment/features.py`, `outputs/sentiment/tuning_cv.csv`, `outputs/sentiment/exp001_*`
 
@@ -8,7 +8,7 @@
 
 ## 1. Hyperparameter Tuning Baseline (Train-Only `GridSearchCV`)
 
-Tuning dijalankan pada model pemenang WBS 9.1.2 (**Logistic Regression**) menggunakan `GridSearchCV` dengan `StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)`, `groups=cluster_id`, dan `scoring="f1_macro"` khusus pada `feedback_train.csv` (`320` baris).
+Tuning dijalankan pada model pemenang perbandingan model (**Logistic Regression**) menggunakan `GridSearchCV` dengan `StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)`, `groups=cluster_id`, dan `scoring="f1_macro"` khusus pada `feedback_train.csv` (`320` baris).
 
 Ruang pencarian `12` kombinasi:
 - `classifier__C`: `[0.1, 1, 10]`

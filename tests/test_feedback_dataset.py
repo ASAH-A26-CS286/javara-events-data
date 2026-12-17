@@ -1,4 +1,4 @@
-"""Tests for WBS 5.5.2 synthetic sentiment feedback dataset and stratified cluster split."""
+"""Tests for the synthetic sentiment feedback dataset and stratified cluster split."""
 
 from __future__ import annotations
 

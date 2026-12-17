@@ -1,9 +1,9 @@
-# Pedoman Anotasi Manual Sentimen Ulasan Event Javara (WBS 9.1.1)
+# Pedoman Anotasi Manual Sentimen Ulasan Event Javara
 
 ## 1. Tujuan & Batasan Paket Validasi Ini
 Paket ini disusun sebagai **audit kualitas label sintetis dan kesepakatan antar-penilai (*inter-annotator agreement* / Cohen's Kappa)** menggunakan sampel terstratifikasi *blind* sebanyak **40 ulasan** dari data latih (`feedback_train.csv`).
 
-**Pernyataan Penting:** Paket ini **bukan** evaluasi holdout peserta nyata (*real-user holdout*), karena data masukan yang diaudit masih bersumber dari dataset sintetis WBS `5.5.2`.
+**Pernyataan Penting:** Paket ini **bukan** evaluasi holdout peserta nyata (*real-user holdout*), karena data masukan yang diaudit masih bersumber dari dataset feedback sentimen sintetis (`data/sentiment/`).
 
 ## 2. Prinsip Kerja Penilai (*Blind Protocol*)
 1. Berkas kerja yang diisi penilai adalah `reviewer_template_blind.csv` (kolom: `sample_id,text,reviewer_label,ambiguity_flag,notes`).

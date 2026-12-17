@@ -1,5 +1,5 @@
 """
-Script Pembersihan Data (Data Cleaning) dan Pencatatan Log - WBS 5.2.2
+Script Pembersihan Data (Data Cleaning) dan Pencatatan Log
 Proyek: Javara Event Management & AI-Powered Promotional Content
 Tim: A26-CS286
 Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898) - Data Science Specialist
@@ -91,7 +91,7 @@ def resolve_log_timestamp(timestamp_arg: str) -> str:
 
 def run_cleaning_pipeline(log_timestamp: str = DEFAULT_LOG_TIMESTAMP):
     print("=" * 78)
-    print("MENJALANKAN PIPELINE PEMBERSIHAN DATA (DATA CLEANING) - WBS 5.2.2")
+    print("MENJALANKAN PIPELINE PEMBERSIHAN DATA (DATA CLEANING)")
     print("Penanggung Jawab: Krisna Indra Sakti Wibowo Nugroho (DS002B6Y1898)")
     print("Versi Kontrak: v1.2.0")
     print("=" * 78)

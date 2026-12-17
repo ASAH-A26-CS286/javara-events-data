@@ -1,10 +1,10 @@
-# LAPORAN VALIDASI DATASET FEEDBACK SENTIMEN SINTETIS (WBS 5.5.2)
+# LAPORAN VALIDASI DATASET FEEDBACK SENTIMEN SINTETIS
 
-**WBS:** 5.5.2 · Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran<br>
+**Cakupan:** Dataset Feedback Berlabel Sintetis + Split Train/Test Tanpa Kebocoran<br>
 **Proyek:** Javara - Event Management & AI-Powered Promotional Content<br>
 **Tim Capstone:** A26-CS286 (Asah 2026 led by Dicoding supported by GoTo)<br>
 **Penanggung Jawab:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist<br>
-**Status Integrasi:** `main` (digabungkan melalui PR #4 dari `feat/wbs-5.5.2-feedback-dataset`)<br>
+**Status Integrasi:** `main` (digabungkan melalui PR #4)<br>
 **Tanggal Validasi:** 5 Desember 2026<br>
 **Status Validasi:** **`VALIDATED (ALL CHECKS PASSED)`**
 
@@ -15,7 +15,7 @@
 
 ## 1. Daftar Berkas Deliverable & Pemetaan Struktur Repositori
 
-Seluruh artefak WBS 5.5.2 ditempatkan mengikuti struktur resmi `javara-events-data` v1.2.0 (`main`, PR #4), sedangkan berkas placeholder `data/sentiment/.gitkeep` telah dihapus:
+Seluruh artefak dataset feedback sentimen ditempatkan mengikuti struktur resmi `javara-events-data` v1.2.0 (`main`, PR #4), sedangkan berkas placeholder `data/sentiment/.gitkeep` telah dihapus:
 
 | No | Berkas Deliverable | Lokasi Spesifikasi Generik (`5.5.2.md`) | Ukuran / Volume | Status |
 |:--:|---|---|---:|---|
@@ -34,7 +34,7 @@ Seluruh artefak WBS 5.5.2 ditempatkan mengikuti struktur resmi `javara-events-da
 * **Distribusi Kelas Biner (`sentiment`):**
   * `positive`: **200 baris (50,0%)** — 50 klaster (`pos_c01` s/d `pos_c50`).
   * `negative`: **200 baris (50,0%)** — 50 klaster (`neg_c01` s/d `neg_c50`).
-  * *Memenuhi syarat minimal WBS 5.5.2 ($\ge 150$ sampel/kelas dan $\ge 300$ total).*
+  * *Memenuhi syarat minimal dataset ($\ge 150$ sampel/kelas dan $\ge 300$ total).*
 
 ---
 
@@ -149,7 +149,7 @@ Seluruh artefak WBS 5.5.2 ditempatkan mengikuti struktur resmi `javara-events-da
 | 2 | Jumlah per kelas seimbang & $\ge 150$/kelas | `200` `positive` + `200` `negative` | PASS |
 | 3 | Skema 7 kolom wajib tepat & 0 null | Header persis 7 kolom, `0` null/kosong | PASS |
 | 4 | Enum sentimen `snake_case` huruf kecil | `{'positive', 'negative'}` 100% | PASS |
-| 5 | Pelabelan eksplisit sumber data sintetis | Kolom `source_type == "synthetic"` + disclaimer WBS 12.2.3 | PASS |
+| 5 | Pelabelan eksplisit sumber data sintetis | Kolom `source_type == "synthetic"` + disclaimer data sintetis | PASS |
 | 6 | Cakupan merata pada 7 aspek event Javara | Semua 7 aspek terisi (56–64 baris/aspek) & hadir di train/test | PASS |
 | 7 | Keseimbangan 4 gaya bahasa | Tepat `25,0%` per gaya (`100` Full / `80` Train / `20` Test) | PASS |
 | 8 | Variasi panjang kalimat (pendek, sedang, panjang) | `140` pendek (`4–8`), `162` sedang (`9–18`), `98` panjang (`19–35`) | PASS |
@@ -163,7 +163,7 @@ Seluruh artefak WBS 5.5.2 ditempatkan mengikuti struktur resmi `javara-events-da
 
 ---
 
-## 10. Keterbatasan Dataset Sintetis (WBS 12.2.3)
+## 10. Keterbatasan Dataset Sintetis
 
 1. **Bukan Data Operasional Aktual:** Seluruh teks disusun dari simulasi skenario domain Javara, sehingga distribusi kosakata maupun proporsi aspek seimbang `50:50` tidak mencerminkan proporsi keluhan/pujian riil di lapangan (yang umumnya lebih timpang).
 2. **Ukuran Korpus Eksperimen:** Ukuran `400` baris memadai untuk pelatihan model baseline maupun perbandingan metode *classical NLP* (seperti TF-IDF + Logistic Regression/Linear SVM), namun apabila sistem masuk tahap produksi, korpus wajib diperkaya dan dikalibrasi ulang menggunakan ulasan peserta asli Javara.

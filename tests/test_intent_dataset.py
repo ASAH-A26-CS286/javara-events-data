@@ -1,4 +1,4 @@
-"""Tests for WBS 5.5.1 intent dataset schema, class balance, and zero cluster leakage."""
+"""Tests for the intent dataset schema, class balance, and zero cluster leakage."""
 
 from __future__ import annotations
 

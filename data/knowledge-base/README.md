@@ -1,4 +1,4 @@
-# Knowledge Base Informasi Publik Javara & FAQ Event (WBS 5.5.3)
+# Knowledge Base Informasi Publik Javara & FAQ Event
 
 Korpus pengetahuan (*knowledge base*) berbahasa Indonesia untuk mendukung sistem **Retrieval-Augmented Generation (RAG)** asisten virtual **"Tanya Javara"** pada proyek *Javara Event Management & AI-Powered Promotional Content* (Tim Capstone **A26-CS286**, Asah 2026).
 
@@ -15,7 +15,7 @@ Berdasarkan `DATA_CONTRACT.md` v1.2.0 dan `INTENT_DATA_DICTIONARY.md` v1.2.0, ch
 
 ## 2. Struktur Direktori & Sinkronisasi ke Repositori AI (`javara-events-data` v1.2.0)
 
-* **Status di `javara-events-data` (`main`):** Seluruh korpus WBS 5.5.3 sudah terintegrasi penuh di path **`data/knowledge-base/`** (PR #3); berkas placeholder `.gitkeep` telah dihapus.
+* **Status di `javara-events-data` (`main`):** Seluruh korpus knowledge base sudah terintegrasi penuh di path **`data/knowledge-base/`** (PR #3); berkas placeholder `.gitkeep` telah dihapus.
 * **Sinkronisasi ke Repo AI (`javara-events-ai`):** Salin konten dari subdirektori `public/` dan `dummy/` ke repositori `javara-events-ai` sesuai path builder indeks RAG aktif di `javara-events-ai`, dengan **tetap mengecualikan** `README.md` dan `sources/source-register.md` dari indeks pencarian percakapan pengguna.
 
 ```text

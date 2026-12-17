@@ -1,6 +1,6 @@
-# Laporan Preprocessing & Audit Dataset Sentimen (WBS 9.1.1)
+# Laporan Preprocessing & Audit Dataset Sentimen
 
-**WBS:** 9.1.1 — Preprocessing, Normalisasi Teks, & Audit Kelas Bebas Kebocoran Data
+**Cakupan:** Preprocessing, Normalisasi Teks, & Audit Kelas Bebas Kebocoran Data
 **Repositori:** `javara-events-data` (`ASAH-A26-CS286`)
 **Modul Kode:** `scripts/sentiment/preprocessing.py`
 
@@ -14,7 +14,7 @@ Keputusan desain preprocessing (`normalize()`):
 1. Menurunkan seluruh huruf ke huruf kecil (*lowercase*).
 2. Menyatukan seluruh karakter spasi/baris baru berlebih menjadi satu spasi (`" ".join(str(text).lower().split())`).
 3. **Mempertahankan kata negasi** (`tidak`, `bukan`, `tanpa`, `kurang`) karena menghapus kata negasi pada sentimen ulasan pendek dapat membalikkan polaritas makna kalimat.
-4. **Tidak melakukan stemming, balancing ulang, ataupun augmentasi sintetis tambahan** pada baseline 9.1.1 agar seluruh evaluasi tetap setia terhadap distribusi split klaster bawaan WBS 5.5.2.
+4. **Tidak melakukan stemming, balancing ulang, ataupun augmentasi sintetis tambahan** pada baseline preprocessing agar seluruh evaluasi tetap setia terhadap distribusi split klaster bawaan dataset feedback sentimen.
 5. **Pencegahan kebocoran vektorisasi:** Fit `TfidfVectorizer` hanya dilakukan di dalam scikit-learn `Pipeline` pada data training (`feedback_train.csv`) atau pada fold training di dalam cross-validation; data uji (`feedback_test.csv`) tidak pernah dipakai saat fitting kosakata atau bobot IDF.
 
 ---

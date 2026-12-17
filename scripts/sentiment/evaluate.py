@@ -1,4 +1,4 @@
-"""Utilitas pembacaan dan ringkasan hasil evaluasi model sentimen (WBS 9.1.2-9.1.3)."""
+"""Utilitas pembacaan dan ringkasan hasil evaluasi model sentimen."""
 
 from __future__ import annotations
 

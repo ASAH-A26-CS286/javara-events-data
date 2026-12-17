@@ -1,6 +1,6 @@
-# Laporan Perbandingan Model Sentimen (WBS 9.1.2)
+# Laporan Perbandingan Model Sentimen
 
-**WBS:** 9.1.2 — Perbandingan 2 Model Sentimen Berbasis TF-IDF
+**Cakupan:** Perbandingan 2 Model Sentimen Berbasis TF-IDF
 **Repositori:** `javara-events-data` (`ASAH-A26-CS286`)
 **Modul & Artefak Terkait:** `scripts/sentiment/train.py`, `scripts/sentiment/evaluate.py`, `outputs/sentiment/experiment.json`
 
@@ -24,7 +24,7 @@
 | **Logistic Regression** | `0.6398`, `0.6508`, `0.6718`, `0.6070`, `0.7338` | **`0.6606`** |
 | Multinomial Naive Bayes | `0.6246`, `0.6156`, `0.5780`, `0.5934`, `0.6875` | `0.6198` |
 
-Berdasarkan skor CV train-only, **Logistic Regression** terpilih (`0.6606` vs `0.6198`) untuk tahap tuning hyperparameter (WBS 9.1.3).
+Berdasarkan skor CV train-only, **Logistic Regression** terpilih (`0.6606` vs `0.6198`) untuk tahap tuning hyperparameter.
 
 ---
 

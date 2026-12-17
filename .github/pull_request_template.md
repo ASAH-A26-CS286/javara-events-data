@@ -1,6 +1,6 @@
 ## Ringkasan Perubahan
-<!-- Jelaskan tujuan PR, nomor WBS terkait, dan berkas utama yang berubah. -->
-- **WBS:**
+<!-- Jelaskan tujuan PR, issue/PR terkait, dan berkas utama yang berubah. -->
+- **Terkait:**
 - **Berkas berubah:**
 
 ## Checklist Kualitas Wajib

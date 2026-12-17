@@ -1,11 +1,11 @@
 # KAMUS DATA DATASET INTENT (INTENT DATA DICTIONARY)
-**WBS:** 5.5.1 · Dataset Intent Berlabel + Split Train/Test  
+**Cakupan:** Dataset Intent Berlabel + Split Train/Test  
 **Proyek:** Javara - Event Management & AI-Powered Promotional Content  
 **Kode Tim:** A26-CS286  
 **Mitra UMKM:** Javara (Food and Beverage / Artisan Pangan Lokal Indonesia)  
 **Penyusun:** Krisna Indra Sakti Wibowo Nugroho (`DS002B6Y1898`) – Data Science Specialist  
 **Penerima / Pengguna:** Aminadab Yunus (`AE355B6Y0166`) – Next-Gen AI Engineer  
-**Referensi Penyelarasan:** `api-contract.md` (v1.2-draft §2.2 & §2.6) & `wbs.md` (v3.2 WBS 5.5.1, 6.2.1, 6.4.2, 8.4.2)  
+**Referensi Penyelarasan:** `api-contract.md` (v1.2-draft §2.2 & §2.6)  
 **Tanggal Rilis:** 28 November 2026  
 **Versi Dokumen:** 1.2.0  
 **Klasifikasi:** Data Sintetis (*Synthetic Intent Dataset for AI Model Training*)
@@ -25,7 +25,7 @@ Dataset memuat 600 sampel teks ujaran (*utterances*) bahasa Indonesia alami yang
 
 ## 2. TAKSONOMI 5 KELAS INTENT (INTENT TAXONOMY) & ALUR ROUTING
 
-Selaras dengan `api-contract.md` v1.2-draft (§2.2 & §2.6) serta `wbs.md` v3.2 (WBS 6.2.1 & 6.4.2), berikut 5 label intent baku beserta aturan *routing* chatbot `/chat`:
+Selaras dengan `api-contract.md` v1.2-draft (§2.2 & §2.6), berikut 5 label intent baku beserta aturan *routing* chatbot `/chat`:
 
 | No | Label Intent | Definisi & Makna Bisnis | Jumlah Sampel | Alur Penanganan Sistem (`route` di `/chat`) |
 |:--:|---|---|:---:|---|
@@ -97,9 +97,9 @@ Untuk mematuhi kaidah evaluasi Machine Learning yang valid dan menghindari *data
    * **Full Dataset (`data/intent/intent_dataset_full.csv`):** 600 baris (100,0%)
    * **Train Set (`data/intent/intent_train.csv`):** 450 baris (**75,0%**) — 30 cluster / 90 sampel per kelas.
    * **Test Set (`data/intent/intent_test.csv`):** 150 baris (**25,0%**) — 10 cluster / 30 sampel per kelas.
-3. **Pemenuhan Syarat Uji Playbook & WBS (`wbs.md` 5.5.1 & 8.4.2):**
+3. **Pemenuhan Syarat Uji:**
    * Setiap kelas pada Test Set memiliki **tepat 10 cluster/topik unik baru** yang belum pernah dilihat oleh model pada Train Set.
-   * Khusus kelas `di_luar_konteks`, syarat pengujian minimal 10 skenario pertanyaan luar topik (WBS 8.4.2) terpenuhi sempurna (**10 cluster unik / 30 sampel variasi**).
+   * Khusus kelas `di_luar_konteks`, syarat pengujian minimal 10 skenario pertanyaan luar topik terpenuhi sempurna (**10 cluster unik / 30 sampel variasi**).
 4. **Verifikasi Otomatis:**
    * **Overlap `cluster_id`:** 0 (Zero Leakage terbukti).
    * **Duplikat teks eksak:** 0 kalimat duplikat.

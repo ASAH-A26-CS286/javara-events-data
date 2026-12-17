@@ -1,9 +1,9 @@
-"""Script EDA & Analisis Pertanyaan Bisnis - WBS 5.3.2.
+"""Script EDA & Analisis Pertanyaan Bisnis.
 
 Proyek: Javara - Event Management & AI-Powered Promotional Content (Asah 2026)
 Tim: A26-CS286
-Penanggung Jawab WBS 5.3.2: Ahmad Zaky Alfuady (DS355B6Y0109)
-Spesifikasi Acuan: Kontrak Data v1.2.0, WBS 5.3.1, & README v1.2.0
+Penanggung Jawab: Ahmad Zaky Alfuady (DS355B6Y0109)
+Spesifikasi Acuan: Kontrak Data v1.2.0, business-questions-and-metrics.md, & README v1.2.0
 
 Menghitung metrik performa event & sentimen secara deterministik (tanpa duplikasi join),
 menyimpan 6 tabel agregasi CSV (rasio 0-1, 4 desimal) ke outputs/eda/tables/, serta
@@ -522,9 +522,7 @@ def generate_figures(
         )
     ax.set_ylim(0, max(loc_df["total_events"]) * 1.22)
     ax.set_ylabel("Jumlah Event")
-    ax.set_title(
-        "Distribusi Jumlah Event Berdasarkan Tipe Lokasi\n(Data Sintetis WBS 12.2.3, n = 320 event)"
-    )
+    ax.set_title("Distribusi Jumlah Event Berdasarkan Tipe Lokasi\n(Data Sintetis, n = 320 event)")
     fig.tight_layout()
     p1 = fig_dir / "01_event_distribution_by_location.png"
     fig.savefig(p1)
@@ -891,7 +889,7 @@ def generate_figures(
         ax.set_ylabel("Frekuensi Event")
         ax.legend(fontsize=8)
     fig.suptitle(
-        "Distribusi Metrik Performa Tingkat Event (Data Sintetis WBS 12.2.3)",
+        "Distribusi Metrik Performa Tingkat Event (Data Sintetis)",
         fontweight="bold",
         fontsize=12,
     )
@@ -949,7 +947,7 @@ def run_analysis(data_dir: Path, out_dir: Path) -> dict[str, object]:
 
     fig_names = generate_figures(event_df, overall_df, loc_df, theme_df, collab_df, figures_dir)
 
-    print("=== WBS 5.3.2 EDA & ANALISIS PERTANYAAN BISNIS ===")
+    print("=== EDA & ANALISIS PERTANYAAN BISNIS ===")
     print(f"Data dir    : {data_dir}")
     print(f"Output dir  : {out_dir}")
     print(
@@ -976,7 +974,7 @@ def run_analysis(data_dir: Path, out_dir: Path) -> dict[str, object]:
 def main() -> int:
     """CLI entrypoint."""
     base_dir = Path(__file__).resolve().parent.parent
-    parser = argparse.ArgumentParser(description="Run WBS 5.3.2 EDA analysis")
+    parser = argparse.ArgumentParser(description="Run EDA analysis")
     parser.add_argument("--data-dir", type=Path, default=None, help="Path to clean CSV directory")
     parser.add_argument(
         "--out-dir", type=Path, default=base_dir / "outputs" / "eda", help="Output base directory"

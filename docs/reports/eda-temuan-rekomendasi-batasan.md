@@ -1,10 +1,10 @@
-# WBS 5.3.3 — Temuan, rekomendasi, dan batasan EDA
+# Temuan, rekomendasi, dan batasan EDA
 
-**PIC formal:** Zaky. **Konteks:** deliverable usulan untuk review `javara-events-data`. Dasar: EDA WBS 5.3.2 dan data bersih sintetis, bukan data operasional peserta Javara. Angka berikut adalah deskripsi hasil simulasi, bukan pengukuran layanan atau dampak intervensi nyata.
+**PIC formal:** Zaky. **Konteks:** deliverable usulan untuk review `javara-events-data`. Dasar: EDA (`docs/reports/eda-business-analysis.md`) dan data bersih sintetis, bukan data operasional peserta Javara. Angka berikut adalah deskripsi hasil simulasi, bukan pengukuran layanan atau dampak intervensi nyata.
 
 ## Pertanyaan bisnis dan metode
 
-Analisis menjawab bagaimana keterisian, kehadiran dan feedback berbeda menurut event, lokasi, tema, dan kelompok kolaborator. Angka pooled dihitung sebagai jumlah pembilang dibagi jumlah penyebut, bukan rata-rata persentase per event. Sumber utama `docs/reports/5.3.2-eda-business-analysis.md` §2–4; tabel `outputs/eda/tables/`. Dataset berisi 320 event, 11.042 pendaftaran, 10.664 rekaman presensi (8.823 hadir, 1.841 tidak hadir), dan 5.162 feedback. Rekaman presensi tidak identik dengan jumlah hadir.
+Analisis menjawab bagaimana keterisian, kehadiran dan feedback berbeda menurut event, lokasi, tema, dan kelompok kolaborator. Angka pooled dihitung sebagai jumlah pembilang dibagi jumlah penyebut, bukan rata-rata persentase per event. Sumber utama `docs/reports/eda-business-analysis.md` §2–4; tabel `outputs/eda/tables/`. Dataset berisi 320 event, 11.042 pendaftaran, 10.664 rekaman presensi (8.823 hadir, 1.841 tidak hadir), dan 5.162 feedback. Rekaman presensi tidak identik dengan jumlah hadir.
 
 ## Temuan, interpretasi dan rekomendasi
 
@@ -40,19 +40,19 @@ Analisis menjawab bagaimana keterisian, kehadiran dan feedback berbeda menurut e
 
 ## Definisi feedback yang perlu diputuskan
 
-EDA dan `contracts/DATA_CONTRACT.md` §3.3 menghitung positif dibagi feedback **terklasifikasi**: 4.127/(5.162−180) = **82,84%**. Baseline WBS 5.3.1 dan `docs/data-science/business-questions-and-metrics.md` §4.5 menyebut positif dibagi **seluruh feedback**: 4.127/5.162 = **79,95%**. Kontrak API §3.1 juga mengecualikan unclassified, tetapi klausul bersangkutan ditandai usulan v1.1 di dokumen baseline. Kedua angka menggunakan data yang sama dengan penyebut berbeda; ini bukan koreksi angka EDA. Minta keputusan pemilik metrik/PM dan sinkronisasi dokumen sebelum menggunakan angka lintas sistem. Laporkan 180 unclassified (3,49% dari seluruh feedback) secara terpisah; jangan menganggapnya negatif.
+EDA dan `contracts/DATA_CONTRACT.md` §3.3 menghitung positif dibagi feedback **terklasifikasi**: 4.127/(5.162−180) = **82,84%**. Definisi di `docs/data-science/business-questions-and-metrics.md` §4.5 menyebut positif dibagi **seluruh feedback**: 4.127/5.162 = **79,95%**. Kontrak API §3.1 juga mengecualikan unclassified, tetapi klausul bersangkutan ditandai usulan v1.1 di dokumen baseline. Kedua angka menggunakan data yang sama dengan penyebut berbeda; ini bukan koreksi angka EDA. Minta keputusan pemilik metrik/PM dan sinkronisasi dokumen sebelum menggunakan angka lintas sistem. Laporkan 180 unclassified (3,49% dari seluruh feedback) secara terpisah; jangan menganggapnya negatif.
 
 ## Batasan dan tindak lanjut validasi
 
 1. Data dibangkitkan sintetis berdasarkan asumsi tim (`seed=42` menurut laporan EDA), bukan hasil observasi peserta/pelanggan nyata; periode sintetis Jan 2025–Des 2026 tidak menunjukkan aktivitas aktual.
-2. Feedback 5.162 baris berasal dari 18 teks unik berulang; label simulasi dan proporsi sentimen tidak membuktikan kualitas model atau persepsi peserta. Dataset pelatihan sentimen 5.5.2 adalah artefak terpisah.
+2. Feedback 5.162 baris berasal dari 18 teks unik berulang; label simulasi dan proporsi sentimen tidak membuktikan kualitas model atau persepsi peserta. Dataset pelatihan sentimen (`data/sentiment/`) adalah artefak terpisah.
 3. Tidak ada validasi eksternal independen, uji generalisasi atau pengukuran dampak intervensi pada data nyata yang dibuktikan oleh artefak ini. Perbedaan antar kelompok bersifat deskriptif, bukan kausal atau inferensi statistik.
 4. Dataset bersih mencerminkan aturan cleaning, imputasi, pembatasan relasi dan status event; hasil bergantung pada aturan tersebut. Beberapa event belum selesai atau dibatalkan sehingga definisi penyebut pooled dan rata-rata per event harus dibaca bersama EDA §3 dan laporan cleaning.
 5. Hasil tersimpan pada notebook bukan bukti pengujian ulang atau integrasi API/dashboard aktif. Dalam penyerahan, review metodologi, definisi, kesesuaian versi dan data nyata sebelum pemakaian untuk keputusan operasional.
 
 ## Sumber
 
-- `docs/reports/5.3.2-eda-business-analysis.md` §2–6 dan `notebooks/5.3.2-eda-business-analysis.ipynb`.
+- `docs/reports/eda-business-analysis.md` §2–6 dan `notebooks/eda-business-analysis.ipynb`.
 - `outputs/eda/tables/overall_metrics_summary.csv`, `event_level_metrics.csv`, `location_comparison.csv`, `feedback_by_theme.csv`, dan `feedback_by_collaborator.csv`.
 - `data/clean/events_clean.csv`, `registrations_clean.csv`, `attendances_clean.csv`, `feedbacks_clean.csv`; `docs/reports/DATA_CLEANING_REPORT.md`.
-- `contracts/DATA_CONTRACT.md` §3.3 dan `docs/data-science/business-questions-and-metrics.md` §4.5; kontrak API dan WBS berada di repository PM.
+- `contracts/DATA_CONTRACT.md` §3.3 dan `docs/data-science/business-questions-and-metrics.md` §4.5; kontrak API berada di repository PM.

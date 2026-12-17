@@ -1,15 +1,15 @@
-# Manifest Artefak Exploratory Data Analysis (`outputs/eda/` — WBS 5.3.2)
+# Manifest Artefak Exploratory Data Analysis (`outputs/eda/`)
 
-Direktori ini menyimpan seluruh keluaran tabular (`6` CSV) dan visual (`8` grafik PNG beresolusi `180 DPI`) dari analisis eksplorasi dan evaluasi pertanyaan bisnis pada **WBS 5.3.2**, merujuk pada kontrak data v1.2.0 dan spesifikasi WBS 5.3.1 ([`docs/data-science/business-questions-and-metrics.md`](../../docs/data-science/business-questions-and-metrics.md)).
+Direktori ini menyimpan seluruh keluaran tabular (`6` CSV) dan visual (`8` grafik PNG beresolusi `180 DPI`) dari analisis eksplorasi dan evaluasi pertanyaan bisnis, merujuk pada kontrak data v1.2.0 dan definisi pertanyaan bisnis ([`docs/data-science/business-questions-and-metrics.md`](../../docs/data-science/business-questions-and-metrics.md)).
 
 > [!IMPORTANT]
-> **Pernyataan Data Sintetis (WBS 12.2.3):** Seluruh angka, tabel, dan grafik pada direktori ini diturunkan dari dataset bersih sintetis (`data/clean/*.csv`, `seed=42`) dan tidak mencerminkan kondisi operasional riil mitra UMKM Javara.
+> **Pernyataan Data Sintetis:** Seluruh angka, tabel, dan grafik pada direktori ini diturunkan dari dataset bersih sintetis (`data/clean/*.csv`, `seed=42`) dan tidak mencerminkan kondisi operasional riil mitra UMKM Javara.
 
 ---
 
 ## 1. Daftar Grafik (`outputs/eda/figures/` — 8 PNG)
 
-| No | Berkas Grafik | Kelompok Pertanyaan Bisnis (WBS 5.3.1) | Ringkasan Informasi yang Disajikan |
+| No | Berkas Grafik | Kelompok Pertanyaan Bisnis | Ringkasan Informasi yang Disajikan |
 |:--:|---|---|---|
 | 1 | [`01_event_distribution_by_location.png`](figures/01_event_distribution_by_location.png) | **Kelompok B** (`B1`) | Distribusi jumlah & proporsi 320 event antar lokasi (`javara_store_kemang` 214 vs `partner_location` 106) beserta jumlah *completed*. |
 | 2 | [`02_target_vs_registrations.png`](figures/02_target_vs_registrations.png) | **Kelompok A & C** (`A2`, `C1`) | Perbandingan total target kapasitas (`12.020`) vs total pendaftar (`11.042`) pada masing-masing 5 tema event. |
@@ -43,4 +43,4 @@ Seluruh 8 grafik dan 6 tabel di atas dihasilkan secara deterministik dari `data/
 python scripts/run_eda_analysis.py
 ```
 
-Alternatif melalui notebook interaktif (jalankan dari root repositori `javara-events-data/`): [`notebooks/5.3.2-eda-business-analysis.ipynb`](../../notebooks/5.3.2-eda-business-analysis.ipynb). Lihat laporan analisis lengkap pada [`docs/reports/5.3.2-eda-business-analysis.md`](../../docs/reports/5.3.2-eda-business-analysis.md).
+Alternatif melalui notebook interaktif (jalankan dari root repositori `javara-events-data/`): [`notebooks/eda-business-analysis.ipynb`](../../notebooks/eda-business-analysis.ipynb). Lihat laporan analisis lengkap pada [`docs/reports/eda-business-analysis.md`](../../docs/reports/eda-business-analysis.md).

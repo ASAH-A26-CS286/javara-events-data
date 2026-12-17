@@ -1,4 +1,4 @@
-"""Pelatihan perbandingan baseline & tuning hyperparameter model sentimen (WBS 9.1.2-9.1.3)."""
+"""Pelatihan perbandingan baseline & tuning hyperparameter model sentimen."""
 
 from __future__ import annotations
 
