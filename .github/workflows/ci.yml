@@ -39,4 +39,5 @@ jobs:
           python scripts/clean_data.py
           python scripts/generate_intent_dataset.py
           python scripts/generate_feedback_dataset.py
+          python scripts/generate_feedback_supplement.py
           git diff --exit-code -- data/

@@ -1,0 +1,541 @@
+feedback_id,text,sentiment,source_type,aspect,style,cluster_id
+SFB-0401,Secara keseluruhan acara ini bagus.,positive,synthetic,overall_experience,formal,sup_c01
+SFB-0402,Acaranya bagus banget!,positive,synthetic,overall_experience,informal,sup_c01
+SFB-0403,acranya bgus bgt,positive,synthetic,overall_experience,typo_slang,sup_c01
+SFB-0404,"Acaranya gak jelek kok, malah di atas dugaan saya.",positive,synthetic,overall_experience,informal,sup_c01
+SFB-0405,Hidangan yang disajikan enak dan lezat.,positive,synthetic,event_experience,formal,sup_c02
+SFB-0406,"Makanannya enak, bumbunya terasa.",positive,synthetic,event_experience,informal,sup_c02
+SFB-0407,mkanannya enk bgt lezat,positive,synthetic,event_experience,typo_slang,sup_c02
+SFB-0408,Masakannya gak hambar sama sekali.,positive,synthetic,event_experience,informal,sup_c02
+SFB-0409,Minuman racikannya segar dan nikmat.,positive,synthetic,event_experience,formal,sup_c03
+SFB-0410,"Minumannya segar, suka banget!",positive,synthetic,event_experience,informal,sup_c03
+SFB-0411,minumannya sgar enk bgt,positive,synthetic,event_experience,typo_slang,sup_c03
+SFB-0412,Minumannya tidak pahit dan tidak bikin enek.,positive,synthetic,event_experience,informal,sup_c03
+SFB-0413,Narasumber menjelaskan dengan jelas dan mudah dipahami.,positive,synthetic,speaker_collaborator,formal,sup_c04
+SFB-0414,Pematerinya jelas dan asyik.,positive,synthetic,speaker_collaborator,informal,sup_c04
+SFB-0415,pmaterinya jls bgt gmpg dipahami,positive,synthetic,speaker_collaborator,typo_slang,sup_c04
+SFB-0416,Cara ngajarnya gak membingungkan.,positive,synthetic,speaker_collaborator,informal,sup_c04
+SFB-0417,Ruangan acara nyaman dan sejuk.,positive,synthetic,venue_facilities,formal,sup_c05
+SFB-0418,"Tempatnya nyaman, adem lagi.",positive,synthetic,venue_facilities,informal,sup_c05
+SFB-0419,tmptnya nyamn bgt adem,positive,synthetic,venue_facilities,typo_slang,sup_c05
+SFB-0420,Ruangannya gak panas dan gak sempit.,positive,synthetic,venue_facilities,informal,sup_c05
+SFB-0421,Acara dimulai dan selesai tepat waktu.,positive,synthetic,event_execution,formal,sup_c06
+SFB-0422,"Mulainya tepat waktu, mantap.",positive,synthetic,event_execution,informal,sup_c06
+SFB-0423,mulai tpt wktu mantap,positive,synthetic,event_execution,typo_slang,sup_c06
+SFB-0424,Acaranya gak telat dan gak molor.,positive,synthetic,event_execution,informal,sup_c06
+SFB-0425,Harga tiket terjangkau dan sepadan dengan manfaatnya.,positive,synthetic,overall_experience,formal,sup_c07
+SFB-0426,Harganya murah buat pengalaman sebagus ini.,positive,synthetic,overall_experience,informal,sup_c07
+SFB-0427,hrganya mrh worth it bgt,positive,synthetic,overall_experience,typo_slang,sup_c07
+SFB-0428,Tiketnya gak mahal dan gak rugi.,positive,synthetic,overall_experience,informal,sup_c07
+SFB-0429,Panitia melayani peserta dengan ramah dan sopan.,positive,synthetic,event_execution,formal,sup_c08
+SFB-0430,Panitianya baik dan ramah banget.,positive,synthetic,event_execution,informal,sup_c08
+SFB-0431,panitianya rmh bgt baik2,positive,synthetic,event_execution,typo_slang,sup_c08
+SFB-0432,"Panitianya gak jutek, enak diajak ngobrol.",positive,synthetic,event_execution,informal,sup_c08
+SFB-0433,Materi yang diberikan bermanfaat dan mudah diterapkan.,positive,synthetic,material_content,formal,sup_c09
+SFB-0434,Materinya berguna banget buat saya.,positive,synthetic,material_content,informal,sup_c09
+SFB-0435,mtrinya brguna bgt,positive,synthetic,material_content,typo_slang,sup_c09
+SFB-0436,"Ilmunya gak sia-sia, langsung saya praktikkan di rumah.",positive,synthetic,material_content,informal,sup_c09
+SFB-0437,Proses pendaftaran mudah dan cepat.,positive,synthetic,registration_attendance,formal,sup_c10
+SFB-0438,"Daftarnya gampang, sebentar beres.",positive,synthetic,registration_attendance,informal,sup_c10
+SFB-0439,dftrnya gmpang cpt beres,positive,synthetic,registration_attendance,typo_slang,sup_c10
+SFB-0440,Daftarnya gak ribet dan gak lama.,positive,synthetic,registration_attendance,informal,sup_c10
+SFB-0441,Suasana acara hangat dan menyenangkan.,positive,synthetic,event_experience,formal,sup_c11
+SFB-0442,"Suasananya asyik, semua berbaur.",positive,synthetic,event_experience,informal,sup_c11
+SFB-0443,suasananya asik bgt cair,positive,synthetic,event_experience,typo_slang,sup_c11
+SFB-0444,Suasananya gak kaku dan gak canggung.,positive,synthetic,event_experience,informal,sup_c11
+SFB-0445,Kualitas produk yang dipamerkan sangat baik.,positive,synthetic,overall_experience,formal,sup_c12
+SFB-0446,Produknya keren dan berkualitas.,positive,synthetic,overall_experience,informal,sup_c12
+SFB-0447,produknya keren kualitasnya ok,positive,synthetic,overall_experience,typo_slang,sup_c12
+SFB-0448,"Produknya gak murahan, kelihatan dibuat serius.",positive,synthetic,overall_experience,informal,sup_c12
+SFB-0449,Kegiatannya seru dan menarik dari awal sampai akhir.,positive,synthetic,event_experience,formal,sup_c13
+SFB-0450,Seru! Waktu tidak terasa.,positive,synthetic,event_experience,informal,sup_c13
+SFB-0451,seru bgt sumpah menarik,positive,synthetic,event_experience,typo_slang,sup_c13
+SFB-0452,Gak bosan sedikit pun selama kelas.,positive,synthetic,event_experience,informal,sup_c13
+SFB-0453,Saya ingin mengikuti kegiatan serupa di lain waktu.,positive,synthetic,overall_experience,formal,sup_c14
+SFB-0454,Mau ikut lagi kalau ada!,positive,synthetic,overall_experience,informal,sup_c14
+SFB-0455,mau ikt lg dong ditunggu,positive,synthetic,overall_experience,typo_slang,sup_c14
+SFB-0456,"Gak kapok, nanti daftar lagi.",positive,synthetic,overall_experience,informal,sup_c14
+SFB-0457,Kegiatan ini layak direkomendasikan kepada orang lain.,positive,synthetic,overall_experience,formal,sup_c15
+SFB-0458,"Rekomendasi banget, wajib coba.",positive,synthetic,overall_experience,informal,sup_c15
+SFB-0459,rekomen bgt wajib coba,positive,synthetic,overall_experience,typo_slang,sup_c15
+SFB-0460,Gak ragu ngajak saudara ke sini.,positive,synthetic,overall_experience,informal,sup_c15
+SFB-0461,Saya puas dengan penyelenggaraan kegiatan ini.,positive,synthetic,overall_experience,formal,sup_c16
+SFB-0462,Puas banget sama acaranya.,positive,synthetic,overall_experience,informal,sup_c16
+SFB-0463,puas bgt sm acranya,positive,synthetic,overall_experience,typo_slang,sup_c16
+SFB-0464,Gak kecewa sama sekali ikut kelas ini.,positive,synthetic,overall_experience,informal,sup_c16
+SFB-0465,Saya merasa senang dan bahagia setelah kelas selesai.,positive,synthetic,overall_experience,formal,sup_c17
+SFB-0466,"Senang banget, pulang ketawa terus.",positive,synthetic,overall_experience,informal,sup_c17
+SFB-0467,seneng bgt plg happy,positive,synthetic,overall_experience,typo_slang,sup_c17
+SFB-0468,"Gak ada yang bikin kesal, semuanya lancar.",positive,synthetic,overall_experience,informal,sup_c17
+SFB-0469,Porsi yang dibagikan cukup banyak dan mengenyangkan.,positive,synthetic,event_execution,formal,sup_c18
+SFB-0470,"Porsinya pas, kenyang!",positive,synthetic,event_execution,informal,sup_c18
+SFB-0471,porsinya bnyk kenyang bgt,positive,synthetic,event_execution,typo_slang,sup_c18
+SFB-0472,"Porsinya gak pelit, semua kebagian.",positive,synthetic,event_execution,informal,sup_c18
+SFB-0473,Area acara bersih dan terawat.,positive,synthetic,venue_facilities,formal,sup_c19
+SFB-0474,"Tempatnya bersih, wangi pula.",positive,synthetic,venue_facilities,informal,sup_c19
+SFB-0475,tmptnya brsih wangi,positive,synthetic,venue_facilities,typo_slang,sup_c19
+SFB-0476,Mejanya gak kotor dan gak lengket.,positive,synthetic,venue_facilities,informal,sup_c19
+SFB-0477,Sesi praktik menyenangkan dan mudah diikuti.,positive,synthetic,event_experience,formal,sup_c20
+SFB-0478,"Praktiknya asyik, semua kebagian giliran.",positive,synthetic,event_experience,informal,sup_c20
+SFB-0479,prakteknya asik gmpang diikutin,positive,synthetic,event_experience,typo_slang,sup_c20
+SFB-0480,Praktiknya gak susah buat pemula.,positive,synthetic,event_experience,informal,sup_c20
+SFB-0481,Suara mikrofon jelas terdengar di seluruh ruangan.,positive,synthetic,event_execution,formal,sup_c21
+SFB-0482,"Suaranya jelas, enak didengar.",positive,synthetic,event_execution,informal,sup_c21
+SFB-0483,suaranya jls enk didenger,positive,synthetic,event_execution,typo_slang,sup_c21
+SFB-0484,Mikrofonnya gak putus-putus dan gak berisik.,positive,synthetic,event_execution,informal,sup_c21
+SFB-0485,Area parkir luas dan mudah dijangkau.,positive,synthetic,venue_facilities,formal,sup_c22
+SFB-0486,"Parkirnya luas, gampang masuk.",positive,synthetic,venue_facilities,informal,sup_c22
+SFB-0487,parkirnya luas gmpg,positive,synthetic,venue_facilities,typo_slang,sup_c22
+SFB-0488,Parkirnya gak susah dan gak mahal.,positive,synthetic,venue_facilities,informal,sup_c22
+SFB-0489,Lokasi acara strategis dan mudah ditemukan.,positive,synthetic,venue_facilities,formal,sup_c23
+SFB-0490,"Lokasinya enak, dekat stasiun.",positive,synthetic,venue_facilities,informal,sup_c23
+SFB-0491,lokasinya deket gmpg dicari,positive,synthetic,venue_facilities,typo_slang,sup_c23
+SFB-0492,Lokasinya gak jauh dan gak bikin nyasar.,positive,synthetic,venue_facilities,informal,sup_c23
+SFB-0493,Fasilitas toilet bersih dan airnya lancar.,positive,synthetic,venue_facilities,formal,sup_c24
+SFB-0494,Toiletnya bersih dan harum.,positive,synthetic,venue_facilities,informal,sup_c24
+SFB-0495,toiletnya brsih harum,positive,synthetic,venue_facilities,typo_slang,sup_c24
+SFB-0496,Toiletnya gak bau dan gak antre.,positive,synthetic,venue_facilities,informal,sup_c24
+SFB-0497,Juru masak yang diundang hebat dan rendah hati.,positive,synthetic,speaker_collaborator,formal,sup_c25
+SFB-0498,"Chefnya hebat, sabar banget.",positive,synthetic,speaker_collaborator,informal,sup_c25
+SFB-0499,chefnya hebat sabar bgt,positive,synthetic,speaker_collaborator,typo_slang,sup_c25
+SFB-0500,Chefnya gak sombong dan gak galak.,positive,synthetic,speaker_collaborator,informal,sup_c25
+SFB-0501,Durasi kelas sesuai dan tidak melelahkan.,positive,synthetic,event_execution,formal,sup_c26
+SFB-0502,Durasinya pas buat akhir pekan.,positive,synthetic,event_execution,informal,sup_c26
+SFB-0503,durasinya pas gak capek,positive,synthetic,event_execution,typo_slang,sup_c26
+SFB-0504,Durasinya gak kelamaan dan gak kecepatan.,positive,synthetic,event_execution,informal,sup_c26
+SFB-0505,Bingkisan yang diberikan menarik dan bermanfaat.,positive,synthetic,overall_experience,formal,sup_c27
+SFB-0506,"Goodie bag-nya keren, isinya banyak.",positive,synthetic,overall_experience,informal,sup_c27
+SFB-0507,goodie bagnya keren isinya bnyk,positive,synthetic,overall_experience,typo_slang,sup_c27
+SFB-0508,"Bingkisannya gak asal, isinya kepakai semua.",positive,synthetic,overall_experience,informal,sup_c27
+SFB-0509,Sesi diskusi hidup dan semua pertanyaan dijawab.,positive,synthetic,event_experience,formal,sup_c28
+SFB-0510,"Diskusinya seru, pertanyaanku dijawab tuntas.",positive,synthetic,event_experience,informal,sup_c28
+SFB-0511,diskusinya seru smua dijawab,positive,synthetic,event_experience,typo_slang,sup_c28
+SFB-0512,Pertanyaan peserta gak ada yang diabaikan.,positive,synthetic,event_experience,informal,sup_c28
+SFB-0513,Tampilan slide rapi dan mudah dibaca.,positive,synthetic,material_content,formal,sup_c29
+SFB-0514,"Slidenya bagus, gampang dibaca.",positive,synthetic,material_content,informal,sup_c29
+SFB-0515,slidenya bgus rapi,positive,synthetic,material_content,typo_slang,sup_c29
+SFB-0516,"Slidenya gak berantakan, urutannya enak.",positive,synthetic,material_content,informal,sup_c29
+SFB-0517,Antrean masuk tertib dan singkat.,positive,synthetic,registration_attendance,formal,sup_c30
+SFB-0518,"Antrenya cepat, langsung masuk.",positive,synthetic,registration_attendance,informal,sup_c30
+SFB-0519,antrinya cpt lgsg msk,positive,synthetic,registration_attendance,typo_slang,sup_c30
+SFB-0520,Gak perlu antre lama di pintu masuk.,positive,synthetic,registration_attendance,informal,sup_c30
+SFB-0521,Pesan pengingat acara membantu saya mengatur jadwal.,positive,synthetic,registration_attendance,formal,sup_c31
+SFB-0522,"Pengingatnya membantu, jadi tidak lupa.",positive,synthetic,registration_attendance,informal,sup_c31
+SFB-0523,remindernya ngebantu bgt mksh,positive,synthetic,registration_attendance,typo_slang,sup_c31
+SFB-0524,"Pesan pengingatnya gak mengganggu, pas waktunya.",positive,synthetic,registration_attendance,informal,sup_c31
+SFB-0525,Admin menjawab pertanyaan dengan cepat dan sopan.,positive,synthetic,registration_attendance,formal,sup_c32
+SFB-0526,"Adminnya responsif, mantap.",positive,synthetic,registration_attendance,informal,sup_c32
+SFB-0527,adminnya fast respon mantap,positive,synthetic,registration_attendance,typo_slang,sup_c32
+SFB-0528,Adminnya gak lama balasnya dan gak judes.,positive,synthetic,registration_attendance,informal,sup_c32
+SFB-0529,Kegiatan ini melebihi harapan saya.,positive,synthetic,overall_experience,formal,sup_c33
+SFB-0530,Lebih bagus dari yang saya bayangkan.,positive,synthetic,overall_experience,informal,sup_c33
+SFB-0531,lbh bgus dr ekspektasi,positive,synthetic,overall_experience,typo_slang,sup_c33
+SFB-0532,Hasilnya gak meleset dari yang dijanjikan.,positive,synthetic,overall_experience,informal,sup_c33
+SFB-0533,Pengalaman ini luar biasa dan patut dikenang.,positive,synthetic,overall_experience,formal,sup_c34
+SFB-0534,Pengalaman terbaik saya tahun ini.,positive,synthetic,overall_experience,informal,sup_c34
+SFB-0535,pengalaman trbaik thn ini,positive,synthetic,overall_experience,typo_slang,sup_c34
+SFB-0536,"Pengalaman yang gak akan saya lupakan, indah sekali.",positive,synthetic,overall_experience,informal,sup_c34
+SFB-0537,Dekorasi ruangan indah dan cocok untuk berfoto.,positive,synthetic,venue_facilities,formal,sup_c35
+SFB-0538,Dekorasinya cantik banget.,positive,synthetic,venue_facilities,informal,sup_c35
+SFB-0539,dekornya cantik bgt,positive,synthetic,venue_facilities,typo_slang,sup_c35
+SFB-0540,"Dekorasinya gak norak, enak dilihat.",positive,synthetic,venue_facilities,informal,sup_c35
+SFB-0541,Pencahayaan dan sirkulasi udara di ruangan baik.,positive,synthetic,venue_facilities,formal,sup_c36
+SFB-0542,Ruangannya terang dan lega.,positive,synthetic,venue_facilities,informal,sup_c36
+SFB-0543,ruangannya trang lega,positive,synthetic,venue_facilities,typo_slang,sup_c36
+SFB-0544,Ruangannya gak gelap dan gak pengap.,positive,synthetic,venue_facilities,informal,sup_c36
+SFB-0545,Tempat duduk empuk dan jumlahnya mencukupi.,positive,synthetic,venue_facilities,formal,sup_c37
+SFB-0546,"Kursinya empuk, betah duduk lama.",positive,synthetic,venue_facilities,informal,sup_c37
+SFB-0547,kursinya empuk betah,positive,synthetic,venue_facilities,typo_slang,sup_c37
+SFB-0548,Kursinya gak keras dan gak rusak.,positive,synthetic,venue_facilities,informal,sup_c37
+SFB-0549,Resep yang dibagikan lengkap dan mudah dicoba.,positive,synthetic,material_content,formal,sup_c38
+SFB-0550,"Resepnya gampang, langsung berhasil.",positive,synthetic,material_content,informal,sup_c38
+SFB-0551,resepnya gmpg lgsg berhasil,positive,synthetic,material_content,typo_slang,sup_c38
+SFB-0552,Resepnya gak ribet dan gak gagal.,positive,synthetic,material_content,informal,sup_c38
+SFB-0553,Penawaran produk seusai kelas menarik dan wajar.,positive,synthetic,overall_experience,formal,sup_c39
+SFB-0554,"Diskonnya lumayan, saya borong.",positive,synthetic,overall_experience,informal,sup_c39
+SFB-0555,diskonnya mantul borong,positive,synthetic,overall_experience,typo_slang,sup_c39
+SFB-0556,"Penjualnya gak memaksa, belanjanya santai.",positive,synthetic,overall_experience,informal,sup_c39
+SFB-0557,Kisah para petani menyentuh dan menginspirasi.,positive,synthetic,speaker_collaborator,formal,sup_c40
+SFB-0558,"Cerita petaninya keren, saya terharu.",positive,synthetic,speaker_collaborator,informal,sup_c40
+SFB-0559,crita petaninya keren terharu,positive,synthetic,speaker_collaborator,typo_slang,sup_c40
+SFB-0560,Cerita petaninya gak ngebosenin.,positive,synthetic,speaker_collaborator,informal,sup_c40
+SFB-0561,Kegiatan ini ramah untuk anak dan keluarga.,positive,synthetic,event_experience,formal,sup_c41
+SFB-0562,"Anak saya suka banget, betah.",positive,synthetic,event_experience,informal,sup_c41
+SFB-0563,anakku suka bgt betah,positive,synthetic,event_experience,typo_slang,sup_c41
+SFB-0564,"Anak saya gak rewel, asyik ikut praktik.",positive,synthetic,event_experience,informal,sup_c41
+SFB-0565,Pembawa acara lucu dan menghidupkan suasana.,positive,synthetic,speaker_collaborator,formal,sup_c42
+SFB-0566,"MC-nya lucu, ketawa terus.",positive,synthetic,speaker_collaborator,informal,sup_c42
+SFB-0567,mcnya lucu bgt ngakak,positive,synthetic,speaker_collaborator,typo_slang,sup_c42
+SFB-0568,MC-nya gak garing dan gak bertele-tele.,positive,synthetic,speaker_collaborator,informal,sup_c42
+SFB-0569,Rangkaian acara tersusun rapi dan lancar.,positive,synthetic,event_execution,formal,sup_c43
+SFB-0570,"Acaranya rapi, salut sama timnya.",positive,synthetic,event_execution,informal,sup_c43
+SFB-0571,acranya rapi lancar salut,positive,synthetic,event_execution,typo_slang,sup_c43
+SFB-0572,Acaranya gak berantakan walau pesertanya banyak.,positive,synthetic,event_execution,informal,sup_c43
+SFB-0573,Saya bersyukur sudah meluangkan waktu untuk hadir.,positive,synthetic,overall_experience,formal,sup_c44
+SFB-0574,"Untung datang, hari Minggu jadi berarti.",positive,synthetic,overall_experience,informal,sup_c44
+SFB-0575,untung dtg gak rugi,positive,synthetic,overall_experience,typo_slang,sup_c44
+SFB-0576,Gak menyesal datang jauh-jauh.,positive,synthetic,overall_experience,informal,sup_c44
+SFB-0577,Pelayanan selama acara baik dan sigap.,positive,synthetic,event_execution,formal,sup_c45
+SFB-0578,"Pelayanannya oke, terima kasih ya.",positive,synthetic,event_execution,informal,sup_c45
+SFB-0579,pelayanannya ok mksh ya,positive,synthetic,event_execution,typo_slang,sup_c45
+SFB-0580,Pelayanannya gak lelet dan gak pilih kasih.,positive,synthetic,event_execution,informal,sup_c45
+SFB-0581,Secara keseluruhan acara ini buruk.,negative,synthetic,overall_experience,formal,sup_c01
+SFB-0582,Acaranya jelek banget.,negative,synthetic,overall_experience,informal,sup_c01
+SFB-0583,acranya jlek bgt,negative,synthetic,overall_experience,typo_slang,sup_c01
+SFB-0584,"Acaranya gak bagus, di bawah dugaan saya.",negative,synthetic,overall_experience,informal,sup_c01
+SFB-0585,Hidangan yang disajikan hambar dan dingin.,negative,synthetic,event_experience,formal,sup_c02
+SFB-0586,"Makanannya hambar, bumbunya hilang.",negative,synthetic,event_experience,informal,sup_c02
+SFB-0587,mkanannya hambar bgt,negative,synthetic,event_experience,typo_slang,sup_c02
+SFB-0588,Masakannya gak enak sama sekali.,negative,synthetic,event_experience,informal,sup_c02
+SFB-0589,Minuman racikannya terlalu manis dan membuat mual.,negative,synthetic,event_experience,formal,sup_c03
+SFB-0590,"Minumannya aneh, bikin enek.",negative,synthetic,event_experience,informal,sup_c03
+SFB-0591,minumannya kmanisan bkin enek,negative,synthetic,event_experience,typo_slang,sup_c03
+SFB-0592,Minumannya tidak segar dan tidak nikmat.,negative,synthetic,event_experience,informal,sup_c03
+SFB-0593,Narasumber menjelaskan dengan cara yang membingungkan.,negative,synthetic,speaker_collaborator,formal,sup_c04
+SFB-0594,Pematerinya bikin bingung dan kaku.,negative,synthetic,speaker_collaborator,informal,sup_c04
+SFB-0595,pmaterinya mbingungin bgt,negative,synthetic,speaker_collaborator,typo_slang,sup_c04
+SFB-0596,"Cara ngajarnya gak jelas, susah dipahami.",negative,synthetic,speaker_collaborator,informal,sup_c04
+SFB-0597,Ruangan acara panas dan sempit.,negative,synthetic,venue_facilities,formal,sup_c05
+SFB-0598,"Tempatnya panas, sumpek lagi.",negative,synthetic,venue_facilities,informal,sup_c05
+SFB-0599,tmptnya pns bgt sumpek,negative,synthetic,venue_facilities,typo_slang,sup_c05
+SFB-0600,Ruangannya gak nyaman dan gak adem.,negative,synthetic,venue_facilities,informal,sup_c05
+SFB-0601,Acara dimulai terlambat dan selesai kemalaman.,negative,synthetic,event_execution,formal,sup_c06
+SFB-0602,"Mulainya telat, parah.",negative,synthetic,event_execution,informal,sup_c06
+SFB-0603,mulai tlat parah bgt,negative,synthetic,event_execution,typo_slang,sup_c06
+SFB-0604,"Acaranya gak tepat waktu, panitianya santai saja.",negative,synthetic,event_execution,informal,sup_c06
+SFB-0605,Harga tiket terlalu mahal dan memberatkan.,negative,synthetic,overall_experience,formal,sup_c07
+SFB-0606,Harganya mahal buat pengalaman sejelek ini.,negative,synthetic,overall_experience,informal,sup_c07
+SFB-0607,hrganya mhal bgt rugi,negative,synthetic,overall_experience,typo_slang,sup_c07
+SFB-0608,Tiketnya gak murah dan gak sepadan.,negative,synthetic,overall_experience,informal,sup_c07
+SFB-0609,Panitia melayani peserta dengan kasar dan tidak acuh.,negative,synthetic,event_execution,formal,sup_c08
+SFB-0610,Panitianya jutek dan cuek banget.,negative,synthetic,event_execution,informal,sup_c08
+SFB-0611,panitianya jutek bgt cuek,negative,synthetic,event_execution,typo_slang,sup_c08
+SFB-0612,"Panitianya gak ramah, malas diajak ngobrol.",negative,synthetic,event_execution,informal,sup_c08
+SFB-0613,Materi yang diberikan percuma dan sulit diterapkan.,negative,synthetic,material_content,formal,sup_c09
+SFB-0614,Materinya sia-sia buat saya.,negative,synthetic,material_content,informal,sup_c09
+SFB-0615,mtrinya sia2 bgt percuma,negative,synthetic,material_content,typo_slang,sup_c09
+SFB-0616,"Ilmunya gak berguna, gak bisa dipraktikkan di rumah.",negative,synthetic,material_content,informal,sup_c09
+SFB-0617,Proses pendaftaran rumit dan lambat.,negative,synthetic,registration_attendance,formal,sup_c10
+SFB-0618,"Daftarnya ribet, error terus.",negative,synthetic,registration_attendance,informal,sup_c10
+SFB-0619,dftrnya ribet lemot error trs,negative,synthetic,registration_attendance,typo_slang,sup_c10
+SFB-0620,Daftarnya gak gampang dan gak cepat.,negative,synthetic,registration_attendance,informal,sup_c10
+SFB-0621,Suasana acara kaku dan canggung.,negative,synthetic,event_experience,formal,sup_c11
+SFB-0622,"Suasananya garing, semua diam.",negative,synthetic,event_experience,informal,sup_c11
+SFB-0623,suasananya garing bgt kaku,negative,synthetic,event_experience,typo_slang,sup_c11
+SFB-0624,Suasananya gak asyik dan gak hangat.,negative,synthetic,event_experience,informal,sup_c11
+SFB-0625,Kualitas produk yang dipamerkan sangat buruk.,negative,synthetic,overall_experience,formal,sup_c12
+SFB-0626,Produknya murahan dan asal jadi.,negative,synthetic,overall_experience,informal,sup_c12
+SFB-0627,produknya murahan kualitas jlek,negative,synthetic,overall_experience,typo_slang,sup_c12
+SFB-0628,"Produknya gak berkualitas, kelihatan dibuat asal.",negative,synthetic,overall_experience,informal,sup_c12
+SFB-0629,Kegiatannya membosankan dari awal sampai akhir.,negative,synthetic,event_experience,formal,sup_c13
+SFB-0630,Bosan! Waktu terasa lama.,negative,synthetic,event_experience,informal,sup_c13
+SFB-0631,bosen bgt sumpah ngantuk,negative,synthetic,event_experience,typo_slang,sup_c13
+SFB-0632,Gak seru dan gak menarik selama kelas.,negative,synthetic,event_experience,informal,sup_c13
+SFB-0633,Saya enggan mengikuti kegiatan serupa di lain waktu.,negative,synthetic,overall_experience,formal,sup_c14
+SFB-0634,Kapok ikut acara begini.,negative,synthetic,overall_experience,informal,sup_c14
+SFB-0635,kapok bgt cukup skali aja,negative,synthetic,overall_experience,typo_slang,sup_c14
+SFB-0636,"Gak mau daftar lagi, cukup sekali.",negative,synthetic,overall_experience,informal,sup_c14
+SFB-0637,Kegiatan ini sebaiknya dihindari oleh orang lain.,negative,synthetic,overall_experience,formal,sup_c15
+SFB-0638,Mending cari acara lain saja.,negative,synthetic,overall_experience,informal,sup_c15
+SFB-0639,mending skip aja cari yg lain,negative,synthetic,overall_experience,typo_slang,sup_c15
+SFB-0640,"Gak rekomendasi, gak usah coba.",negative,synthetic,overall_experience,informal,sup_c15
+SFB-0641,Saya kecewa dengan penyelenggaraan kegiatan ini.,negative,synthetic,overall_experience,formal,sup_c16
+SFB-0642,Kecewa banget sama acaranya.,negative,synthetic,overall_experience,informal,sup_c16
+SFB-0643,kcewa bgt sm acranya,negative,synthetic,overall_experience,typo_slang,sup_c16
+SFB-0644,Gak puas sama sekali ikut kelas ini.,negative,synthetic,overall_experience,informal,sup_c16
+SFB-0645,Saya merasa kesal dan marah setelah kelas selesai.,negative,synthetic,overall_experience,formal,sup_c17
+SFB-0646,"Kesal banget, pulang cemberut terus.",negative,synthetic,overall_experience,informal,sup_c17
+SFB-0647,kesel bgt plg bete,negative,synthetic,overall_experience,typo_slang,sup_c17
+SFB-0648,"Gak ada yang bikin senang, semuanya kacau.",negative,synthetic,overall_experience,informal,sup_c17
+SFB-0649,Porsi yang dibagikan sangat sedikit dan tidak mengenyangkan.,negative,synthetic,event_execution,formal,sup_c18
+SFB-0650,"Porsinya pelit, masih lapar.",negative,synthetic,event_execution,informal,sup_c18
+SFB-0651,porsinya dikit bgt msh laper,negative,synthetic,event_execution,typo_slang,sup_c18
+SFB-0652,"Porsinya gak cukup, banyak yang tidak kebagian.",negative,synthetic,event_execution,informal,sup_c18
+SFB-0653,Area acara kotor dan tidak terawat.,negative,synthetic,venue_facilities,formal,sup_c19
+SFB-0654,"Tempatnya kotor, bau pula.",negative,synthetic,venue_facilities,informal,sup_c19
+SFB-0655,tmptnya kotor bau bgt,negative,synthetic,venue_facilities,typo_slang,sup_c19
+SFB-0656,"Mejanya gak bersih, lengket semua.",negative,synthetic,venue_facilities,informal,sup_c19
+SFB-0657,Sesi praktik menyusahkan dan sulit diikuti.,negative,synthetic,event_experience,formal,sup_c20
+SFB-0658,"Praktiknya kacau, saya tidak dapat giliran.",negative,synthetic,event_experience,informal,sup_c20
+SFB-0659,prakteknya kacau susah diikutin,negative,synthetic,event_experience,typo_slang,sup_c20
+SFB-0660,Praktiknya gak asyik buat pemula.,negative,synthetic,event_experience,informal,sup_c20
+SFB-0661,Suara mikrofon pecah dan mengganggu seluruh ruangan.,negative,synthetic,event_execution,formal,sup_c21
+SFB-0662,"Suaranya pecah, sakit di telinga.",negative,synthetic,event_execution,informal,sup_c21
+SFB-0663,suaranya pecah berisik ganggu,negative,synthetic,event_execution,typo_slang,sup_c21
+SFB-0664,"Mikrofonnya gak jelas, putus-putus terus.",negative,synthetic,event_execution,informal,sup_c21
+SFB-0665,Area parkir penuh dan sulit dijangkau.,negative,synthetic,venue_facilities,formal,sup_c22
+SFB-0666,"Parkirnya penuh, muter terus.",negative,synthetic,venue_facilities,informal,sup_c22
+SFB-0667,parkirnya pnuh susah bgt,negative,synthetic,venue_facilities,typo_slang,sup_c22
+SFB-0668,"Parkirnya gak ada, terpaksa di pinggir jalan.",negative,synthetic,venue_facilities,informal,sup_c22
+SFB-0669,Lokasi acara terpencil dan sulit ditemukan.,negative,synthetic,venue_facilities,formal,sup_c23
+SFB-0670,"Lokasinya jauh, bikin nyasar.",negative,synthetic,venue_facilities,informal,sup_c23
+SFB-0671,lokasinya jauh bgt nyasar,negative,synthetic,venue_facilities,typo_slang,sup_c23
+SFB-0672,Lokasinya gak strategis dan gak mudah dicari.,negative,synthetic,venue_facilities,informal,sup_c23
+SFB-0673,Fasilitas toilet kotor dan airnya mati.,negative,synthetic,venue_facilities,formal,sup_c24
+SFB-0674,Toiletnya bau dan becek.,negative,synthetic,venue_facilities,informal,sup_c24
+SFB-0675,toiletnya bau becek jorok,negative,synthetic,venue_facilities,typo_slang,sup_c24
+SFB-0676,"Toiletnya gak bersih, airnya gak jalan.",negative,synthetic,venue_facilities,informal,sup_c24
+SFB-0677,Juru masak yang diundang sombong dan tidak sabar.,negative,synthetic,speaker_collaborator,formal,sup_c25
+SFB-0678,"Chefnya sombong, galak banget.",negative,synthetic,speaker_collaborator,informal,sup_c25
+SFB-0679,chefnya sombong galak bgt,negative,synthetic,speaker_collaborator,typo_slang,sup_c25
+SFB-0680,Chefnya gak sabar dan gak mau membantu.,negative,synthetic,speaker_collaborator,informal,sup_c25
+SFB-0681,Durasi kelas terlalu panjang dan melelahkan.,negative,synthetic,event_execution,formal,sup_c26
+SFB-0682,"Durasinya kelamaan, capek.",negative,synthetic,event_execution,informal,sup_c26
+SFB-0683,durasinya klamaan capek bgt,negative,synthetic,event_execution,typo_slang,sup_c26
+SFB-0684,"Durasinya gak pas, terlalu singkat buat belajar.",negative,synthetic,event_execution,informal,sup_c26
+SFB-0685,Bingkisan yang diberikan rusak dan mengecewakan.,negative,synthetic,overall_experience,formal,sup_c27
+SFB-0686,"Goodie bag-nya zonk, isinya brosur.",negative,synthetic,overall_experience,informal,sup_c27
+SFB-0687,goodie bagnya zonk isinya brosur doang,negative,synthetic,overall_experience,typo_slang,sup_c27
+SFB-0688,"Bingkisannya gak menarik, isinya gak kepakai.",negative,synthetic,overall_experience,informal,sup_c27
+SFB-0689,Sesi diskusi mati dan banyak pertanyaan diabaikan.,negative,synthetic,event_experience,formal,sup_c28
+SFB-0690,"Diskusinya payah, pertanyaanku dicuekin.",negative,synthetic,event_experience,informal,sup_c28
+SFB-0691,diskusinya payah dicuekin,negative,synthetic,event_experience,typo_slang,sup_c28
+SFB-0692,Pertanyaan peserta gak ada yang dijawab.,negative,synthetic,event_experience,informal,sup_c28
+SFB-0693,Tampilan slide berantakan dan sulit dibaca.,negative,synthetic,material_content,formal,sup_c29
+SFB-0694,"Slidenya jelek, susah dibaca.",negative,synthetic,material_content,informal,sup_c29
+SFB-0695,slidenya jlek brantakan,negative,synthetic,material_content,typo_slang,sup_c29
+SFB-0696,"Slidenya gak rapi, urutannya kacau.",negative,synthetic,material_content,informal,sup_c29
+SFB-0697,Antrean masuk semrawut dan panjang.,negative,synthetic,registration_attendance,formal,sup_c30
+SFB-0698,"Antrenya lama, kaki pegal.",negative,synthetic,registration_attendance,informal,sup_c30
+SFB-0699,antrinya lama bgt pegel,negative,synthetic,registration_attendance,typo_slang,sup_c30
+SFB-0700,"Antreannya gak tertib, banyak yang menyerobot.",negative,synthetic,registration_attendance,informal,sup_c30
+SFB-0701,Pesan pengingat acara mengganggu dan salah jadwal.,negative,synthetic,registration_attendance,formal,sup_c31
+SFB-0702,"Pengingatnya salah tanggal, bikin panik.",negative,synthetic,registration_attendance,informal,sup_c31
+SFB-0703,remindernya salah tgl bkin panik,negative,synthetic,registration_attendance,typo_slang,sup_c31
+SFB-0704,"Pesan pengingatnya gak membantu, telat datangnya.",negative,synthetic,registration_attendance,informal,sup_c31
+SFB-0705,Admin menjawab pertanyaan dengan lambat dan ketus.,negative,synthetic,registration_attendance,formal,sup_c32
+SFB-0706,"Adminnya judes, payah.",negative,synthetic,registration_attendance,informal,sup_c32
+SFB-0707,adminnya slow respon payah,negative,synthetic,registration_attendance,typo_slang,sup_c32
+SFB-0708,"Adminnya gak responsif, pesan saya tidak dibalas.",negative,synthetic,registration_attendance,informal,sup_c32
+SFB-0709,Kegiatan ini jauh di bawah harapan saya.,negative,synthetic,overall_experience,formal,sup_c33
+SFB-0710,Lebih buruk dari yang saya bayangkan.,negative,synthetic,overall_experience,informal,sup_c33
+SFB-0711,jauh dr ekspektasi zonk,negative,synthetic,overall_experience,typo_slang,sup_c33
+SFB-0712,Hasilnya gak sesuai dengan yang dijanjikan.,negative,synthetic,overall_experience,informal,sup_c33
+SFB-0713,Pengalaman ini menyebalkan dan ingin saya lupakan.,negative,synthetic,overall_experience,formal,sup_c34
+SFB-0714,Pengalaman terburuk saya tahun ini.,negative,synthetic,overall_experience,informal,sup_c34
+SFB-0715,pengalaman trburuk thn ini,negative,synthetic,overall_experience,typo_slang,sup_c34
+SFB-0716,"Pengalaman yang gak mau saya ulangi, kacau sekali.",negative,synthetic,overall_experience,informal,sup_c34
+SFB-0717,Dekorasi ruangan kusam dan terkesan asal.,negative,synthetic,venue_facilities,formal,sup_c35
+SFB-0718,Dekorasinya norak banget.,negative,synthetic,venue_facilities,informal,sup_c35
+SFB-0719,dekornya norak bgt,negative,synthetic,venue_facilities,typo_slang,sup_c35
+SFB-0720,"Dekorasinya gak cantik, sakit mata lihatnya.",negative,synthetic,venue_facilities,informal,sup_c35
+SFB-0721,Pencahayaan dan sirkulasi udara di ruangan buruk.,negative,synthetic,venue_facilities,formal,sup_c36
+SFB-0722,Ruangannya gelap dan pengap.,negative,synthetic,venue_facilities,informal,sup_c36
+SFB-0723,ruangannya glap pengap,negative,synthetic,venue_facilities,typo_slang,sup_c36
+SFB-0724,Ruangannya gak terang dan gak lega.,negative,synthetic,venue_facilities,informal,sup_c36
+SFB-0725,Tempat duduk keras dan sebagian rusak.,negative,synthetic,venue_facilities,formal,sup_c37
+SFB-0726,"Kursinya keras, sakit pinggang.",negative,synthetic,venue_facilities,informal,sup_c37
+SFB-0727,kursinya krs bgt pegel,negative,synthetic,venue_facilities,typo_slang,sup_c37
+SFB-0728,Kursinya gak empuk dan gak cukup.,negative,synthetic,venue_facilities,informal,sup_c37
+SFB-0729,Resep yang dibagikan salah dan sulit dicoba.,negative,synthetic,material_content,formal,sup_c38
+SFB-0730,"Resepnya ribet, gagal terus.",negative,synthetic,material_content,informal,sup_c38
+SFB-0731,resepnya ribet gagal trs,negative,synthetic,material_content,typo_slang,sup_c38
+SFB-0732,Resepnya gak lengkap dan gak berhasil.,negative,synthetic,material_content,informal,sup_c38
+SFB-0733,Penawaran produk seusai kelas memaksa dan mengganggu.,negative,synthetic,overall_experience,formal,sup_c39
+SFB-0734,"Diskonnya bohong, harga dinaikkan.",negative,synthetic,overall_experience,informal,sup_c39
+SFB-0735,diskonnya boong males,negative,synthetic,overall_experience,typo_slang,sup_c39
+SFB-0736,"Penjualnya gak sopan, maksa beli terus.",negative,synthetic,overall_experience,informal,sup_c39
+SFB-0737,Kisah para petani disampaikan datar dan menjemukan.,negative,synthetic,speaker_collaborator,formal,sup_c40
+SFB-0738,"Cerita petaninya kepanjangan, saya mengantuk.",negative,synthetic,speaker_collaborator,informal,sup_c40
+SFB-0739,crita petaninya kpanjangan ngantuk,negative,synthetic,speaker_collaborator,typo_slang,sup_c40
+SFB-0740,Cerita petaninya gak menginspirasi.,negative,synthetic,speaker_collaborator,informal,sup_c40
+SFB-0741,Kegiatan ini tidak ramah untuk anak dan keluarga.,negative,synthetic,event_experience,formal,sup_c41
+SFB-0742,"Anak saya bosan, minta pulang.",negative,synthetic,event_experience,informal,sup_c41
+SFB-0743,anakku bosen minta plg,negative,synthetic,event_experience,typo_slang,sup_c41
+SFB-0744,"Anak saya gak suka, rewel terus.",negative,synthetic,event_experience,informal,sup_c41
+SFB-0745,Pembawa acara kaku dan bertele-tele.,negative,synthetic,speaker_collaborator,formal,sup_c42
+SFB-0746,"MC-nya garing, bikin malas.",negative,synthetic,speaker_collaborator,informal,sup_c42
+SFB-0747,mcnya garing bgt males,negative,synthetic,speaker_collaborator,typo_slang,sup_c42
+SFB-0748,MC-nya gak lucu dan gak jelas.,negative,synthetic,speaker_collaborator,informal,sup_c42
+SFB-0749,Rangkaian acara berantakan dan tersendat.,negative,synthetic,event_execution,formal,sup_c43
+SFB-0750,"Acaranya kacau, timnya bingung sendiri.",negative,synthetic,event_execution,informal,sup_c43
+SFB-0751,acranya kacau brantakan,negative,synthetic,event_execution,typo_slang,sup_c43
+SFB-0752,Acaranya gak rapi dan gak lancar.,negative,synthetic,event_execution,informal,sup_c43
+SFB-0753,Saya menyesal sudah meluangkan waktu untuk hadir.,negative,synthetic,overall_experience,formal,sup_c44
+SFB-0754,"Menyesal datang, hari Minggu terbuang.",negative,synthetic,overall_experience,informal,sup_c44
+SFB-0755,nyesel dtg buang2 waktu,negative,synthetic,overall_experience,typo_slang,sup_c44
+SFB-0756,Gak ada gunanya datang jauh-jauh.,negative,synthetic,overall_experience,informal,sup_c44
+SFB-0757,Pelayanan selama acara buruk dan lamban.,negative,synthetic,event_execution,formal,sup_c45
+SFB-0758,"Pelayanannya parah, tolong diperbaiki.",negative,synthetic,event_execution,informal,sup_c45
+SFB-0759,pelayanannya parah tlg diperbaiki,negative,synthetic,event_execution,typo_slang,sup_c45
+SFB-0760,Pelayanannya gak oke dan gak sigap.,negative,synthetic,event_execution,informal,sup_c45
+SFB-0761,Kelasnya bagus,positive,synthetic,overall_experience,informal,sup_p01
+SFB-0762,Kelasnya tidak bagus,negative,synthetic,overall_experience,formal,sup_p01
+SFB-0763,Kelasnya sama sekali gak bagus,negative,synthetic,overall_experience,informal,sup_p01
+SFB-0764,Camilannya enak,positive,synthetic,overall_experience,informal,sup_p02
+SFB-0765,Camilannya tidak enak,negative,synthetic,overall_experience,formal,sup_p02
+SFB-0766,Camilannya sama sekali gak enak,negative,synthetic,overall_experience,informal,sup_p02
+SFB-0767,Sajiannya lezat,positive,synthetic,overall_experience,informal,sup_p03
+SFB-0768,Sajiannya tidak lezat,negative,synthetic,overall_experience,formal,sup_p03
+SFB-0769,Sajiannya sama sekali gak lezat,negative,synthetic,overall_experience,informal,sup_p03
+SFB-0770,Jamunya nikmat,positive,synthetic,overall_experience,informal,sup_p04
+SFB-0771,Jamunya tidak nikmat,negative,synthetic,overall_experience,formal,sup_p04
+SFB-0772,Jamunya sama sekali gak nikmat,negative,synthetic,overall_experience,informal,sup_p04
+SFB-0773,Aulanya nyaman,positive,synthetic,overall_experience,informal,sup_p05
+SFB-0774,Aulanya tidak nyaman,negative,synthetic,overall_experience,formal,sup_p05
+SFB-0775,Aulanya sama sekali gak nyaman,negative,synthetic,overall_experience,informal,sup_p05
+SFB-0776,Stafnya ramah,positive,synthetic,overall_experience,informal,sup_p06
+SFB-0777,Stafnya tidak ramah,negative,synthetic,overall_experience,formal,sup_p06
+SFB-0778,Stafnya sama sekali gak ramah,negative,synthetic,overall_experience,informal,sup_p06
+SFB-0779,Arahannya jelas,positive,synthetic,overall_experience,informal,sup_p07
+SFB-0780,Arahannya tidak jelas,negative,synthetic,overall_experience,formal,sup_p07
+SFB-0781,Arahannya sama sekali gak jelas,negative,synthetic,overall_experience,informal,sup_p07
+SFB-0782,Penataannya rapi,positive,synthetic,overall_experience,informal,sup_p08
+SFB-0783,Penataannya tidak rapi,negative,synthetic,overall_experience,formal,sup_p08
+SFB-0784,Penataannya sama sekali gak rapi,negative,synthetic,overall_experience,informal,sup_p08
+SFB-0785,Dapurnya bersih,positive,synthetic,overall_experience,informal,sup_p09
+SFB-0786,Dapurnya tidak bersih,negative,synthetic,overall_experience,formal,sup_p09
+SFB-0787,Dapurnya sama sekali gak bersih,negative,synthetic,overall_experience,informal,sup_p09
+SFB-0788,Permainannya seru,positive,synthetic,overall_experience,informal,sup_p10
+SFB-0789,Permainannya tidak seru,negative,synthetic,overall_experience,formal,sup_p10
+SFB-0790,Permainannya sama sekali gak seru,negative,synthetic,overall_experience,informal,sup_p10
+SFB-0791,Topiknya menarik,positive,synthetic,overall_experience,informal,sup_p11
+SFB-0792,Topiknya tidak menarik,negative,synthetic,overall_experience,formal,sup_p11
+SFB-0793,Topiknya sama sekali gak menarik,negative,synthetic,overall_experience,informal,sup_p11
+SFB-0794,Sesinya menyenangkan,positive,synthetic,overall_experience,informal,sup_p12
+SFB-0795,Sesinya tidak menyenangkan,negative,synthetic,overall_experience,formal,sup_p12
+SFB-0796,Sesinya sama sekali gak menyenangkan,negative,synthetic,overall_experience,informal,sup_p12
+SFB-0797,Hasilnya memuaskan,positive,synthetic,overall_experience,informal,sup_p13
+SFB-0798,Hasilnya tidak memuaskan,negative,synthetic,overall_experience,formal,sup_p13
+SFB-0799,Hasilnya sama sekali gak memuaskan,negative,synthetic,overall_experience,informal,sup_p13
+SFB-0800,Latihannya bermanfaat,positive,synthetic,overall_experience,informal,sup_p14
+SFB-0801,Latihannya tidak bermanfaat,negative,synthetic,overall_experience,formal,sup_p14
+SFB-0802,Latihannya sama sekali gak bermanfaat,negative,synthetic,overall_experience,informal,sup_p14
+SFB-0803,Tipsnya berguna,positive,synthetic,overall_experience,informal,sup_p15
+SFB-0804,Tipsnya tidak berguna,negative,synthetic,overall_experience,formal,sup_p15
+SFB-0805,Tipsnya sama sekali gak berguna,negative,synthetic,overall_experience,informal,sup_p15
+SFB-0806,Tekniknya mudah,positive,synthetic,overall_experience,informal,sup_p16
+SFB-0807,Tekniknya tidak mudah,negative,synthetic,overall_experience,formal,sup_p16
+SFB-0808,Tekniknya sama sekali gak mudah,negative,synthetic,overall_experience,informal,sup_p16
+SFB-0809,Registrasinya lancar,positive,synthetic,overall_experience,informal,sup_p17
+SFB-0810,Registrasinya tidak lancar,negative,synthetic,overall_experience,formal,sup_p17
+SFB-0811,Registrasinya sama sekali gak lancar,negative,synthetic,overall_experience,informal,sup_p17
+SFB-0812,Alatnya lengkap,positive,synthetic,overall_experience,informal,sup_p18
+SFB-0813,Alatnya tidak lengkap,negative,synthetic,overall_experience,formal,sup_p18
+SFB-0814,Alatnya sama sekali gak lengkap,negative,synthetic,overall_experience,informal,sup_p18
+SFB-0815,Bahannya segar,positive,synthetic,overall_experience,informal,sup_p19
+SFB-0816,Bahannya tidak segar,negative,synthetic,overall_experience,formal,sup_p19
+SFB-0817,Bahannya sama sekali gak segar,negative,synthetic,overall_experience,informal,sup_p19
+SFB-0818,Petugasnya sopan,positive,synthetic,overall_experience,informal,sup_p20
+SFB-0819,Petugasnya tidak sopan,negative,synthetic,overall_experience,formal,sup_p20
+SFB-0820,Petugasnya sama sekali gak sopan,negative,synthetic,overall_experience,informal,sup_p20
+SFB-0821,Instrukturnya hebat,positive,synthetic,overall_experience,informal,sup_p21
+SFB-0822,Instrukturnya tidak hebat,negative,synthetic,overall_experience,formal,sup_p21
+SFB-0823,Instrukturnya sama sekali gak hebat,negative,synthetic,overall_experience,informal,sup_p21
+SFB-0824,Konsepnya keren,positive,synthetic,overall_experience,informal,sup_p22
+SFB-0825,Konsepnya tidak keren,negative,synthetic,overall_experience,formal,sup_p22
+SFB-0826,Konsepnya sama sekali gak keren,negative,synthetic,overall_experience,informal,sup_p22
+SFB-0827,Obrolannya asyik,positive,synthetic,overall_experience,informal,sup_p23
+SFB-0828,Obrolannya tidak asyik,negative,synthetic,overall_experience,formal,sup_p23
+SFB-0829,Obrolannya sama sekali gak asyik,negative,synthetic,overall_experience,informal,sup_p23
+SFB-0830,Tamannya indah,positive,synthetic,overall_experience,informal,sup_p24
+SFB-0831,Tamannya tidak indah,negative,synthetic,overall_experience,formal,sup_p24
+SFB-0832,Tamannya sama sekali gak indah,negative,synthetic,overall_experience,informal,sup_p24
+SFB-0833,Biayanya murah,positive,synthetic,overall_experience,informal,sup_p25
+SFB-0834,Biayanya tidak murah,negative,synthetic,overall_experience,formal,sup_p25
+SFB-0835,Biayanya sama sekali gak murah,negative,synthetic,overall_experience,informal,sup_p25
+SFB-0836,Panduannya membantu,positive,synthetic,overall_experience,informal,sup_p26
+SFB-0837,Panduannya tidak membantu,negative,synthetic,overall_experience,formal,sup_p26
+SFB-0838,Panduannya sama sekali gak membantu,negative,synthetic,overall_experience,informal,sup_p26
+SFB-0839,Penutupannya berkesan,positive,synthetic,overall_experience,informal,sup_p27
+SFB-0840,Penutupannya tidak berkesan,negative,synthetic,overall_experience,formal,sup_p27
+SFB-0841,Penutupannya sama sekali gak berkesan,negative,synthetic,overall_experience,informal,sup_p27
+SFB-0842,Biaya kelasnya sepadan,positive,synthetic,overall_experience,informal,sup_p28
+SFB-0843,Biaya kelasnya tidak sepadan,negative,synthetic,overall_experience,formal,sup_p28
+SFB-0844,Biaya kelasnya sama sekali gak sepadan,negative,synthetic,overall_experience,informal,sup_p28
+SFB-0845,Pembukaannya meriah,positive,synthetic,overall_experience,informal,sup_p29
+SFB-0846,Pembukaannya tidak meriah,negative,synthetic,overall_experience,formal,sup_p29
+SFB-0847,Pembukaannya sama sekali gak meriah,negative,synthetic,overall_experience,informal,sup_p29
+SFB-0848,Rempahnya harum,positive,synthetic,overall_experience,informal,sup_p30
+SFB-0849,Rempahnya tidak harum,negative,synthetic,overall_experience,formal,sup_p30
+SFB-0850,Rempahnya sama sekali gak harum,negative,synthetic,overall_experience,informal,sup_p30
+SFB-0851,Sesinya membosankan,negative,synthetic,overall_experience,informal,sup_n01
+SFB-0852,Sesinya tidak membosankan,positive,synthetic,overall_experience,formal,sup_n01
+SFB-0853,Sesinya sama sekali gak membosankan,positive,synthetic,overall_experience,informal,sup_n01
+SFB-0854,Hasilnya mengecewakan,negative,synthetic,overall_experience,informal,sup_n02
+SFB-0855,Hasilnya tidak mengecewakan,positive,synthetic,overall_experience,formal,sup_n02
+SFB-0856,Hasilnya sama sekali gak mengecewakan,positive,synthetic,overall_experience,informal,sup_n02
+SFB-0857,Permainannya menyebalkan,negative,synthetic,overall_experience,informal,sup_n03
+SFB-0858,Permainannya tidak menyebalkan,positive,synthetic,overall_experience,formal,sup_n03
+SFB-0859,Permainannya sama sekali gak menyebalkan,positive,synthetic,overall_experience,informal,sup_n03
+SFB-0860,Kelasnya melelahkan,negative,synthetic,overall_experience,informal,sup_n04
+SFB-0861,Kelasnya tidak melelahkan,positive,synthetic,overall_experience,formal,sup_n04
+SFB-0862,Kelasnya sama sekali gak melelahkan,positive,synthetic,overall_experience,informal,sup_n04
+SFB-0863,Arahannya membingungkan,negative,synthetic,overall_experience,informal,sup_n05
+SFB-0864,Arahannya tidak membingungkan,positive,synthetic,overall_experience,formal,sup_n05
+SFB-0865,Arahannya sama sekali gak membingungkan,positive,synthetic,overall_experience,informal,sup_n05
+SFB-0866,Biayanya merugikan,negative,synthetic,overall_experience,informal,sup_n06
+SFB-0867,Biayanya tidak merugikan,positive,synthetic,overall_experience,formal,sup_n06
+SFB-0868,Biayanya sama sekali gak merugikan,positive,synthetic,overall_experience,informal,sup_n06
+SFB-0869,Konsepnya jelek,negative,synthetic,overall_experience,informal,sup_n07
+SFB-0870,Konsepnya tidak jelek,positive,synthetic,overall_experience,formal,sup_n07
+SFB-0871,Konsepnya sama sekali gak jelek,positive,synthetic,overall_experience,informal,sup_n07
+SFB-0872,Penataannya buruk,negative,synthetic,overall_experience,informal,sup_n08
+SFB-0873,Penataannya tidak buruk,positive,synthetic,overall_experience,formal,sup_n08
+SFB-0874,Penataannya sama sekali gak buruk,positive,synthetic,overall_experience,informal,sup_n08
+SFB-0875,Instrukturnya payah,negative,synthetic,overall_experience,informal,sup_n09
+SFB-0876,Instrukturnya tidak payah,positive,synthetic,overall_experience,formal,sup_n09
+SFB-0877,Instrukturnya sama sekali gak payah,positive,synthetic,overall_experience,informal,sup_n09
+SFB-0878,Penutupannya parah,negative,synthetic,overall_experience,informal,sup_n10
+SFB-0879,Penutupannya tidak parah,positive,synthetic,overall_experience,formal,sup_n10
+SFB-0880,Penutupannya sama sekali gak parah,positive,synthetic,overall_experience,informal,sup_n10
+SFB-0881,Registrasinya kacau,negative,synthetic,overall_experience,informal,sup_n11
+SFB-0882,Registrasinya tidak kacau,positive,synthetic,overall_experience,formal,sup_n11
+SFB-0883,Registrasinya sama sekali gak kacau,positive,synthetic,overall_experience,informal,sup_n11
+SFB-0884,Dapurnya berantakan,negative,synthetic,overall_experience,informal,sup_n12
+SFB-0885,Dapurnya tidak berantakan,positive,synthetic,overall_experience,formal,sup_n12
+SFB-0886,Dapurnya sama sekali gak berantakan,positive,synthetic,overall_experience,informal,sup_n12
+SFB-0887,Tekniknya ribet,negative,synthetic,overall_experience,informal,sup_n13
+SFB-0888,Tekniknya tidak ribet,positive,synthetic,overall_experience,formal,sup_n13
+SFB-0889,Tekniknya sama sekali gak ribet,positive,synthetic,overall_experience,informal,sup_n13
+SFB-0890,Panduannya rumit,negative,synthetic,overall_experience,informal,sup_n14
+SFB-0891,Panduannya tidak rumit,positive,synthetic,overall_experience,formal,sup_n14
+SFB-0892,Panduannya sama sekali gak rumit,positive,synthetic,overall_experience,informal,sup_n14
+SFB-0893,Latihannya sulit,negative,synthetic,overall_experience,informal,sup_n15
+SFB-0894,Latihannya tidak sulit,positive,synthetic,overall_experience,formal,sup_n15
+SFB-0895,Latihannya sama sekali gak sulit,positive,synthetic,overall_experience,informal,sup_n15
+SFB-0896,Petugasnya lambat,negative,synthetic,overall_experience,informal,sup_n16
+SFB-0897,Petugasnya tidak lambat,positive,synthetic,overall_experience,formal,sup_n16
+SFB-0898,Petugasnya sama sekali gak lambat,positive,synthetic,overall_experience,informal,sup_n16
+SFB-0899,Pembukaannya telat,negative,synthetic,overall_experience,informal,sup_n17
+SFB-0900,Pembukaannya tidak telat,positive,synthetic,overall_experience,formal,sup_n17
+SFB-0901,Pembukaannya sama sekali gak telat,positive,synthetic,overall_experience,informal,sup_n17
+SFB-0902,Biaya kelasnya mahal,negative,synthetic,overall_experience,informal,sup_n18
+SFB-0903,Biaya kelasnya tidak mahal,positive,synthetic,overall_experience,formal,sup_n18
+SFB-0904,Biaya kelasnya sama sekali gak mahal,positive,synthetic,overall_experience,informal,sup_n18
+SFB-0905,Aulanya panas,negative,synthetic,overall_experience,informal,sup_n19
+SFB-0906,Aulanya tidak panas,positive,synthetic,overall_experience,formal,sup_n19
+SFB-0907,Aulanya sama sekali gak panas,positive,synthetic,overall_experience,informal,sup_n19
+SFB-0908,Lorongnya sempit,negative,synthetic,overall_experience,informal,sup_n20
+SFB-0909,Lorongnya tidak sempit,positive,synthetic,overall_experience,formal,sup_n20
+SFB-0910,Lorongnya sama sekali gak sempit,positive,synthetic,overall_experience,informal,sup_n20
+SFB-0911,Alatnya kotor,negative,synthetic,overall_experience,informal,sup_n21
+SFB-0912,Alatnya tidak kotor,positive,synthetic,overall_experience,formal,sup_n21
+SFB-0913,Alatnya sama sekali gak kotor,positive,synthetic,overall_experience,informal,sup_n21
+SFB-0914,Bahannya bau,negative,synthetic,overall_experience,informal,sup_n22
+SFB-0915,Bahannya tidak bau,positive,synthetic,overall_experience,formal,sup_n22
+SFB-0916,Bahannya sama sekali gak bau,positive,synthetic,overall_experience,informal,sup_n22
+SFB-0917,Tamannya berisik,negative,synthetic,overall_experience,informal,sup_n23
+SFB-0918,Tamannya tidak berisik,positive,synthetic,overall_experience,formal,sup_n23
+SFB-0919,Tamannya sama sekali gak berisik,positive,synthetic,overall_experience,informal,sup_n23
+SFB-0920,Sajiannya hambar,negative,synthetic,overall_experience,informal,sup_n24
+SFB-0921,Sajiannya tidak hambar,positive,synthetic,overall_experience,formal,sup_n24
+SFB-0922,Sajiannya sama sekali gak hambar,positive,synthetic,overall_experience,informal,sup_n24
+SFB-0923,Stafnya kasar,negative,synthetic,overall_experience,informal,sup_n25
+SFB-0924,Stafnya tidak kasar,positive,synthetic,overall_experience,formal,sup_n25
+SFB-0925,Stafnya sama sekali gak kasar,positive,synthetic,overall_experience,informal,sup_n25
+SFB-0926,Kasirnya jutek,negative,synthetic,overall_experience,informal,sup_n26
+SFB-0927,Kasirnya tidak jutek,positive,synthetic,overall_experience,formal,sup_n26
+SFB-0928,Kasirnya sama sekali gak jutek,positive,synthetic,overall_experience,informal,sup_n26
+SFB-0929,Camilannya amis,negative,synthetic,overall_experience,informal,sup_n27
+SFB-0930,Camilannya tidak amis,positive,synthetic,overall_experience,formal,sup_n27
+SFB-0931,Camilannya sama sekali gak amis,positive,synthetic,overall_experience,informal,sup_n27
+SFB-0932,Hiasannya norak,negative,synthetic,overall_experience,informal,sup_n28
+SFB-0933,Hiasannya tidak norak,positive,synthetic,overall_experience,formal,sup_n28
+SFB-0934,Hiasannya sama sekali gak norak,positive,synthetic,overall_experience,informal,sup_n28
+SFB-0935,Obrolannya garing,negative,synthetic,overall_experience,informal,sup_n29
+SFB-0936,Obrolannya tidak garing,positive,synthetic,overall_experience,formal,sup_n29
+SFB-0937,Obrolannya sama sekali gak garing,positive,synthetic,overall_experience,informal,sup_n29
+SFB-0938,Topiknya kaku,negative,synthetic,overall_experience,informal,sup_n30
+SFB-0939,Topiknya tidak kaku,positive,synthetic,overall_experience,formal,sup_n30
+SFB-0940,Topiknya sama sekali gak kaku,positive,synthetic,overall_experience,informal,sup_n30

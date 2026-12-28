@@ -61,6 +61,7 @@ python scripts/assess_data.py
 python scripts/clean_data.py
 python scripts/generate_intent_dataset.py
 python scripts/generate_feedback_dataset.py
+python scripts/generate_feedback_supplement.py
 python scripts/run_eda_analysis.py
 python scripts/build_dashboard_prototype_data.py
 ```
@@ -77,7 +78,7 @@ Buka [outputs/dashboard-prototype/index.html](outputs/dashboard-prototype/index.
 | --- | --- | --- | --- | --- |
 | Data event bersih | [data/clean/](data/clean/) | 4 CSV (`events`, `registrations`, `attendances`, `feedbacks`), `27.188` baris, + `cleaning_log.csv` | `javara-events-api` (seed database lewat `npm run db:seed:sync`), EDA, dashboard | [DATA_DICTIONARY.md](docs/data-dictionary/DATA_DICTIONARY.md) |
 | Intent chatbot | [data/intent/](data/intent/) | `600` ujaran Bahasa Indonesia, 5 kelas baku (`tanya_event`, `cara_daftar`, `info_javara`, `hubungi_admin`, `di_luar_konteks`); `450` latih / `150` uji, `0` kebocoran `cluster_id` | `javara-events-ai` (pelatihan model intent) | [INTENT_DATA_DICTIONARY.md](docs/data-dictionary/INTENT_DATA_DICTIONARY.md) |
-| Feedback sentimen | [data/sentiment/](data/sentiment/) | `400` ulasan seimbang (`200` `positive` / `200` `negative`, `100` klaster); `320` latih (`80` klaster) / `80` uji (`20` klaster), `0` overlap klaster maupun teks | `javara-events-ai` (pelatihan model sentimen), benchmark §5.4 | [FEEDBACK_DATA_DICTIONARY.md](docs/data-dictionary/FEEDBACK_DATA_DICTIONARY.md) · [FEEDBACK_DATASET_REPORT.md](docs/reports/FEEDBACK_DATASET_REPORT.md) |
+| Feedback sentimen | [data/sentiment/](data/sentiment/) | `400` ulasan seimbang (`200` `positive` / `200` `negative`, `100` klaster); `320` latih (`80` klaster) / `80` uji (`20` klaster), `0` overlap klaster maupun teks. Ditambah `540` baris suplemen latih dan `100` baris set tantangan (khusus evaluasi) | `javara-events-ai` (pelatihan model sentimen), benchmark §5.4 | [FEEDBACK_DATA_DICTIONARY.md](docs/data-dictionary/FEEDBACK_DATA_DICTIONARY.md) · [FEEDBACK_DATASET_REPORT.md](docs/reports/FEEDBACK_DATASET_REPORT.md) |
 | Knowledge base RAG | [data/knowledge-base/](data/knowledge-base/) | 4 dokumen informasi publik resmi Javara (`public/`) dipisah dari 1 FAQ simulasi event (`dummy/`) | `javara-events-ai` (indeks RAG dibangun dari repo ini saat deploy) | [README.md](data/knowledge-base/README.md) · [source-register.md](data/knowledge-base/sources/source-register.md) |
 
 Contoh memuat dataset dari root repo:
@@ -205,7 +206,7 @@ javara-events-data/
 │   ├── raw/                               # 4 CSV mentah (28.188 baris, arsip anomali)
 │   ├── clean/                             # 4 CSV bersih (27.188 baris) + cleaning_log.csv (1.914 baris)
 │   ├── intent/                            # Dataset intent 5 kelas (600 baris: 450 train / 150 test)
-│   ├── sentiment/                         # Dataset sentimen biner (400 baris: 320 train / 80 test)
+│   ├── sentiment/                         # Dataset sentimen biner (400 baris: 320 train / 80 test) + suplemen latih & set tantangan
 │   └── knowledge-base/                    # Korpus RAG publik vs FAQ dummy + source-register.md
 ├── docs/
 │   ├── data-dictionary/                   # Kamus data entitas, intent, dan feedback sentimen
@@ -217,7 +218,7 @@ javara-events-data/
 │   ├── dashboard-prototype/               # Prototipe HTML offline-ready + dashboard_data.json
 │   └── sentiment/                         # Output tuning eksperimen & artefak validasi manual (manual_validation/)
 ├── scripts/                               # Pipeline generator, audit, cleaning, EDA, dan validasi kontrak
-├── tests/                                 # 7 suite pytest (clean_data, data_contract, feedback, intent, kb, metrics, sentiment_pipeline)
+├── tests/                                 # 8 suite pytest (clean_data, data_contract, feedback, feedback_supplement, intent, kb, metrics, sentiment_pipeline)
 ├── pyproject.toml                         # Konfigurasi ruff dan pytest
 ├── requirements.txt                       # Dependensi runtime Python 3.12
 └── requirements-dev.txt                   # Dependensi tooling pengujian dan linting
