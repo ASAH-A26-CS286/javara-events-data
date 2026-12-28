@@ -1,0 +1,101 @@
+feedback_id,text,sentiment,source_type,aspect,style,cluster_id
+SFC-0001,Mantap!,positive,synthetic,overall_experience,informal,cha_c001
+SFC-0002,Keren abis,positive,synthetic,overall_experience,informal,cha_c002
+SFC-0003,Suka deh,positive,synthetic,overall_experience,informal,cha_c003
+SFC-0004,oke punya,positive,synthetic,overall_experience,informal,cha_c004
+SFC-0005,Terbaik!,positive,synthetic,overall_experience,informal,cha_c005
+SFC-0006,Sangat bagus dan informatif,positive,synthetic,material_content,formal,cha_c006
+SFC-0007,"Hebat, lanjutkan!",positive,synthetic,overall_experience,informal,cha_c007
+SFC-0008,Enak-enak semua cemilannya,positive,synthetic,event_experience,informal,cha_c008
+SFC-0009,Tehnya wangi dan nikmat sekali,positive,synthetic,event_experience,formal,cha_c009
+SFC-0010,Kopinya juara,positive,synthetic,event_experience,informal,cha_c010
+SFC-0011,"Kue pandannya lembut, saya sampai nambah",positive,synthetic,event_experience,informal,cha_c011
+SFC-0012,Nasinya pulen dan harum,positive,synthetic,event_experience,formal,cha_c012
+SFC-0013,"Tidak ada keluhan, semuanya baik",positive,synthetic,overall_experience,formal,cha_c013
+SFC-0014,Sama sekali tidak membuang waktu,positive,synthetic,overall_experience,formal,cha_c014
+SFC-0015,Nggak nyangka bakal sebagus ini,positive,synthetic,overall_experience,informal,cha_c015
+SFC-0016,"Ga ada yang kurang, top",positive,synthetic,overall_experience,informal,cha_c016
+SFC-0017,Tidak rugi bayar tiketnya,positive,synthetic,overall_experience,informal,cha_c017
+SFC-0018,Chef-nya tidak pelit ilmu,positive,synthetic,speaker_collaborator,informal,cha_c018
+SFC-0019,Penjelasannya tidak bertele-tele,positive,synthetic,speaker_collaborator,formal,cha_c019
+SFC-0020,Tempatnya tidak susah dicari,positive,synthetic,venue_facilities,informal,cha_c020
+SFC-0021,"AC-nya dingin, tidak gerah",positive,synthetic,venue_facilities,informal,cha_c021
+SFC-0022,Antrenya tidak lama kok,positive,synthetic,registration_attendance,informal,cha_c022
+SFC-0023,"Rasanya tidak terlalu manis, pas di lidah",positive,synthetic,event_experience,informal,cha_c023
+SFC-0024,Saya tidak kecewa sedikit pun,positive,synthetic,overall_experience,formal,cha_c024
+SFC-0025,ga nyesel jauh2 dr bekasi,positive,synthetic,overall_experience,typo_slang,cha_c025
+SFC-0026,bgs bgt sih ini,positive,synthetic,overall_experience,typo_slang,cha_c026
+SFC-0027,"mkasih javara, sukses trs",positive,synthetic,overall_experience,typo_slang,cha_c027
+SFC-0028,pmbicaranya asik jg,positive,synthetic,speaker_collaborator,typo_slang,cha_c028
+SFC-0029,next event ajak aku lg pls,positive,synthetic,overall_experience,typo_slang,cha_c029
+SFC-0030,enaaak bangettt sambalnya,positive,synthetic,event_experience,typo_slang,cha_c030
+SFC-0031,Pembicaranya ramah dan sabar menjawab,positive,synthetic,speaker_collaborator,formal,cha_c031
+SFC-0032,Ibu narasumbernya baik hati,positive,synthetic,speaker_collaborator,informal,cha_c032
+SFC-0033,Banyak ilmu baru yang saya dapat,positive,synthetic,material_content,formal,cha_c033
+SFC-0034,Jadi tahu cara memilih beras yang baik,positive,synthetic,material_content,informal,cha_c034
+SFC-0035,Modulnya lengkap,positive,synthetic,material_content,informal,cha_c035
+SFC-0036,Panitia cekatan membantu kami,positive,synthetic,event_execution,formal,cha_c036
+SFC-0037,Semua berjalan lancar,positive,synthetic,event_execution,formal,cha_c037
+SFC-0038,"Tokonya cantik, betah lama-lama",positive,synthetic,venue_facilities,informal,cha_c038
+SFC-0039,Ruangannya wangi dan bersih,positive,synthetic,venue_facilities,informal,cha_c039
+SFC-0040,Pendaftarannya simpel,positive,synthetic,registration_attendance,informal,cha_c040
+SFC-0041,"Kode QR-nya langsung terbaca, praktis",positive,synthetic,registration_attendance,informal,cha_c041
+SFC-0042,Semoga sering diadakan acara begini,positive,synthetic,overall_experience,informal,cha_c042
+SFC-0043,Bulan depan saya mau ajak ibu,positive,synthetic,overall_experience,implicit,cha_c043
+SFC-0044,Sudah tiga kali datang dan selalu betah,positive,synthetic,overall_experience,implicit,cha_c044
+SFC-0045,Pulangnya saya borong empat botol kecap,positive,synthetic,overall_experience,implicit,cha_c045
+SFC-0046,Anak saya minta dibuatkan lagi di rumah,positive,synthetic,event_experience,implicit,cha_c046
+SFC-0047,Bintang lima,positive,synthetic,overall_experience,informal,cha_c047
+SFC-0048,Pelayanan memuaskan,positive,synthetic,event_execution,formal,cha_c048
+SFC-0049,Kelasnya menyenangkan,positive,synthetic,event_experience,informal,cha_c049
+SFC-0050,Cocok buat pemula seperti saya,positive,synthetic,material_content,informal,cha_c050
+SFC-0051,Payah,negative,synthetic,overall_experience,informal,cha_c051
+SFC-0052,Zonk,negative,synthetic,overall_experience,informal,cha_c052
+SFC-0053,Parah sih,negative,synthetic,overall_experience,informal,cha_c053
+SFC-0054,"b aja, malah bikin ngantuk",negative,synthetic,overall_experience,typo_slang,cha_c054
+SFC-0055,Mengecewakan,negative,synthetic,overall_experience,informal,cha_c055
+SFC-0056,Sangat buruk dan tidak profesional,negative,synthetic,event_execution,formal,cha_c056
+SFC-0057,Buang-buang duit,negative,synthetic,overall_experience,informal,cha_c057
+SFC-0058,Supnya keasinan,negative,synthetic,event_experience,informal,cha_c058
+SFC-0059,Kopinya basi,negative,synthetic,event_experience,informal,cha_c059
+SFC-0060,Nasinya keras dan dingin,negative,synthetic,event_experience,formal,cha_c060
+SFC-0061,"Kue-nya alot, saya tidak habiskan",negative,synthetic,event_experience,informal,cha_c061
+SFC-0062,Tehnya terlalu pahit buat saya,negative,synthetic,event_experience,informal,cha_c062
+SFC-0063,Tidak ada yang bisa dibanggakan dari acara ini,negative,synthetic,overall_experience,formal,cha_c063
+SFC-0064,Sama sekali tidak menghibur,negative,synthetic,event_experience,formal,cha_c064
+SFC-0065,Nggak lagi-lagi deh,negative,synthetic,overall_experience,informal,cha_c065
+SFC-0066,Ga worth it,negative,synthetic,overall_experience,informal,cha_c066
+SFC-0067,Tidak sebanding dengan harga tiketnya,negative,synthetic,overall_experience,formal,cha_c067
+SFC-0068,Chef-nya tidak ramah,negative,synthetic,speaker_collaborator,informal,cha_c068
+SFC-0069,Penjelasannya tidak nyambung,negative,synthetic,speaker_collaborator,informal,cha_c069
+SFC-0070,Tempatnya tidak layak,negative,synthetic,venue_facilities,formal,cha_c070
+SFC-0071,"AC-nya mati, gerah",negative,synthetic,venue_facilities,informal,cha_c071
+SFC-0072,Antrenya tidak masuk akal,negative,synthetic,registration_attendance,informal,cha_c072
+SFC-0073,Rasanya kurang nendang,negative,synthetic,event_experience,informal,cha_c073
+SFC-0074,Saya tidak puas dengan kelas ini,negative,synthetic,overall_experience,formal,cha_c074
+SFC-0075,ga jelas acaranya mau ngapain,negative,synthetic,event_execution,typo_slang,cha_c075
+SFC-0076,jlek bgt sih ini,negative,synthetic,overall_experience,typo_slang,cha_c076
+SFC-0077,kpok dtg lg,negative,synthetic,overall_experience,typo_slang,cha_c077
+SFC-0078,pmbicaranya ngebosenin,negative,synthetic,speaker_collaborator,typo_slang,cha_c078
+SFC-0079,nunggu lama bgt pdhl udh dtg pagi,negative,synthetic,registration_attendance,typo_slang,cha_c079
+SFC-0080,paraaah panitianya cuek,negative,synthetic,event_execution,typo_slang,cha_c080
+SFC-0081,Pembicaranya terburu-buru dan tidak ramah,negative,synthetic,speaker_collaborator,formal,cha_c081
+SFC-0082,Narasumbernya tidak menguasai topik,negative,synthetic,speaker_collaborator,formal,cha_c082
+SFC-0083,Tidak ada ilmu baru yang saya dapat,negative,synthetic,material_content,formal,cha_c083
+SFC-0084,Isinya cuma teori yang bisa dicari di internet,negative,synthetic,material_content,informal,cha_c084
+SFC-0085,Modulnya tidak dibagikan,negative,synthetic,material_content,informal,cha_c085
+SFC-0086,Panitia lambat membantu kami,negative,synthetic,event_execution,formal,cha_c086
+SFC-0087,Semua serba mendadak dan berantakan,negative,synthetic,event_execution,informal,cha_c087
+SFC-0088,"Tokonya sumpek, ingin cepat pulang",negative,synthetic,venue_facilities,informal,cha_c088
+SFC-0089,Ruangannya bau apek,negative,synthetic,venue_facilities,informal,cha_c089
+SFC-0090,Pendaftarannya bikin pusing,negative,synthetic,registration_attendance,informal,cha_c090
+SFC-0091,Kode QR-nya gagal terus,negative,synthetic,registration_attendance,informal,cha_c091
+SFC-0092,Tolong lebih serius kalau bikin acara,negative,synthetic,overall_experience,informal,cha_c092
+SFC-0093,Separuh peserta pulang sebelum selesai,negative,synthetic,overall_experience,implicit,cha_c093
+SFC-0094,Saya makan lagi di warung sebelah setelahnya,negative,synthetic,event_experience,implicit,cha_c094
+SFC-0095,Sampai rumah saya langsung minta uang kembali,negative,synthetic,overall_experience,implicit,cha_c095
+SFC-0096,Satu wajan dipakai bergantian dua belas orang,negative,synthetic,event_execution,implicit,cha_c096
+SFC-0097,Bintang satu,negative,synthetic,overall_experience,informal,cha_c097
+SFC-0098,Pelayanan mengecewakan,negative,synthetic,event_execution,formal,cha_c098
+SFC-0099,Kelasnya bikin stres,negative,synthetic,event_experience,informal,cha_c099
+SFC-0100,Terlalu sulit buat pemula seperti saya,negative,synthetic,material_content,informal,cha_c100

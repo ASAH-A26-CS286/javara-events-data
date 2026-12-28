@@ -115,3 +115,25 @@ assert set(train_df["cluster_id"]).isdisjoint(set(test_df["cluster_id"]))
 assert set(full_df["sentiment"]) == {"positive", "negative"}
 print(train_df["sentiment"].value_counts().to_dict(), test_df["sentiment"].value_counts().to_dict())
 ```
+
+---
+
+## 7. Suplemen Latih & Set Tantangan
+
+Dataset utama hampir tidak memuat kata sentimen sehari-hari ("bagus", "enak", "jelek") maupun negasi yang membalik makna ("tidak mengecewakan"). Dua berkas tambahan menutup celah itu. Dataset utama (`full`, `train`, `test`) tidak berubah.
+
+| Berkas | Baris | Positif / negatif | ID | Peran |
+|---|---:|---:|---|---|
+| `data/sentiment/feedback_train_supplement.csv` | 540 | 270 / 270 | `SFB-0401`–`SFB-0940` | Hanya pelatihan |
+| `data/sentiment/feedback_challenge.csv` | 100 | 50 / 50 | `SFC-0001`–`SFC-0100` | Hanya evaluasi. Jangan dipakai melatih, menyetel, atau memilih model |
+
+Keduanya **sintetis**, dibuat oleh `scripts/generate_feedback_supplement.py`, dan memakai 7 kolom yang sama. Perbedaan dari dataset utama:
+
+- **Panjang teks:** ulasan boleh lebih pendek dari 15 karakter ("Payah"), karena ulasan sependek itu wajar di chat.
+- **Klaster suplemen memuat kedua label.** `sup_c01`–`sup_c45` berisi satu topik dalam versi positif dan negatif (4 + 4 baris). `sup_p01`–`sup_p30` dan `sup_n01`–`sup_n30` berisi satu kata sentimen dalam bentuk biasa dan dinegasikan (1 + 2 baris). Dengan begitu topik tidak menjadi petunjuk label, dan validasi silang per klaster selalu menaruh pasangan di fold yang sama.
+- **Klaster tantangan:** satu baris per klaster (`cha_c001`–`cha_c100`).
+- **Gaya tidak seimbang:** suplemen tidak memuat `implicit`. Baris pasangan kata memakai aspek `overall_experience`.
+
+`tests/test_feedback_supplement.py` memeriksa bahwa tidak ada ID, klaster, atau teks yang sama antarberkas. Test itu juga memeriksa bahwa kemiripan kata (Jaccard) antara suplemen dan data uji, set tantangan, serta teks di `feedbacks_clean.csv` selalu di bawah 0,6.
+
+**Keterbatasan:** suplemen dan set tantangan disusun oleh pihak yang sama, jadi skor pada set tantangan cenderung optimistis. Ulasan dari penulis lain atau peserta nyata tetap dibutuhkan.
